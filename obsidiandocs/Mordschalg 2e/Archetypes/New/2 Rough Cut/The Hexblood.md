@@ -14,18 +14,18 @@ Iconic Hexbloods:
 | 6     | +1 Stamina         | 1d4      | Shadowfell Magicks |
 | 7     | Major Perk         | 1d6      | Comfortably Numb   |
 | 8     | Stance             | 1d6      |                    |
-| 9     | Moderate Perk      | 1d6      | Deepened Bond      |
+| 9     | Moderate Perk      | 1d6      | Kickstart my Heart |
 | 10    | +1 Flesh           | 1d6      | Hand of Doom       |
-| 11    | 2 Minor Perks      | 1d6      | Shared Vitality    |
+| 11    | 2 Minor Perks      | 1d6      | Deepened pact      |
 | 12    | Stance             | 1d6      |                    |
 | 13    | Major Perk         | 1d8      |                    |
-| 14    | +1 Stamina         | 1d8      | Double the Pain    |
-| 15    | 2 Minor Perks      | 1d8      | Font of Vitality   |
+| 14    | +1 Stamina         | 1d8      | Blood Letting      |
+| 15    | 2 Minor Perks      | 1d8      | Double the Pain    |
 | 16    | Stance             | 1d8      |                    |
 | 17    | Moderate Perk      | 1d10     | Crimson Chain      |
-| 18    | +1 Stamina         | 1d10     | Die Another Day    |
+| 18    | +1 Stamina         | 1d10     | Doomtide           |
 | 19    | Major Perk         | 1d10     |                    |
-| 20    | Stance             | 1d10     | -                  |
+| 20    | Stance             | 1d10     | Die Another Day    |
 
 ## Physical and Mental Modifiers
 
@@ -33,11 +33,11 @@ Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen
 
 ## Health
 
-A Hexblood begins with 1 Vitality, 4 Flesh, 9 Stamina, and 9 Mental Health
+A Hexblood begins with 1 Vitality, 4 Flesh, 10 Stamina, and 9 Mental Health
 
-| V   | F   | F   | F   | F   | S   | S   | S   | S   | S   | S   | S   | S   | S   |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|     |     |     |     |     |     |     |     |     |     |     |     |     |     |
+| V   | F   | F   | F   | F   | S   | S   | S   | S   | S   | S   | S   | S   | S   | S   |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|     |     |     |     |     |     |     |     |     |     |     |     |     |     |     |
 
 | M   | M   | M   | M   | M   | M   | M   | M   | M   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -48,7 +48,6 @@ As a Hexblood, you have Training in a few areas according to the list below:
 
 **Armor:** Light armor, medium armor, shields
 **Weapons:** Simple weapons, martial weapons
-**Skills:** Choose two from Acrobatics, Athletics, Insight, Intimidation, Investigation, Medicine, Perception, and Survival
 
 ## Perks
 
@@ -68,39 +67,39 @@ When an Ally within 2m of you is missing any Vitality or Flesh, you add one Hemo
 
 ## Bloodhound: 1
 
-You have Weal on Perception and Survival checks made to track a creature with any missing Vitality or Flesh. 
+You have Weal on Checks made to track a creature with any missing Vitality or Flesh. 
 
 ## Transfusion: 2
 
-As an Action you can remove 1 Flesh Hit Point from yourself. When you do so, an Ally within your aura gains 2 Stamina.
+As an Action you can remove 1 Flesh from yourself. When you do so, an Ally within your aura gains 3 Stamina.
 
 ## Pain Bank: 4
 
-When an ally within your Aura has any missing Vitality or Flesh, you add your Hemo Die in Necrotic damage to Strikes you make.
+When you regain Physical Hit Points, you add your Hemo Die to the next Save you make within 1 minute.
 
 ## Shadowfell Magicks: 6
 
-If you consume a drop of a creature's blood, you forge a temporary supernatural bond. The creature makes a Physical DC PRE Save. On a failure, for 1 hour you know the cardinal direction to that creature, and you know when it is lying to you. After the hour ends or on a save, that creature becomes immune to this effect until you finish a Moderate Rest.
+If you consume a drop of a creature's blood, you forge a temporary supernatural bond. The creature makes a Mental DT PRE Save. On a failure, for 1 hour you know the cardinal direction to that creature, and you know when it is lying to you. After the hour ends or on a save, that creature becomes immune to this effect until you finish a Moderate Rest.
 
 ## Comfortably Numb: 7
 
-Allied creatures within your Aura of Doom have resistance to Necrotic and Pain damage.
+Allies within your Aura of Doom have resistance to Necrotic and Pain damage.
 
-## Lightheaded: 9
+## Kickstart my Heart: 9
 
 Your speed increases by 1m, and an additional 1m when you are missing any Vitality or Flesh.
 
 ## Hand of Doom: 10
 
-When a creature takes Moderate damage from Pact of Doom, they have Woe on their next saving throw within 10 minutes.
+When you roll a 6 or above on your Hemo Die, the target of your Strike has Woe on its next Save within 1 minute.
 
 ## Deepened Pact: 11
 
 The radius of your Aura of Doom increases to 3m.
 
-## Double the Pain: 14
+## Blood Letting: 14
 
-As a free action on your turn you can remove 1 Point of Physical Health, after taking this damage you gain the benefits of Pain Bank until the start of your next turn.
+For every Flesh you have missing, you add 1 Necrotic damage to your Strikes
 
 ## Double the Pain: 15
 
@@ -110,10 +109,12 @@ You can also choose to drop or regain your Pain resistance at any time in order 
 
 ## Crimson Chain: 17
 
+When you take Major Physical damage, you can spend 1 Strain as a Reaction in order to curse a creature in your aura who then has Vulnerability to Necrotic damage.
 
+## Doomtide: 18
 
-## Die Another Day: 18
+Rolling Hand of Doom applies it to all creatures of your choice within your Aura of Doom.
 
-You flood a dying ally with necromantic energy, snatching them from death's door. As a **reaction** when an allied creature is reduced to 0 hit points, you can revive them. The target immediately regains 1 hit point, then gains the following benefits:
+## Die Another Day: 20
 
-## A
+You always start your turn with 2 Actions when Dying.

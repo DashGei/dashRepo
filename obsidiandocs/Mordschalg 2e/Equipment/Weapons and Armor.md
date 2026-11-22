@@ -50,8 +50,9 @@
 | Light Armor  | 1       | All           |
 | Medium Armor | 4       | 2             |
 | Heavy Armor  | 7       | No addition   |
-`dice: 2d8+5` 2d8
-`dice: 1d12+5` 1d12
+
+A creature without Training in armor is Impared. A creature without training in a weapon has Woe on all Strikes.
+
 
 | Damage roll    | Minor  | Moderate | Major | Average HP lost |
 | -------------- | ------ | -------- | ----- | --------------- |

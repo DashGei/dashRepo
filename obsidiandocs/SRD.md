@@ -157,34 +157,19 @@ The game's four-degree structure is intended to be reused extensively rather tha
 
 Weal and Woe cancel each other one-for-one. They never stack, and nothing can rise above Major or fall below Miss.
 
-# 4. Training
+# 4. Experience Dice
 
-Training is an additional bonus applied to qualifying Threshold Tests.
+A creature's Experiences represent the knowledge, skills, and understanding they have acquired throughout their life. These Experiences come from their upbringings, occupations, trainings, travels, or other significant events. 
 
-Current values:
+Whenever a creature makes a Check, and both the player and Sage agree that on of their Experiences is relevant to the situation at hand and would provide an advantage.
 
-- **Trained:** +1
-    
-- **Expert:** +3
+When a creature makes a Check, they may add an **Experience Die (1d4)** if both the player and GM agree that one of their Experiences is relevant to the situation and provides a meaningful advantage.
 
-Training may come from:
+# Checks
 
-- class features;
-    
-- background;
-    
-- other character options;
-    
-- GM judgment where appropriate.
+When a creature takes an action interacting with the world, and the result of that action is unsure, the GM will call for a Check.
 
-The small size of these bonuses is intentional. A +1 or +3 is significant on the game's resolution system.
-
-
-# Ability Checks
-
-When a creature takes an action interacting with the world, and the result of that action is unsure, the GM will call for a Ability Check, or Check.
-
-When a creature makes a Check, they roll **1d20**, and then add a relevant ability modifier as well as training.
+When a creature makes a Check, they roll **1d20**, and then add a relevant ability modifier as well as Experience.
 Before making a Check, a player may also describe one way in which they are using the world around them to aid their roll, adding 1d4 to the total.
 
 There are two types of Checks, **Binary**, and **Graded**
@@ -211,7 +196,7 @@ The defender rolls **1d20 + relevant stat** against the DT, which is determine
 
 The DT of an effect is either determined by the GM, or the attacker's relevant ability score. Almost every saving throw is Binary, so depending on your roll you will either succeed or fail.
 
- **1d20 + relevant Ability Modifier + Training**
+ **1d20 + relevant Ability Modifier**
 
 | Degree       | Outcome |
 | ------------ | ------- |
@@ -1306,8 +1291,6 @@ The intended perk metadata system currently uses several categories.
     
 - [Stance: X]
     
-- [Training: X]
-    
 
 ## Function
 
@@ -1348,8 +1331,6 @@ Current conceptual prerequisites include:
 - [Level]
     
 - [Ability]
-    
-- [Training]
     
 - [Stance: X]
     

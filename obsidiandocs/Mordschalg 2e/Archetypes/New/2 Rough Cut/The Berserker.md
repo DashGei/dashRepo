@@ -61,6 +61,10 @@ You can enter your Rage by spending 2 Strain as an Action. You gain the benefits
 
 **Critical Hit Range Reset.** When you score a Critical Hit, your crit range resets to 12.
 
+## Incredible Strength: 2
+
+When you make a Might Check to lift, push, pull, bend, or break an object, the roll is **Limitless**. This allows you to accomplish normally impossible feats of raw strength, such as pushing through a stone wall, or possibly lifting a tree from its roots.
+
 ## Adrenaline Rush: 5
 
 Your speed increases by 1m, and whenever a creature other than you within **2m** takes an Action which increases their Speed, your Speed increases by **3m** until the start of your next turn.

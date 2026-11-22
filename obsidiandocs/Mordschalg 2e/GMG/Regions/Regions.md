@@ -3,3 +3,6 @@ Devil's Palm zone, where the lands constantly shift, and no one knows the true d
 Could also include dungeons which are created and destroyed at seemingly random.
 
 How was it created? Gods? Azatoth?
+
+
+

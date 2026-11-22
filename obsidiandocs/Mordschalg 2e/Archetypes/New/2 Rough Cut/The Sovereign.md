@@ -43,7 +43,6 @@ As a Sovereign, you have Training in the following areas:
 
 **Armor:** Light armor, medium armor, shields  
 **Weapons:** Simple weapons, martial weapons  
-**Skills:** Choose three from Athletics, Deception, History, Insight, Intimidation, Investigation, Medicine, Perception, Performance, and Persuasion.
 
 ## Perks: 1
 

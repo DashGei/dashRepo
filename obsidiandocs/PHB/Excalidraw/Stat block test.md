@@ -11,7 +11,7 @@ tags: [excalidraw]
 
 ## Text Elements
 ## Element Links
-8RUzIyff: [[Drow Stat block]]
+8RUzIyff: [[Mordschalg 2e/Adversaries/Mortals/Arani/Arani]]
 
 %%
 ## Drawing

@@ -81,7 +81,7 @@ A perk with a Stance prerequisite is active only while its associated Stance is 
 
 A defining quality of a Ranger is their ability to track and keep targets.
 
-As an Action, designate a creature you can see within **30m** as your marked creature. You have Weal on Instinct Checks using Perception or Survival to find or track it.
+As an Action, designate a creature you can see within **30m** as your marked creature. You have Weal on Checks you make to track and find it.
 
 When you Strike your marked creature, add your Hunter's Mark dice, as shown in the class progression table, to the Strike's damage roll as Force damage.
 
@@ -168,4 +168,4 @@ You gain **Veilsight** and **Blindsight** out to 6m.
 
 ## Lord of the Land: 20
 
-When you use Setup, the area is instead **30m**, and, you have Weal on Stealth and Perception Checks when within the area.
+When you use Setup, the area is instead **30m**, and, you have Weal on Checks made to hide and track when within the area.

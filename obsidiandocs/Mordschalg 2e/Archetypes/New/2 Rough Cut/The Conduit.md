@@ -45,15 +45,14 @@ A Conduit begins with 4 Vitality, 7 Stamina, and 9 Mental Health.
 | M   | M   | M   | M   | M   | M   | M   | M   | M   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |     |     |     |     |     |     |     |     |     |
-## Training: 0
+## Training
 
 As a Conduit, you have Training in a few areas according to the list below: 
 
 **Armor:** None
 **Weapons:** Simple weapons
-**Tools:** None
 
-## Spellcasting: 0
+## Spellcasting
 
 At 1st level, you learn three Spell Formulas and one Ritual of your choice. You learn additional formulas and rituals as specified by your class features.
 
@@ -67,7 +66,7 @@ A spell normally lasts until the start of your next turn. You may spend 1 Strain
 
 Rituals are distinct magical workings, each with its own Casting Time, Components, and effects. Unlike spells, rituals need not follow the standard rules for Formula and Delivery. Follow each ritual's description to perform it and resolve its effects. Ritual components are consumed when the ritual specifies.
 
-## Physical and Mental Modifiers: 0
+## Physical and Mental Modifiers
 
 Some abilities and features refer to your **Physical Modifier** or **Mental Modifier**. These are not separate ability scores. Instead, each represents one of your existing Ability Modifiers, allowing you to use your strongest relevant attribute.
 
@@ -75,7 +74,7 @@ Your Physical Modifier is based on either Might or Agility. Your Mental Modifier
 
 Whenever a rule refers to one of these modifiers, use the modifier of the ability you selected. For example, your Mental Defense (MD) is equal to your Mental Modifier.
 
-## Perks: 1
+## Perks
 
 Perks grant talents, techniques, and specialized capabilities that customize your character. Each Perk has a degree which is either Minor, Moderate, or Major, and may have tags or prerequisites that determine who can choose it and how it works.
 

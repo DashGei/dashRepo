@@ -48,12 +48,13 @@ Typical DTs:
 | 7   | Hard       |
 | 8   | Very Hard  |
 | 10  | Heroic     |
-
 ### Experience Dice
 
-Drawing from your background and lived experiences. When a creature makes a Check and both the GM and player feel that their experience is relevant in a beneficial way, a d4 die is added to the Check's total. 
+A creature's Experiences represent the knowledge, skills, and understanding they have acquired throughout their life. These Experiences come from their upbringings, occupations, trainings, travels, or other significant events. 
 
-Only one of these dice can be added 
+Whenever a creature makes a Check, and both the player and Sage agree that on of their Experiences is relevant to the situation at hand and would provide an advantage.
+
+When a creature makes a Check, they may add an **Experience Die (1d4)** if both the player and GM agree that one of their Experiences is relevant to the situation and provides a meaningful advantage.
 
 ## Saving Throws
 

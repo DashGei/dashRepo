@@ -52,7 +52,7 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 {R}**Interception** When a creature within 1m of you is targeted by a physical Strike, you can use your Reaction to interpose yourself. You become the target of the Strike instead. Resolve the Strike against your Physical Defense rather than the original target's.
 
-{F}**Lockdown** When a creature rolls Miss on a MIG save to avoid being grappled by you, they are Restrained.
+{F}**Lockdown** When a creature rolls Miss on a MIG save to avoid being grappled by you, they are Impaired.
 
 {P}**Luminous Secrets** All light you create with spells is Moonlight.
 
@@ -64,9 +64,9 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 (MIG:2){P}**Pack Mule** You gain an additional Moderate item slot.
 
-{F}**Permafrost** When focusing on **Freeze**, all water in the area becomes frozen for the duration. A creature in the water is Restrained unless they take an action to make a Mental DT MIG Save. If you focus for the duration, the water becomes frozen until it thaws naturally.
+{F}**Permafrost** When focusing on **Freeze**, all water in the area becomes frozen for the duration. A creature in the water is Impaired and their speed is 0 unless they take an action to make a Mental DT MIG Save. If you focus for the duration, the water becomes frozen until it thaws naturally.
 
-{P}**Preacher** You can serve as the Director if you have Proficiency in Religion. When you do so and have 3 Favor with a god you follow. You add 1d4 to your Recreation Test.
+{P}**Preacher** When serve as Director and have 3 Favor with a god you follow. You add 1d4 to your Recreation Test.
 
 {P}**Quiet Meditations** You regain 1 Mental HP when taking a rest if you choose to spend your Rest Action to meditate.
 
@@ -90,10 +90,10 @@ Taking this perk more than once adds one additional bounce.
 
 {F}**Blinding Strike** Once per turn when you deal Moderate or Major physical damage with a melee Strike, you can force the target to make a Physical DT Might Save. On a failure, the target becomes Blind until the start of your next turn.
 
-{A}**Compelled Duel** Choose a creature you can see within Near (6m). The target makes a Mental DT Instinct Save. On a failure, until the end of your next turn, it has Woe on Strikes against creatures other than you and cannot willingly move to a position more than Far (12m) from you.
+{A}**Compelled Duel** Choose a creature you can see within **6m**. The target makes a Mental DT INS Save. On a failure, until the end of your next turn, it has Woe on Strikes against creatures other than you and cannot willingly move to a position more than **12m** from you.
 The effect ends early if you Strike a different enemy, cast a spell against a different enemy, an ally damages the target, or you end your turn more than Far from the target.
 
-{AA} **Constrict** You can take the Choke action on all creatures Restrained by your Entangled spell.
+{AA} **Constrict** You can take the Choke action to choke all creatures Grappled by your Entangled spell.
 
 (Overlord){AA} **Cover Fire** As two actions, you focus your attention in a 6m cone or 14m-long, 3m-wide line Infront of you. When a enemy creature Strikes or moves within the cone you can reaction Strike that creature. Creatures do not provoke this reaction if they choose to make Strikes with woe or treat the cone as difficult terrain. The area of the cover fire moves with you and you can change its direction at the beginning of your turn.
 
@@ -103,17 +103,17 @@ The effect ends early if you Strike a different enemy, cast a spell against a di
 
 {P}**Efficiency** Choose a feature granted by a perk, it now costs one less stamina to use, but it cannot reduce a perk lower than 2 Stamina
 
-{R} **Evasion** When you are targeted within an area, you may use your **reaction** to act before the effect hits, giving yourself additional speed to your Dexterity score during your movement, possibly out of the area.
+{R}**Evasion** When you are targeted within an area, you may use your **reaction** to act before the effect hits, giving yourself additional speed to your Dexterity score during your movement, possibly out of the area.
 
 {A}**Fleeting** As an action target an indifferent or friendly creature who you have only interacted with for at most 5 minutes, and you can see or hear you within 6m. That creature makes a Mental DT INT Save, or it forgets your name, voice, and face completely in the next 30 seconds. Taking this perk again increases the possible number of targets by 3.
 
 {P}**Hands of the Dead** When you focus on a line of **Wither**, you can cause writhing, grasping hands to hold those who move on the line. Creatures must succeed Mental DC MIG saves or become Grappled. 
 
-**{A} Hurl** When you have a creature Grappled, you can attempt to throw it. The creature must be no more than one size larger than you and must make a Physical DT Might Save. On a failure, you throw it up to Close (3m) into an unoccupied space you can see, and it falls Prone. On a successful Save, the Grappled condition ends and the creature is not thrown.
+**{A} Hurl** When you have a creature Grappled, you can attempt to throw it. The creature must be no more than one size larger than you and must make a Physical DT Might Save. On a failure, you throw it up to **3m**. On a successful Save, the Grappled condition ends and the creature is not thrown.
 
 {A}**Just The Thing** As an action you can procure an item from your person which you just remembered you packed. You expend one strain for every Silver the item costs.
 
-{AA}**Power Shot** Creatures within a 1m-wide straight line extending up to your weapon's normal range are hit with a Strike using a weapon you hold. The Strike only deals damage equal to the die rolled + your Ability Modifier with no other bonuses or dice.
+{AA}**Power Shot** Creatures within a **1m**-wide straight line extending up to your weapon's normal range are hit with a Strike using a ranged weapon you hold. The Strike only deals damage equal to the die rolled + your Ability Modifier with no other bonuses or dice.
 
 {R}**Reactive Warping** As a reaction to a projectile, you can cast the spell **Door**. One of the portals must be adjacent to you.
 
@@ -129,7 +129,7 @@ This reveals only the general tendency of the outcome, not how events will unfol
 
 {F}**Suggestion** When you Charm one creature with the Charm spell, you can suggest a basic course of action that will not cause immediate harm to another creature, nor does it go directly against the creature's ideals. For the next hour, the creature tries its best to complete said activity 
 
-{P}**Violent Evocation** Targets of Aura, Sphere, and Cone effects are pushed 2m away from the origin point. This only applies to targets taking Burn, Radiant, Lightning, Blunt, or Concuss damage.
+{P}**Violent Evocation** Targets of Aura, Sphere, and Cone effects are pushed **2m** away from the origin point. This only applies to targets taking Burn, Radiant, Lightning, or Blunt damage.
 
 {A}**Take it and Leave it** When you deal Vitality damage with Piercing or Slashing, you can leave the weapon in the enemy. While the weapon is lodged, the target subtracts the weapon's damage die from all Strikes and Checks they make. A creature can remove the weapon with an action, taking the weapon's damage die as they remove it. This feature requires expending 3 Strain.
 

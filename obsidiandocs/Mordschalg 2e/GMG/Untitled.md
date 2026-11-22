@@ -1,3 +1,168 @@
+
+# Region: [Name]
+
+_[A short atmospheric description or defining statement about the Region.]_
+
+---
+
+## Identity
+
+Identity establishes the Region's character, ordinary life, and central tensions. It should tell the GM what makes this place distinct, what life is ordinarily like here, and what forces are shaping it.
+
+### Description
+
+[Describe the Region's appearance, atmosphere, geography, and general character.]
+
+### Ordinary Life
+
+[What happens here on an ordinary day? Who lives here? What do people do to sustain themselves? What customs, routines, and local practices define everyday life?]
+
+### Central Tensions
+
+[What problems, conflicts, ambitions, or competing interests shape the Region? What is changing, threatened, contested, or unresolved?]
+
+### Inhabitants
+
+[Describe the Region's most prominent inhabitants, communities, cultures, creatures, or factions.]
+
+### Travel Route
+
+_Used when resolving Travel Tests through this Region._
+
+| Route / Environment | Travel Die | Description         |
+| ------------------- | ---------- | ------------------- |
+| [Route or terrain]  | [Die]      | [Travel conditions] |
+| [Route or terrain]  | [Die]      | [Travel conditions] |
+| [Route or terrain]  | [Die]      | [Travel conditions] |
+
+**Typical Travel Die:** [Die]
+
+**Travel Considerations:** [Describe unusual conditions, recurring hazards, navigation difficulties, or circumstances that might alter the Travel Die.]
+
+## Points of Interest
+
+### Points of Interest
+
+Points of Interest are locations worth visiting or investigating. They might be landmarks, ruins, settlements, unusual natural features, or places with particular significance to the Region.
+
+#### [Point of Interest Name]
+
+**Description:** [What is this location, and what does it look or feel like?]
+
+**Location:** [Where is it situated within the Region?]
+
+**Notable Features:** [What stands out? Describe important structures, inhabitants, terrain, or environmental characteristics.]
+
+**Discoveries:** [What can the party find or learn here?]
+
+**Dangers / Obstacles:** [What might make visiting or exploring this location difficult?]
+
+**Further Exploration:** [What can be investigated more thoroughly? Does this location warrant its own Exploration Test or a separate location sheet?]
+
+**Connections:** [Does this location relate to any Encounters?]
+
+_Repeat this entry for each Point of Interest._
+
+## Encounters
+
+Encounters provide immediate situations that can arise during play. They represent things the party might meet, witness, or become involved in while traveling through or spending time in the Region.
+
+Encounters need not be hostile. They can be social, mysterious, mundane, dangerous, or simply unusual.
+
+### [Encounter Name]
+
+**Situation:** [Describe what is happening when the party encounters this situation.]
+
+**Participants:** [Who or what is involved? Describe their relevant characteristics.]
+
+**Circumstances:** [Where and under what conditions might this Encounter arise?]
+
+**Intentions:** [What do the involved individuals or creatures want? What are they doing?]
+
+**Party Involvement:** [What might draw the party into the situation? What choices or responses are available?]
+
+**Possible Outcomes:** [Describe likely developments, consequences, or ways the situation might resolve.]
+
+**Connections:** [Does this Encounter involve a Hotspot, Challenge, Find, or Point of Interest?]
+
+_Repeat this entry for each Encounter._
+
+## Challenges
+
+Challenges present obstacles, dilemmas, and problems that require the party's attention. Unlike Encounters, which describe immediate situations, Challenges represent problems that may persist, develop, or require sustained effort to overcome.
+
+### [Challenge Name]
+
+**Problem:** [What is wrong, and why does it matter?]
+
+**Stakes:** [Who or what is affected if the problem remains unresolved?]
+
+**Source:** [What caused the problem? Who or what is responsible?]
+
+**Obstacles:** [What makes the Challenge difficult to overcome?]
+
+**Possible Approaches:** [What different methods could the party use to address the problem? Avoid prescribing a single solution.]
+
+**Consequences:** [What might happen if the party ignores, worsens, or resolves the Challenge?]
+
+**Developments:** [How might the Challenge change as the party interacts with it or as time passes?]
+
+**Connections:** [Does this Challenge involve any Hotspots, Encounters, Finds, or Points of Interest?]
+
+_Repeat this entry for each Challenge._
+
+## Questions
+
+Questions invite players to establish details about the Region through their characters' experiences and knowledge. They help make the world a shared creation rather than something the GM must define entirely beforehand.
+
+Questions should encourage players to contribute details that fit the Region's established identity and themes.
+
+### [Question]
+
+[Write an open-ended question directed at one or more players.]
+
+**Purpose:** [What aspect of the Region does this question help establish?]
+
+**Answer:** [Record the detail established by the player.]
+
+_Repeat this entry for each Question._
+
+# Region Notes
+
+_Optional working space for the GM._
+
+**Known Connections to Other Regions:**  
+[Record neighboring Regions, routes, and relevant destinations.]
+
+**Changes During Play:**  
+[Record developments caused by the party's decisions or other events.]
+
+**Unresolved Details:**  
+[Record questions, incomplete entries, or ideas to develop later.]
+
+
+
+## 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 A Region is a defined part of the world with its own character, inhabitants, dangers, and opportunities for adventure. Regions provide a common structure for describing settings, preparing sessions, and inviting players to contribute to the world their characters inhabit.
 
 A Region might encompass a kingdom, a sprawling city, a stretch of wilderness, a network of underground settlements, or an isolated village troubled by unnatural events. Its boundaries are determined by what makes it useful in play, not by its size or geography.
