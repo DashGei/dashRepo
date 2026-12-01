@@ -30,11 +30,11 @@ Iconic Conduits:
 | 18    | +1 Stamina           | Instability Option |
 | 19    | Major Perk           |                    |
 | 20    | New Spell            | Control            |
-## Physical and Mental Modifiers: 0
+## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** to determine your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** to determine your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Conduit features refers to your Physical Modifier or Mental Modifier.
 
-## Health: 0
+## Health
 
 A Conduit begins with 4 Vitality, 7 Stamina, and 9 Mental Health.
 
@@ -66,14 +66,6 @@ A spell normally lasts until the start of your next turn. You may spend 1 Strain
 
 Rituals are distinct magical workings, each with its own Casting Time, Components, and effects. Unlike spells, rituals need not follow the standard rules for Formula and Delivery. Follow each ritual's description to perform it and resolve its effects. Ritual components are consumed when the ritual specifies.
 
-## Physical and Mental Modifiers
-
-Some abilities and features refer to your **Physical Modifier** or **Mental Modifier**. These are not separate ability scores. Instead, each represents one of your existing Ability Modifiers, allowing you to use your strongest relevant attribute.
-
-Your Physical Modifier is based on either Might or Agility. Your Mental Modifier is based on Acumen, Instinct, or Presence. Your class determines which abilities you may choose from.
-
-Whenever a rule refers to one of these modifiers, use the modifier of the ability you selected. For example, your Mental Defense (MD) is equal to your Mental Modifier.
-
 ## Perks
 
 Perks grant talents, techniques, and specialized capabilities that customize your character. Each Perk has a degree which is either Minor, Moderate, or Major, and may have tags or prerequisites that determine who can choose it and how it works.
@@ -86,15 +78,15 @@ As an Action, you unleash the power within you and become Empowered for 1 Minute
 
 ## Mind as Kindling: 2
 
-When you cast a spell, you may lose 1 Mental Health to gain 1 additional Strain to invest in that spell. This additional Strain can exceed your normal limit for Strain invested per Action. You may use this feature once per spell.
+When you cast a spell, you may lose 1 Mental Health to gain 1 additional Strain to invest in that spell. This additional Strain cannot exceed your normal or empowered limit for Strain invested per Action.
 
 ## Instability: 5
 
 While Empowered, whenever you cast a spell, roll a number of d10 determined by your Mental State: none while Fine, one while Irate, three while Distressed, and four while Miserable.
 
-Whenever a die rolls a 10, its assigned effect occurs. If multiple dice roll a 10, resolve each triggered effect in an order of your choice. An Instability effect can occur only once per casting, even if multiple dice assigned to it roll a 10.
+Whenever a die rolls a 10, an Instability effect occurs.
 
-You learn one Instability effect at 5th level and learn another at 10th, 14th, and 18th level. When you finish aa rest, you can change which Instability effect is applied when you roll a 10.
+You learn one Instability effect at 5th level and learn another at 10th, 14th, and 18th level. When you finish a rest, you can change which Instability effect is applied when you roll a 10.
 
 ### Magnification
 
@@ -102,11 +94,11 @@ The spell's Delivery doubles in scale. Double the radius of a Sphere or Aura, th
 
 ### Emanation
 
-A 2m-radius Aura of the spell's Formula manifests around you until the start of your next turn. It affects every creature within it except for you.
+A 2m-radius Aura of the spell's Formula manifests around you until the start of your next turn. It affects every creature within it except for you. This does not impact the spell you cast.
 
 ### Roaming
 
-If the spell creates an area, that area persists for 1 minute, regardless of focus. At the start of each turn you roll a d4. The area then moves 2m in a direction determined by the d4, where rolling a 1 is North, 2 is East, and so on.
+If the spell creates an area, that area persists for 1 minute, regardless of focus. At the start of each turn you roll a d4. The area then moves 2m in a direction determined by the d4, where rolling a 1 is up, 2 is right, 3 is down, and 4 is left.
 
 ### Confluence
 
@@ -122,7 +114,7 @@ You are not bound by the arcane laws which other must abide by. Choose either Ve
 
 ## Affliction: 9
 
-When  you are Empowered, you have resistance to one damage type of your choosing, and your speed increases by 2m. The damage type must be the same as a spell Formula you know.
+When you are Empowered, you have resistance to one damage type of your choosing, and your speed increases by 2m. The damage type must be the same as a spell Formula you know.
 
 ## Unleashed: 11
 
@@ -142,10 +134,10 @@ Choose 4 Spell Formulas which you do not know, when you start your turn roll a d
 
 Once per rest, when you reach 0 Vitality or Mental Health you can choose to release a devastating wave of energy.
 
-When one of the above conditions is met, you can choose to designate all creatures of your choice within 30m. The targets take 3d12 damage, the type must be the same as a spell Formula you know.
+When one of the above conditions is met, you can designate any creatures of your choice within 30m. The targets take 3d12 damage, the type must be the same as a spell Formula you know.
 
 ## Control: 20
 
-At last, you have achieved some semblance of control over yourself. When you take a Rest, you can choose to restore up to 4 more Mental Health. Additionally when your group starts their turn, you can spend 1 Strain to regain or lose 1 Mental Health.
+At last, you have achieved some semblance of control over yourself. When you take a Rest, you can choose to restore up to 4 additional Mental Health. Additionally when you start your turn, you can spend 1 Strain to regain or lose 1 Mental Health.
 
 When you use Secrets Revealed, you can re-roll the die once and must use the new result.

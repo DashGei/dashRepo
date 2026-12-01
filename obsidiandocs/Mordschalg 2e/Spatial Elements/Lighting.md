@@ -19,7 +19,7 @@ You are never Blind when viewing subjects that emit heat. An open flame or simil
 
 ### Truesight
 
-You are never Blind when viewing any Subject.
+You are never Blind when viewing any subject.
 
 ### Veilsight
 

@@ -21,13 +21,13 @@ Iconic Champions:
 | 11    | 2 Minor Perks      | Defensive Posture         |
 | 12    | Stance             |                           |
 | 13    | Major Perk         |                           |
-| 14    | +1 Stamina         | Flashy Movement           |
+| 14    | +1 Stamina         | Fall Break                |
 | 15    | 2 Minor Perks      | Fluid Rhythm              |
 | 16    | Stance             |                           |
 | 17    | Moderate Perk      | Deflect Energy            |
 | 18    | +1 Stamina         | Perseverance              |
 | 19    | Major Perk         |                           |
-| 20    | Stance             | Slippery Mind and Feet    |
+| 20    | Stance             | After Image               |
 
 ## Physical and Mental Modifiers
 
@@ -52,7 +52,7 @@ As a Vigilante, you have Training in a few areas according to the list below:
 **Armor:** Light armor, medium armor, shields
 **Weapons:** Simple weapons, martial weapons
 
-## Perks: 1
+## Perks
 
 Perks grant talents, techniques, and specialized capabilities that customize your character. Each Perk has a degree which is either Minor, Moderate, or Major, and may have tags or prerequisites that determine who can choose it and how it works.
 
@@ -82,17 +82,15 @@ While you are not wearing armor, your PD = your Physical Modifier + your Mental 
 
 You can commit to a relentless offensive rhythm, sacrificing flexibility for sustained pressure.
 
-When you use an Action to initiate a Combo, you may enter your Offensive Posture until the start of your next turn. While in this stance, you have Weal on your Strikes.
-
-If a Strike in your Combo results in a Miss after applying Weal and Woe, the Combo ends.
+When you use an Action to initiate a Combo, you may enter your Offensive Posture until the start of your next turn. While in this stance you have Weal on your Strikes, but rolling a 2 causes the combo to end.
 
 ## Redirection: 5
 
 Your fast reflexes and honed physical capabilities allow you to snatch your enemies attacks from the air, and redirect them towards an unfortunate soul of your choosing.
 
-When a Strike deals physical damage to you, you may use your Reaction to reduce the damage roll by 3d6.
-If this reduces the damage to 0 HP, you may spend **2 Strain** to redirect the attack. Choose a creature you can see within 1m if the Strike was melee, or within 12m if it was ranged.
-You then Strike that creature. The damage roll for this strike is always 3d6 damage, where the damage type is that of the redirected attack.
+When a Strike deals Physical damage to you, you may use your Reaction to reduce the damage roll by **2d8**.
+If this reduces the damage to 0, you may spend **2 Strain** to redirect the attack. Choose a creature within 1m if the Strike was melee, or within **12**m if it was ranged.
+You then Strike that creature. The damage roll for this strike is always **3d6** damage, where the damage type is that of the redirected attack.
 
 ## Acrobatic Movement: 6
 
@@ -117,13 +115,13 @@ When you are subjected to an AGI or MIT Save and that Save is part of an area, y
 
 ## Defensive Posture: 11
 
-Whenever you lull into a more defensive position, you leave yourself better equipped to analyze your opponent.
+Whenever you fall into a more defensive position, you leave yourself better equipped to analyze your opponent.
 
 When you take the Dodge Action, you gain one additional Reaction until the start of your next turn.
 
-## Flashy Movement: 14
+## Fall Break: 14
 
-When you would take damage from a fall, you can use your Reaction to reduce the resulting damage by one degree, to a minimum of Miss.
+When you would take damage from a fall, you can use your Reaction to reduce the resulting damage by two degrees.
 
 Additionally your speed increases by 1m.
 
@@ -145,10 +143,8 @@ Your discipline allows you to overcome conditions that would hinder others.
 
 At the end of your turn, you may end one of the following conditions on yourself: **Charmed**, **Poisoned**, or **Frightened**.
 
-## Slippery Mind and Feet: 20
+## After Image: 20
 
-Your evasive instincts extend beyond physical reflexes.
+Your evasive instincts leave foes lashing out at the air.
 
-You can use Evasion against any Save, regardless of which ability is used for that Save. 
-
-Additionally when a Creature rolls Miss or Minor on a Strike against you and it is their turn, they must use their next Action to Strike again, and that Strike is always a Miss. If they do not have another Action, they cannot make the Strike.
+When a Creature rolls Miss or Minor on a Strike against you and it is their turn, they must use their next Action to Strike again, and that Strike is always a Miss. If they do not have another Action, they cannot make the Strike.

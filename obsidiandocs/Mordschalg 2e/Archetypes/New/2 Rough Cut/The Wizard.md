@@ -10,26 +10,26 @@ Iconic Wizards:
 
 | Level | Boon                 | Features             |
 | ----- | -------------------- | -------------------- |
-| 1st   | 4 Spells, Minor Perk | Spellbook            |
-| 2nd   | Moderate Perk        | Signature Spell      |
-| 3rd   | Major Perk           |                      |
-| 4th   | 2 New Spells         |                      |
-| 5th   | 2 Minor Perks        | Focus Study          |
-| 6th   | +1 Stamina           | Comprehend the Weird |
-| 7th   | Major Perk           |                      |
-| 8th   | 2 New Spells         |                      |
-| 9th   | Moderate Perk        | Arcane Analysis      |
-| 10th  | +1 Flesh             | Signature Mastery    |
-| 11th  | 2 Minor Perks        | Double Major         |
-| 12th  | 2 New Spells         |                      |
-| 13th  | Major Perk           |                      |
-| 14th  | +1 Stamina           | Magical Mechanation  |
-| 15th  | 2 Minor Perks        | Formula Copy         |
-| 16th  | 2 New Spells         |                      |
-| 17th  | Moderate Perk        | Spell Swap           |
-| 18th  | +1 Stamina           | Arcane Analysis II   |
-| 19th  | Major Perk           |                      |
-| 20th  | 2 New Spells         | Fabric Shredding     |
+| 1     | 4 Spells, Minor Perk | Spellbook            |
+| 2     | Moderate Perk        | Signature Spell      |
+| 3     | Major Perk           |                      |
+| 4     | 2 New Spells         |                      |
+| 5     | 2 Minor Perks        | Transcribe           |
+| 6     | +1 Stamina           | Comprehend the Weird |
+| 7     | Major Perk           |                      |
+| 8     | 2 New Spells         |                      |
+| 9     | Moderate Perk        | Arcane Analysis      |
+| 10    | +1 Flesh             | Signature Mastery    |
+| 11    | 2 Minor Perks        | Double Major         |
+| 12    | 2 New Spells         |                      |
+| 13    | Major Perk           |                      |
+| 14    | +1 Stamina           | Magical Mechanation  |
+| 15    | 2 Minor Perks        | Formula Copy         |
+| 16    | 2 New Spells         |                      |
+| 17    | Moderate Perk        | Spell Swap           |
+| 18    | +1 Stamina           | Arcane Analysis II   |
+| 19    | Major Perk           |                      |
+| 20    | 2 New Spells         | Fabric Shredding     |
 ## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** to determine your Physical Modifier. Then use **Acumen** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Warlock features refers to your Physical Modifier or Mental Modifier.
@@ -50,7 +50,7 @@ A Wizard begins with 4 Vitality, 6 Stamina, and 9 Mental Health.
 As a Wizard, you have Training in a few areas according to the list below: 
 
 **Armor:** None
-**Weapons:** Daggers, quarterstaffs
+**Weapons:** Knives, quarterstaffs
 
 ## Spellcasting
 
@@ -64,7 +64,7 @@ A spell normally lasts until the start of your next turn. You may spend 1 Strain
 
 ### Rituals
 
-Rituals are distinct magical workings, each with its own Casting Time, Components, and effects. Unlike spells, rituals need not follow the standard rules for Formula and Delivery. Follow each ritual's description to perform it and resolve its effects. Ritual components are consumed when the ritual specifies.
+Rituals are distinct magical workings, each with its own Casting Time, Components, and effects. Unlike Formulae, each Ritual has its own set of procedures and materials required when casting the spell.
 
 ## Physical and Mental Modifiers
 
@@ -80,22 +80,17 @@ Perks grant talents, techniques, and specialized capabilities that customize you
 
 At 1st level, choose one Minor Perk for which you meet the prerequisites.
 
-
 ## Spellbook: 1
 
-All Wizards 
-
-Your Spellbook contains all Formulae and Rituals you have learned. 
-
-As a Downtime Action you can transcribe a Ritual from a spell scroll, magic circle, or another spell book into your own. This process costs 5 GP of arcane ink.
-
-### Studying
+As a Wizard you own a tome used to record your spell Formulae and Rituals.
 
 During downtime you can spend time studying, memorizing, and analyzing your Spellbook to improve your mastery of the arcane arts. 
-You gain access to the Transcribe Downtime Move, and you gain others at higher levels
+You gain access to the Review Downtime Move, and you gain others at higher levels
 
-**Transcribe - 2 Downtime Actions**
-As a Downtime Action you can transcribe a Ritual from a spell scroll, magic circle, or another spell book into your own. This process costs 5 GP of arcane ink.
+**Review - 2 Downtime Actions**
+Choose one Spell Formula you know, you then gain an additional 3 Strain which you may only use when casting this Formula. The Strain is permanently lost when spent, until you take this Downtime Move again. 
+
+You may store a total maximum of 6 Strain at a time with this feature.
 
 ## Signature Spell: 2
 
@@ -105,14 +100,12 @@ When you cast a that Formula from your Spellbook, you can choose to use Measured
 
 When determining damage, spell effect, and delivery, you treat the casted spell as if you had spent **2 Strain** on it.
 
-## Focus Study: : 5
+## Transcribe: 5
 
-You gain the Review Downtime Move.
+You gain the Transcribe Downtime Move.
 
-**Review - 1 Downtime Action**
-Choose one Spell Formula you know, you then gain an additional 2 Strain which you may only use when casting this Formula. The Strain is permanently lost when spent, until you take this Downtime Move again. 
-
-You may store a total maximum of 6 Strain at a time with this feature.
+**Transcribe - 2 Downtime Actions**
+As a Downtime Action you can transcribe a Ritual from a spell scroll, magic circle, or another spell book into your own. This process costs 5 GP of arcane ink.
 
 ## Comprehend the Weird: 6
 
@@ -130,7 +123,7 @@ When you use Measured Casting on your Signature Spell, you treat the spell as if
 
 ## Double Major: 11
 
-When you use Focus Study, you can choose to gain Strain on two separate Formulae.
+When you use Review, you can choose to gain **2 Strain** on two separate Formulae.
 
 ## Magical Machination: 14
 
@@ -147,7 +140,7 @@ When using the Transcribe Downtime Move, you can choose to transcribe Spell Form
 You gain the Spell Swap Downtime Move.
 
 **Spell Swap - 1 Downtime Action**
-Choose one Spell Formula you know which you then forget, and may then add a new Formula you don't know.
+Choose one Spell Formula you know which you then forget, you may then add a new Formula you don't know  to your spells.
 
 ## Arcane Analysis II: 18
 

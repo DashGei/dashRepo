@@ -1,10 +1,12 @@
+To have the benefits of your current Stance, you must spend 2 Strain when you start your turn, you then have the effects of the Stance are then active until the start of your next turn.
+
 ## Defense
 
 ### Duelist
 
 *And if thy opponent hath the gall to strike at this time, set his sword to the side and let him mind your own!*
 
-**Parry** {R*} When Struck with a Strike dealing physical damage, you can make a strike with their weapon as the target. If your strike deals more damage then theirs, their strike becomes a miss.
+**Parry** {R*} When Struck with a Strike dealing Physical damage, you can make a strike with their weapon as the target. If your strike deals more damage then theirs, their strike becomes a miss.
 
 **Flourish** Once per round when you strike an enemy you either deal an additional 1d4 damage, or subtract 1d4 from their next strike, your choice.
 
@@ -14,15 +16,15 @@
 
 **Hold** When you take the Defend action, another creature of your choice within 2 meters of you also gains the benefits.
 
-**Rebuke** {R*} When a creature you can see makes a strike against a target other than you, you can use your reaction to make a melee strike against the attacking creature.
+**Rebuke** {R*} When a creature makes a strike against a target other than you, you can use your reaction to make a melee strike against the attacking creature.
 
 ### Overlord
 
 *This High Elven practice is generally attributed to shortbow, but the same general principles can be used in polearm techniques. -Orvin Gulmed "Learnings From Other Lands"*
 
-**Suppress** {R*} When a creature you can see strikes another creature, you can use your reaction to Strike against the attacker with a 1d8 penalty. This strike also reduces the attacker's Strike by the roll on the d8.
+**Suppress** {R*} When a creature you can see strikes another creature, you can use your reaction to Strike the attacker with a 1d8 penalty. This strike also reduces the attacker's Strike by the roll on the d8.
 
-**Pin** When any of your Strikes do at least Minor damage, the target’s speed is reduced by 1m until the end of its next turn.
+**Pin** When any of your Strikes do at least Minor damage, the target’s speed is reduced by 2m until the end of its next turn.
 
 ### Sentinel
 
@@ -38,34 +40,34 @@
 
 *If you ever find yourself within the bounds of 9th Street Meadery and in need of a good tale, ask the shorter bartender about "The Pickle Incident."*
 
-**Quick Grapple** When you strike a creature you can grapple that creature as part the strike.
+**Quick Grapple** When you roll Major on a Strike, the target is grappled if it can be.
 
 **Bad Situation** You deal an additional 1d4 damage when striking a creature with the Grappled or Prone conditions.
 
 ### Dread
 
-*And by Sol, if you ever find yourself facing down a Drow, do not go out on their terms.*
+*And by Sol, if you ever find yourself facing down an Arani, do not go out on their terms.*
 
-**Sadism** Dealing Major Physical damage also inflicts 1d12 Stress damage.
+**Sadism** Your Strikes also inflict 1d10 Stress damage.
 
-**Open Mind** {R*} When a creature you can see takes Major Mental damage, you can strike them as a reaction.
+**Open Mind** {R*} When a creature you can see takes Major Mental damage, you can Strike them as a Reaction.
 
 ### Marksman
 
 *"Well surely she couldn't." -Last words of  Samuel Haart. Killed at 350m. Flight arrow.*
 
-**Sweet Spot** {R*} When a creature ends their turn within 6-8 meters from you, you can Strike that creature as a Reaction.
-When you finish a short rest you can change the range of the sweet spot to any 3 meter range between 2-30 meters.
+**Sweet Spot** {R*} When a creature ends their turn within 6-8m from you, you can Strike that creature as a Reaction.
+When you finish a Minor rest you can change the range of the sweet spot to any 3m range between 2-30m.
 
-**Precision Strikes** When you roll Miss on a Strike, you can add 1d6 to the roll's total.
+**Precision Strikes** When you roll Miss or Minor on a Strike, add 1d6 to the roll's total.
 
 ### Warrior
 
 *A martial pose devised by Orcs in order to cut down and defend oneself from hordes of undead —Works just as well against Goblins, Imps, and other rabble. -Orvin Gulmed "Learnings From Other Lands"*
 
-**Sweep Strike** Once per turn when you strike an enemy, you can also strike an adjacent enemy within range.
+**Sweep Strike** Once per turn when you Strike an enemy, you can also Strike an adjacent enemy within range.
 
-**No One Leaves** {R*} When a creature that you can see leaves your reach, you can use your reaction to activate this feat and  strike that creature. This strike occurs immediately before the creature leaves your reach.
+**No One Leaves** {R*} When a creature that you can see leaves your weapon reach, you can Reaction Strike that creature before they leave.
 
 ## Mobility
 
@@ -75,31 +77,31 @@ When you finish a short rest you can change the range of the sweet spot to any 3
 
 **Scooch** You expend no speed when moving adjacent to a creature 
 
-**Opportunist** {R*} When a creature adjacent to you is struck, you can strike that creature as a reaction.
+**Opportunist** {R*} When a creature adjacent to you is struck by a friendly, you can strike that creature as a Reaction.
 
 ### Mixed
 
 *The term "Ranger" originally refers to a company of partisans during the Annexation of Rênge  who made frequent exploit of this fighting style.*
 
-**Fluidity** Making a Ranged strike adds 1d6 to your next Melee strike, making a Melee strike adds 1d6 to your next Ranged strike. These d6 persist until the start of your next turn.
+**Fluidity** Making a Ranged strike adds 1d6 to your next Melee strike, making a Melee strike adds 1d6 to your next Ranged strike. d6 are lost on turn start.
 
-**Skirt Shot** When you take the Dash action, you can strike as part of that action, this strike has Woe.
+**Skirt Shot** When you take the Dash action, you can Strike with Woe .
 
 ### Pursuit
 
 *And their Hooves did patter, and their Armor did shine! Blessed are those who take to the front and make themselves known!*
 
-**Charge** {R*} Whenever you take damage from a source outside of your melee reach, you can use your reaction to move 6 meters towards the attacker. If you end up adjacent to the attacker, they must succeed a Phys DT Might save. If they fail they fall prone or are pushed 2 meters away from you, your choice. 
+**Charge** {R*} Whenever you take damage from a source outside of your melee reach, you can use your reaction to move 6m towards the attacker. If you end in 2m of the attacker, they must succeed a Phys DT Might save. If they fail they fall prone or are pushed 2m away from you, your choice. 
 
-**Follow Through** Whenever you push a creature, you gain speed equal to half the distance you pushed the creature.
+**Follow Through** Whenever you push a creature, you gain speed equal to half push distance.
 
 ### Skirmisher
 
 *On þǣm Wealda man sceal giefan mōd tō his codd and tō his swēoran, þȳ lǣs hīe bēon forceorfene fram yfelum oþþe dēorlicum mægenum -Janet Books "If you are to leave the hearth, a recording of my cousin's great journeys."*
 
-**Scuttle** {R*} When a creature within 2 meters of you moves, you can move 4 meters as a reaction.
+**Scuttle** {R*} When a creature within 2m of you moves, you can move 4m as a reaction.
 
-**Hit and Run** When you start your turn with no enemy creatures within 2 meters, you have Weal on your next Strike before the end of your turn.
+**Hit and Run** When you start your turn with no enemy creatures within 2m you have Weal on your next Strike before the end of your turn.
 
 
 

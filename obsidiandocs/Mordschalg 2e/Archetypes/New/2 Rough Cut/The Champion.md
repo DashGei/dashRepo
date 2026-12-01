@@ -29,11 +29,11 @@ Iconic Champions:
 | 19    | Major Perk          |                        |
 | 20    | 2 Stances           | The Equalizer          |
 
-## Physical and Mental Modifiers: 0
+## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Champion features refers to your Physical Modifier or Mental Modifier.
 
-## Health: 0
+## Health
 
 A Champion begins with 2 Vitality, 2 Flesh, 9 Stamina, and 9 Mental Health
 
@@ -52,7 +52,7 @@ As a Champion, you have Training in a few areas according to the list below:
 **Armor:** All armor, shields
 **Weapons:** Simple weapons, martial weapons
 
-## Perks: 1
+## Perks
 
 Perks grant talents, techniques, and specialized capabilities that customize your character. Each Perk has a degree which is either Minor, Moderate, or Major, and may have tags or prerequisites that determine who can choose it and how it works.
 
@@ -66,11 +66,11 @@ A Perk with a Stance prerequisite is active only while its associated Stance is 
 
 ## Technique: 1
 
-As a Champion you can center yourself in combat and choose to enhance certain moves you do, adding a **d8** to their result. You can do so as a **Free Action**, the die is lost until your next group turn.
+As a Champion you can center yourself in combat and choose to enhance certain moves you do, adding a **d6** to their result. When you do so, the die is lost until your next group turn.
 
-You can add the result of the **d8** to any of the following:
+You can add the result of the **d6** to any of the following:
 
- - A Strike's damage roll
+ - A Strike's roll
  - The speed you gain when taking the Dash Action
  - A Save
  - Subtract the result from one damage roll against an Ally within 1m.
@@ -79,7 +79,7 @@ If you do not use your Technique die before your next group turn, it is lost.
 
 ## Power Through: 2
 
-When the party finishes a Rest Test, you may treat its result as **one degree higher** for yourself, to a maximum of Major. The next Rest Test is treated as **one degree lower** for you, to a minimum of Miss.
+When the party finishes a Rest Test, you may treat its result as **one degree higher** for yourself, to a maximum of Major. The next Rest Test that takes 6 or more hours is treated as **one degree lower** for you, to a minimum of Miss.
 
 ## Eye for Victory: 5
 
@@ -93,7 +93,7 @@ When you make a Strike, you can choose to replace the enemies PD with their **AG
 
 ## Technique Enhancements: 9
 
-Your Technique die becomes a d10 instead of a d8.
+Your Technique die becomes a d8 instead of a d6.
 
 ## Battlefield Intuition: 10
 

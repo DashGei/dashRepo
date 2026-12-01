@@ -19,6 +19,8 @@ Duskrealm
 
 
 
+Fireball<sup>⛥</sup>
+
 
 
 ### s1

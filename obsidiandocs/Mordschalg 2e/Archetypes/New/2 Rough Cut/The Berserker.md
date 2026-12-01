@@ -21,7 +21,7 @@
 | 18    | +1 Stamina         | 1d8        | Unstoppable         |
 | 19    | Major Perk         | 1d8        |                     |
 | 20    | Stance             | 1d8        | Indomitable Might   |
-## Physical and Mental Modifiers: 0
+## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Champion features refers to your Physical Modifier or Mental Modifier.
 
@@ -42,6 +42,12 @@ As a Berserker, you have Training in a few areas according to the list below:
 
 **Armor:** Light armor, Medium armor, Shields
 **Weapons:** Simple Weapons, Martial Weapons
+
+## Perks
+
+Perks grant talents, techniques, and specialized capabilities that customize your character. Each Perk has a degree which is either Minor, Moderate, or Major, and may have tags or prerequisites that determine who can choose it and how it works.
+
+At 1st level, choose one Minor Perk for which you meet the prerequisites.
 
 ## Rage: 1
 

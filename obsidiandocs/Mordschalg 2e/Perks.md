@@ -4,11 +4,11 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 # Minor
 
-{R}**Acrobatic Recovery**: When you are pushed **2m**, you can let yourself be pushed 2 more as a reaction, and **regain one Stamina**. You also become **immune to Prone** until the start of your next turn.
+{R}**Acrobatic Recovery**: When you are pushed **2m**, you can let yourself be pushed 2 more as a reaction and **regain one Stamina**. You also become **immune to Prone** until the start of your next turn.
 
-{P}**Arcane Debugging** You have Weal on Arcana Checks to find out why a magical effect isn't working as intended.
+{P}**Arcane Debugging** You have Weal on Checks to find out why a magical effect isn't working as intended.
 
-{A}**Swap** Choose a willing creature within Close (3m) of you. You and that creature exchange positions. Choose one of you; the next Strike against that creature before the start of your next turn has Woe.
+{A}**Swap** Choose a willing creature within 3m of you. You and that creature exchange positions. Choose one of you; the next Strike against that creature before the start of your next turn has Woe.
 
 {A}**Boring** If you manage to monologue for 2 minutes without another creature successfully interrupting, one neutral creature of your choice within 2m must make a Mental DT INS Save or fall unconscious for 10 minutes.
 
@@ -38,7 +38,7 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 {P}**Gale Matrix** Projectiles travelling against the wind of your Gale spell have Woe.
 
-{P}**Good Taste** When are the Cook, you add +1 to your Recreation Test for every gold spent on the food you prepare. This goes to a maximum equal to your Mental Modifier.
+{P}**Good Taste** When are the Cook, you add +1 (max 4) to your Recreation Test for every gold spent on the food you prepare.
 
 {F}**Gravitational Anomaly** When you cast Levitate, you can instead increase the gravity of the area. Targets take fall damage as d12, and flying targets immediately fall. Targets cannot jump or leave the ground while the effect is active.
 
@@ -56,7 +56,7 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 {P}**Luminous Secrets** All light you create with spells is Moonlight.
 
-{F}**Momentum** When you push a creature into a wall, the creature takes damage equal to 1d4 x the distance of the push .(not the total distance travelled)
+{F}**Momentum** When you push a creature into a wall, the creature takes damage equal to 1d4 x the distance of the push.(not the total distance travelled)
 
 {P}**Mystic Eye** Choose a sense you have such as Darkvision, Thermal, or Veilsight. Distance at which you can use that sense is doubled.
 
@@ -81,7 +81,11 @@ Taking this perk more than once adds one additional bounce.
 
 {P}**Transcendent Director** Rolling Major on your Recreation Test as Director restores 1 Vitality to a creature of your choice.
 
-{AA}**Trap** With 10 minutes of work you set a tripwire along one 4m line. A suspicious creature makes a Mental DT Investigation Check to notice the trap. And a creature entering the space makes a Physical DT DEX Save or suffers the trap's effect. Choose one of the trap types in the hazard section of the PHB. You can also make the trap emit a loud noise alerting creatures within 20m.
+{AA}**Trap** With 10 minutes of work you set a tripwire along one 4m line. A suspicious creature makes a Mental DT Investigation Check to notice the trap. And a creature entering the space makes a Physical DT DEX Save or suffers the trap's effect. Choose one of the trap types in the hazard section of the PHB.
+
+{P} **Unarmed Bruiser** Your Fists deal 1d10 Blunt instead of 1d2.
+
+{P} **Unarmed Virtuoso** Your Fists deal 1d8+ AGI instead of 1d2+MIG.
 
 {AA}**Vantage Point** With a minute, you can prepare a 2m cube as a vantage point. creatures in the area have Weal on Ranged Strikes and Perception Checks with creatures outside the area. The point lasts until torn down as an action.
 
@@ -90,12 +94,12 @@ Taking this perk more than once adds one additional bounce.
 
 {F}**Blinding Strike** Once per turn when you deal Moderate or Major physical damage with a melee Strike, you can force the target to make a Physical DT Might Save. On a failure, the target becomes Blind until the start of your next turn.
 
-{A}**Compelled Duel** Choose a creature you can see within **6m**. The target makes a Mental DT INS Save. On a failure, until the end of your next turn, it has Woe on Strikes against creatures other than you and cannot willingly move to a position more than **12m** from you.
-The effect ends early if you Strike a different enemy, cast a spell against a different enemy, an ally damages the target, or you end your turn more than Far from the target.
+{A}**Compelled Duel** Choose a creature you can see within **6m**. The target makes a Mental DT INS Save. On a failure, until the end of your next turn, it will not attack creatures other and will not move to a position more than **12m** from you.
+The effect ends early if you attack another creature or move **12m** away from the target.
 
 {AA} **Constrict** You can take the Choke action to choke all creatures Grappled by your Entangled spell.
 
-(Overlord){AA} **Cover Fire** As two actions, you focus your attention in a 6m cone or 14m-long, 3m-wide line Infront of you. When a enemy creature Strikes or moves within the cone you can reaction Strike that creature. Creatures do not provoke this reaction if they choose to make Strikes with woe or treat the cone as difficult terrain. The area of the cover fire moves with you and you can change its direction at the beginning of your turn.
+(Overlord){AA} **Cover Fire** As two actions, you focus your attention in a 8m cone. When a enemy creature Strikes or moves within the cone you can reaction Strike that creature. Creatures do not provoke this reaction if they choose to make Strikes with woe or treat the cone as difficult terrain. The area of the cover fire moves with you and you can change its direction at the beginning of your turn.
 
 {P}**Critical** Whenever you Strike a creature, you roll a d12 alongside the damage. The d12 is not a part of the damage, but if a 12 is rolled then the Strike's damage is Maximized.
 
@@ -123,11 +127,11 @@ This reveals only the general tendency of the outcome, not how events will unfol
 
 {R}**Reflexive Strike** When you take a reaction that doesn't deal damage, you can make a Strike as part of that reaction.
 
-(PRE:3){A}**Smooth Talker** Target one creature who can hear or see you, that creature must succeed a Mental DT PRE Save or be Charmed by you for 10 minutes or until you or an ally attacks the creature.
+(PRE:3){A}**Smooth Talker** Spend 2 Strain and target one creature who can hear or see you, that creature must succeed a Mental DT PRE Save or be Charmed by you for 10 minutes or until you or an ally attacks the creature.
 
-{AA}**Stealth Tactics** Spend an Action guiding up to five willing creatures within Close (3m) through a concealed route. For the next minute, you and those creatures have Weal on Stealth Checks and leave no obvious tracks or other traces of your passage, provided you remain together and travel cautiously.
+{AA}**Stealth Tactics** Spend an Action guiding up to five willing creatures within 4m through a concealed route. For the next minute, you and those creatures have Weal on Stealth Checks and leave no obvious tracks or other traces of your passage, provided you remain together and travel cautiously.
 
-{F}**Suggestion** When you Charm one creature with the Charm spell, you can suggest a basic course of action that will not cause immediate harm to another creature, nor does it go directly against the creature's ideals. For the next hour, the creature tries its best to complete said activity 
+{F}**Suggestion** When you Charm one creature with the Charm spell, you can spend 2 Strain and suggest a basic course of action that will not cause immediate harm to another creature, nor does it go directly against the creature's ideals. For the next hour, the creature tries its best to complete said activity 
 
 {P}**Violent Evocation** Targets of Aura, Sphere, and Cone effects are pushed **2m** away from the origin point. This only applies to targets taking Burn, Radiant, Lightning, or Blunt damage.
 

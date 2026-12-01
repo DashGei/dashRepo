@@ -1,8 +1,8 @@
 ## List
 
-**Blind** It cannot see. Strikes against it have Weal, and its own Strikes have Woe.
+**Blind** It cannot see and is Impaired.
 
-**Charmed** It cannot willingly harm the charmer. Charmer has Weal on Presence checks against creature.
+**Charmed** It cannot willingly harm the charmer. Charmer has Weal on Presence Checks against creature.
 
 **Grappled** Its speed is 0. It can take an Action to try and break the condition's DT.
 
@@ -10,15 +10,14 @@
 
 **Exhausted** A creature has a -1 to all rolls and speed for each level Exhaustion they have. A creature dies if it has 10 levels of Exhaustion.
 
-**Frightened** It takes 1d12 Stress damage on turn start. It has Woe on Checks and Strikes. It cannot walk towards the source of fear.
+**Frightened** It takes 1d12 Stress damage on turn start. It has Woe on Checks and Strikes. It will not move towards the source of fear.
 
-**Incapacitated** It cannot focus, take actions, or reactions. It fails all Might and Dexterity Checks. It is Impaired.
+**Incapacitated** It cannot focus, take Actions, or Reactions. It fails all Might and Dexterity Checks. It is Impaired.
 
 **Poisoned** It has Woe on Checks and Strikes.
 
-**Prone** It has Woe on Strikes. Ranged Strikes against it have Woe, Melee Strikes against it have Weal. One can fall or stand from Prone by expending 2 speed.
+**Prone** It is Impaired with the exception that Ranged Strike against it have Weal not Woe. One can fall or stand from Prone by expending 3m of speed.
 
 **Impaired** Strikes against it have Weal, and its own Strikes have Woe.
 
 **Slow** -1 to speed and has no reactions.
-

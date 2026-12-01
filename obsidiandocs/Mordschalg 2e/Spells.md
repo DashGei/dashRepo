@@ -44,7 +44,7 @@ A spell's Delivery determines its initial range, shape, and number of targets. Y
 
 - **Cube** - A 1-meter cube 
 
-- **Imbue** - Targets a weapon held by a willing creature within 12m. A creature struck with the weapon becomes targeted by the spell, but the damage dice are one size smaller.
+- **Imbue** - Targets a weapon within 12m. A creature struck with the weapon becomes targeted by the spell, but the damage dice are one size smaller.
 
 - **Line** - A 1m-wide, 4m-long, 2m-tall area extending from you.
 
@@ -80,7 +80,7 @@ Distance Shorthand
 
 **Cloak** Targets are Invisible for the duration or until they Strike or Cast.
 
-**Command** _PRE_ On their turn, targets must either move in a direction, or Strike a creature of your choice once.
+**Command** _PRE_ On their turn, targets must either move in a direction or Strike a creature of your choice once.
 
 **Cantrip** _Force_ Targets have Woe when rolling damage for spells.
 

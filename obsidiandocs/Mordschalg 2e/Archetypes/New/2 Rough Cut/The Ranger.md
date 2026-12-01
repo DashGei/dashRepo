@@ -35,13 +35,13 @@ A Ranger does not need to be a woodsman, archer, or spellcaster. A Ranger is def
 |    11 | 2 Minor Perks      | 1d8           | Trailcraft II        |
 |    12 | Stance             | 1d8           |                      |
 |    13 | Major Perk         | 1d8           |                      |
-|    14 | +1 Stamina         | 1d8           | Relentless Hunt      |
+|    14 | +1 Stamina         | 1d8           | Relentless           |
 |    15 | 2 Minor Perks      | 1d10          | Setup                |
 |    16 | Stance             | 1d10          |                      |
 |    17 | Moderate Perk      | 1d10          | Analyzed             |
 |    18 | +1 Stamina         | 1d10          | Feral Senses         |
 |    19 | Major Perk         | 1d10          |                      |
-|    20 | Stance             | 1d12          | Lord of the Land     |
+|    20 | Stance             | 1d12z         | Lord of the Land     |
 ## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen** or **Instinct** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Ranger features refers to your Physical Modifier or Mental Modifier.
@@ -97,12 +97,6 @@ When the party prepares to rest outdoors, you may spend 2 hours of that rest cho
 
 Additionally, your Speed increases by 1m and you gain your choice of either a 2m Climbing Speed, or 4m Swimming Speed.
 
-## Analyzed: 4
-
-You learn to study your quarry and exploit what you discover.
-
-Whenever you deal damage to your marked creature, you immediately learn whether it has any **resistances, immunities, or vulnerabilities**, including which damage types they apply to.
-
 ## Mortal Reminder: 5
 
 Your quarry becomes more vulnerable as the hunt wears it down.
@@ -111,14 +105,11 @@ For every minute that passes, your marked creature takes Stress damage equal to 
 
 When you Strike a marked creature that is **Distressed**, maximize your Hunter's Mark dice instead of rolling them.
 
-## Hit List: 6
+## Dreadful Strikes: 6
 
-You become more adept wearing down and switching between opponents.
+You become more adept wearing down opponents.
 
-Whenever you Strike a creature, you may move the center of your Hunter's Mark to that creature without spending an Action.
-
-Additionally, when you Strike your marked creature, you can choose to not do Force damage with Hunter's Mark.
-If you do, roll your Hunter's Mark dice separately and add your Mental Modifier to the result, the target takes that much Stress damage.
+Instead of dealing Force damage with Hunter's Mark, you can choose to deal Stress damage. When you do so you also add your Mental Modifier to the Stress damage.
 
 ## Killer Instincts: 9
 
@@ -144,21 +135,21 @@ Additionally your speed increases by an additional 1m, and you also gain whichev
 
 Your prey cannot shake you off once you have committed to the hunt.
 
-When your marked creature would otherwise be **Hidden** from you, you can still use Hunter's Mark to track its direction and movement.
+When your marked creature uses any Action to increase their speed, you gain 2m of speed.
 
 ## Setup: 15
 
 You know how to turn the wilderness itself into an extension of your hunt.
 
-You can spend 3 Strain and 10 minutes to mark a location with Hunter's Mark, creating a **10m** radius area. 
+You can spend 3 Strain and 10 minutes to set a location with Hunter's Mark, creating a **10m** radius area centered on a point you touch.
 
-While this area persists, creatures you choose within it are marked by you for as long as they remain in the area. You can end the mark sustaining this area as a free action, causing the area to disappear.
+While the mark on the area persists, creatures you choose within it are marked by you for as long as they remain in the area.
 
-## Analyzed: 17
+## Hit List: 17
 
-Your understanding of your quarry becomes precise enough to exploit its defenses directly.
+You become more adept at dealing with groups of targets.
 
-When you Strike your marked creature, you learn any damage or condition resistances that creature has.
+You add your Hunter's Mark damage when Striking creatures within 3m of your marked target.
 
 ## Feral Senses: 18
 

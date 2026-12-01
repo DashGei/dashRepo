@@ -2,8 +2,6 @@
 
 Eterves are slim, tall folk, with antenna like eyebrows, bovine noses, and short, barely iridescent gray fur covering their body. 
 
-
-
 Lots of communities make sure to keep in touch with nearby families of Firbolg as they have a long and deep tradition of medicinal practices.
 
 Equally sage-like and enigmatic, Firbolg are sometimes approached with caution as their Feywild origins give them otherworldly presences. Many Firbolg are naturalists at heart, and spend their time cultivating teas and caring for wildlife.

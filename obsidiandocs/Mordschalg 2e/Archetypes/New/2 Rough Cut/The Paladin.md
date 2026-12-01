@@ -58,21 +58,21 @@ At 1st level, choose one Minor Perk for which you meet the prerequisites.
 
 ## Aura of Zeal: 1
 
-You emanate a protective aura that extends **3m** from you in all directions. Enemies within it never have Weal when Striking allied creatures **other than you**.
+You emanate a protective aura that extends **3m** from you in all directions. Enemies within subtract your Zeal Dice when Striking friendly creatures.
 
 ### Zeal Dice
 
-**Zeal Dice.** You have a pool of Zeal Dice that fuel your divine abilities. Your Zeal Dice start as d2s, and they improve at higher levels. You can hold a maximum of **4 Zeal Dice** which disappear when you finish a rest.
+**Zeal Dice.** You have a pool of Zeal Dice that fuel your divine abilities. Your Zeal Dice start as d4s, and they improve at higher levels. You can hold a maximum of **4 Zeal Dice** which disappear when you finish a rest.
 
 At the start of each of your turns, you gain one Zeal Die for each hostile creature within your aura. You can use these Dice to do two things:
 
 **Divine Smite.** When you Strike, you can expend any number of Zeal Dice. The Strike deals additional Radiant damage equal to the total rolled.
 
-**Zealous Benediction.** When you Strike, you can expend two Zeal Dice to heal a creature within your aura for **1 Stamina or Flesh** (including possibly yourself).
+**Zealous Benediction.** When you Strike, you can expend two Zeal Dice to heal an ally within your aura for **1 Stamina or Flesh**.
 
 ## Spellcasting: 2
 
-At 2nd level, you learn three Spell Formulas. You learn additional formulas as specified by your class boons.
+At 2nd level, you learn two Spell Formulas. You learn additional formulas as specified by your class boons.
 
 You cast spells by combining a Formula with a Delivery. The Formula determines the spell's effect, while the Delivery determines its targets or area. Casting takes at least 1 Action, and for each Action you devote to casting, you may invest up to 2 Strain. Each Strain spent on damage adds 1d4 damage of the spell's type, while a spell's effect requires 2 Strain to activate. You may also spend Strain to modify a spell's Delivery. The spell takes effect when you finish casting.
 

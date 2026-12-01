@@ -8,26 +8,26 @@ Iconic Spellblades:
 
 | Level | Boon                    | Features                                  |
 | ----- | ----------------------- | ----------------------------------------- |
-| 1st   | Minor Perk              | Fighting Style                            |
-| 2nd   | Moderate Perk, 2 Spells | Cantrips, Arcanum Charges, Cantrip Strike |
-| 3rd   | Major Perk              |                                           |
-| 4th   | New Spell               |                                           |
-| 5th   | 2 Minor Perks           |                                           |
-| 6th   | +1 Stamina              | Arcane Reflexes                           |
-| 7th   | Major Perk              |                                           |
-| 8th   | New Spell               |                                           |
-| 9th   | Moderate Perk           | Charge Capacity Increase                  |
-| 10th  | +1 Flesh                | Potent Cantrip Strike                     |
-| 11th  | 2 Minor Perks           | Weave Strike                              |
-| 12th  | New Spell               |                                           |
-| 13th  | Major Perk              | Sharp Mind                                |
-| 14th  | +1 Stamina              |                                           |
-| 15th  | 2 Minor Perks           |                                           |
-| 16th  | New Spell               |                                           |
-| 17th  | Moderate Perk           | Weave Strike Mastery                      |
-| 18th  | +1 Stamina              | Arcane Synthesis                          |
-| 19th  | Major Perk              |                                           |
-| 20th  | New Spell               |                                           |
+| I     | Minor Perk              | Fighting Style                            |
+| II    | Moderate Perk, 2 Spells | Cantrips, Arcanum Charges, Cantrip Strike |
+| III   | Major Perk              |                                           |
+| IV    | New Spell               |                                           |
+| V     | 2 Minor Perks           | -                                         |
+| VI    | +1 Stamina              | Arcane Reflexes                           |
+| VII   | Major Perk              |                                           |
+| VIII  | New Spell               |                                           |
+| IX    | Moderate Perk           | Charge Capacity Increase                  |
+| X     | +1 Flesh                | Potent Cantrip Strike                     |
+| XI    | 2 Minor Perks           | Weave Strike                              |
+| XII   | New Spell               |                                           |
+| XIII  | Major Perk              | Sharp Mind                                |
+| XIV   | +1 Stamina              | -                                         |
+| XV    | 2 Minor Perks           |                                           |
+| XVI   | New Spell               |                                           |
+| XVII  | Moderate Perk           | Weave Strike Mastery                      |
+| XVIII | +1 Stamin               | Arcane Synthesis                          |
+| XIX   | Major Perk              |                                           |
+| XX    | New Spell               | -                                         |
 
 ## Physical and Mental Modifiers: 0
 
