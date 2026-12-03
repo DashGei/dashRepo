@@ -115,3 +115,8 @@ For example, the average damage for a Threat -2's damage effect is 7. The Hostil
 
 Because they took 2 Actions the damage should be increased by 2.5 to roughly 17.5, but the cone effect would cost the Hostile 5 average damage so the total damage becomes 12.5
 
+# Group Threat
+
+In order 
+
+For every 1 hostile creature above 4 in battle, their si

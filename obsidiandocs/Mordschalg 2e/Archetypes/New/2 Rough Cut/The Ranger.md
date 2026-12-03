@@ -41,7 +41,7 @@ A Ranger does not need to be a woodsman, archer, or spellcaster. A Ranger is def
 |    17 | Moderate Perk      | 1d10          | Analyzed             |
 |    18 | +1 Stamina         | 1d10          | Feral Senses         |
 |    19 | Major Perk         | 1d10          |                      |
-|    20 | Stance             | 1d12z         | Lord of the Land     |
+|    20 | Stance             | 1d12          | Lord of the Land     |
 ## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen** or **Instinct** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Ranger features refers to your Physical Modifier or Mental Modifier.

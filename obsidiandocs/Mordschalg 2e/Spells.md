@@ -2,6 +2,23 @@
 
 Magic allows you to shape the world through spells, each formed from a **Formula** and a **Delivery**. The formula determines what the spell does, while the delivery determines which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's damage, enlarge its area, reach additional targets, or strengthen certain effects.
 
+## Casting a Spell(v.2)
+
+Casting a spell takes 2 Actions, wherein you may spend up to 3 Strain on the damage or delivery.
+
+For each Strain you devote to damage, all targets of the spell take 2 damage dice. The size of these dice depend on what class your character is.
+
+| Class      | Die |
+| ---------- | --- |
+| Conduit    | d8  |
+| Druid      | d8  |
+| Faithful   | d8  |
+| Wizard     | d8  |
+| Paladin    | d6  |
+| Spellblade | d6  |
+
+Spending Strain on the spell's delivery affects the area of the spell
+
 ## Casting a Spell
 
 Casting a spell takes at least 1 Action. You may devote additional Actions to the casting to invest more Strain before the spell takes effect. For every Action you spend casting a spell, you can invest up to 2 Strain in it. The spell resolves when you finish casting.
@@ -31,7 +48,7 @@ A spell's Delivery determines its initial range, shape, and number of targets. Y
 | -------- | ---- | --------------------------- |
 | Aura     | 1    | +2 per 1m radius            |
 | Cone     | 2    | +2 per additional 1m length |
-| Cube     | 1    | +1 per additional 1m cube   |
+| Cube     | 1    | +1 per additional 1m length |
 | Imbue    | 0    | +2 per additional target    |
 | Line     | 1    | +1 per 2m length            |
 | Bolt     | 0    | +2 per additional target    |
@@ -42,11 +59,11 @@ A spell's Delivery determines its initial range, shape, and number of targets. Y
 
 - **Cone** - A 3-meter cone extending in front of you.
 
-- **Cube** - A 1-meter cube 
+- **Cube** - A 2-meter cube 
 
 - **Imbue** - Targets a weapon within 12m. A creature struck with the weapon becomes targeted by the spell, but the damage dice are one size smaller.
 
-- **Line** - A 1m-wide, 4m-long, 2m-tall area extending from you.
+- **Line** - A 1m-wide, 6m-long, 2m-tall area extending from you.
 
 - **Bolt** - Strike a creature within 12m who is the target.
 

@@ -2,21 +2,21 @@
 
 
 ## Blaang Territory
-**43% of city ⋄ Mining**
+**39% of city ⋄ Mining**
 
 
 ## Elwei Territory
-**29% of city ⋄ Manufacturing**
+**31% of city ⋄ Manufacturing**
 
 
 ## Rockmund Territory
-**7% of city ⋄ Business and High Income**
+**8% of city ⋄ Business and High Income**
 
 
 International businessman Kethy Rockmund 
 
 ## Kelp Territory
-**21% of city ⋄ Food and Imports**
+**22% of city ⋄ Food and Imports**
 
 
 
@@ -27,7 +27,7 @@ International businessman Kethy Rockmund
 
 Ko'ar Tai is the largest city on Gaia—a vertical metropolis of 4.5 million souls built across and down the walls of a massive marine trench. Above, mostly uninhabited volcanic islands rise from the sea, their peaks shrouded in steam and ash. Below, the trench plunges into darkness, its walls veined with metal ore and its depths lit by the orange glow of smelters.
 
-The city is Victorian in spirit: ironwork and brass, gas lamps (alchemical and bioluminescent), steam-driven machinery, rigid class distinctions, and a culture of manners and appearances. But it is also aquatic—every street is a current, every building is pressurized, and every citizen knows how to move in three dimensions. Sea elves, tritons, dragonborn, and water genasi make up the bulk of the population, with surface traders and deep-dwelling emissaries adding to the mix.
+The city is Victorian in spirit: ironwork and brass, gas lamps (alchemical and bioluminescent), steam-driven machinery, rigid class distinctions, and a culture of manners and appearances. But it is also aquatic—every street is a current, every building is pressurized, and every citizen knows how to move in three dimensions. Sea elves, tritons, dragonborn, and water genasi make up the bulk of the population, with surface traders adding to the mix.
 
 Four families rule Ko'ar Tai, each controlling a territory, an industry, and a private army. Their compounds are fortresses, their names are brands, and their feuds are the city's lifeblood.
 
@@ -44,6 +44,10 @@ The volcanic islands above the trench. Docks for surface trade, air-breathing em
 ### Tier 2: The Upper Trench (The Ledge)
 
 The wealthiest part of the city, clinging to the trench walls just below the surface. Gas lamps line promenades. Iron-and-glass buildings with pressurized balconies overlook the drop. Private submersibles dock at personal moorings. **Who's here:** Rockmund territory (business, high income), Garren family compound, foreign banks, luxury shops. **Sensory:** Warm currents, the hum of private generators, the scent of imported tea and perfume, the distant roar of the smelters below.
+
+### Tier 4: The Plains 
+
+Where the volcanic islands reach the ocean floor is also where the majority of the city lies. 
 
 ### Tier 3: The Mid-Trench (The Works)
 

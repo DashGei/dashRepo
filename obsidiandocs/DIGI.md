@@ -1,312 +1,263 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<label>Fighter</label>
 
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+               <item xml:id="fig" resp="#wdg" n="21">
 
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+                  <p n="1" ana="#tto">Fighters ore the strongest of characters in regards to sheer physical strength, and they are the best at hand-to-hand combat Any sort of armor or weapon is usable by fighters. Fighters may be of any alignment - good or evil, lawful or chaotic, or neutral.</p>
 
-   schematypens="http://purl.oclc.org/dsdl/schematron"?>
 
-a<TEI xmlns="http://www.tei-c.org/ns/1.0">
+            </item>
+           <label>Druid</label>
 
-   <teiHeader>
+               <item xml:id="dru" resp="#wdg" n="21">
 
-      <fileDesc>
+                  <p n="1" ana="#tto">Druids can be visualized as medieval cousins of what the ancient Celtic sect of Druids would have become had it survived the Roman conquest. They hold trees (particularly oak and ash), the sun, and the moon as deities. Mistletoe is the holy symbol of druids, and it gives power to their spells. They have an obligation to protect trees and wild plants, crops, and to a lesser extent, their human followers and animals.</p>
 
-         <titleStmt>
 
-            <title>AD&amp;D 1e Player's Handbook</title>
+            </item>
+</item>
+           <label>Paladin</label>
 
-         </titleStmt>
+               <item xml:id="pal" resp="#wdg" n="21">
 
-         <publicationStmt>
+                  <p n="1" ana="#tto">A paladin character is a fighter sub-class, but unlike normal fighters, all paladins must begin as lawful good in alignment (q.v.) and always remain lawful good or absolutely lose all of the special powers which are given to them. They have both fighting abilities and limited spell powers (at high level).</p>
 
-            <publisher>Internet Archive</publisher>
 
-            <address>
+            </item>
 
-               <addrLine>300 Funston Ave</addrLine>
 
-               <addrLine>San Francisco, California</addrLine>
+# Page 20
 
-               <addrLine>United States</addrLine>
 
-            </address>
+**The Cleric**
 
-            <availability>
+As has been stated previously in the section detailing **CHARACTER ABILITIES**, the principal attribute of a cleric is wisdom. A character must have a minimum wisdom ability score of 9 (13 if a multi-classed half-elven cleric but 9 if a multi-classed half-orc cleric). If wisdom ability is greater than 15, the character adds 10% to experience (9.v.) awarded to him or her by the referee. Example: A cleric character gains an award of 975 experience points from the DM after a successful adventure. Because the character has a wisdom ability score in excess of 15, he or she then adds 98 experience points (975 X .10 = 97.5, or 98 E.P.) to the 975, for a total of 1,073 E.P. Of course, a cleric will benefit in other ways by having a high wisdom score. He or she gains bonus spells from high wisdom, as well as a better chance to avoid the effects of certain magical attacks. 
 
-               <p>Preserved by the Internet Archive and released under an open-source license</p>
+High ability scores in strength and constitution are also desirable for a character of this class, and good dexterity is likewise of benefit.
 
-            </availability>
+This class of character bears a certain resemblance to religious orders of knighthood of medieval times. The cleric has an eight-sided die (d8) per level to determine how many hit points (q.v.) he or she has. The cleric is dedicated to a deity, or deities, and at the same time a skilled combatant at arms. The cleric can be of any alignment (q.v.) save (true) neutral (see Druid hereafter) alignment, depending upon that of the deity the cleric serves. All clerics have certain holy symbols which aid them and give power to their spells. All are likewise forbidden to use edged and/or pointed weapons which shed blood. All clerics have their own spells, bestowed upon them by their deity for correct and diligent prayers and deeds.
 
-         </publicationStmt>
+A study of the spells usable by clerics (see **CHARACTER SPELLS**) will convey the main purpose of the cleric. That is, the cleric serves to fortify, protect, and revitalize. The cleric also has a limited number of attack spells, some of which are simply the reverse form of curative incantations. Note that all spells must be spoken or read aloud. In addition, the cleric has the ability to wear armor, carry effective weaponry, and engage in hand-to-hand (melee) combat with a reasonable chance of success. Another important attribute of the cleric is the ability to turn away (or actually command into service) the *undead* and less powerful *demons* and *devils*.
 
-         <sourceDesc>
+The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons, spectres, wights, wraiths, vampires, and zombies. These creatures, as well as demons and devils. are detailed in ADVANCED  DUNGEONS &amp; DRAGONS; MONSTER MANUAL. The matrix showing what effect clerics of various levels have upon such creatures is for use by the Dungeon Master only. As a rule of thumb, a cleric is effective against any undead monster whose hit dice are not greater than those of the cleric. Only high level clerics have any hope of driving away or influencing demons or devils.
 
-            <bibl>
+Only humans will normally hove clericism as their sole class: thus they are the only clerics with unlimited advancement in level.
 
-               <title>AD&amp;D Player's Handbook</title>
+Clerics have nearly as good a prospect of success in melee combat as fighters (the best in such situations). They move upwards in combat ability in steps consisting of three ability levels. Similarly, they make *saving throws* (q.v.) against magical and poison attacks in like steps.
 
-               <author>Gary Gygax</author>
+Clerics can employ a fair number of magic items including most potions; clerical and "protection" scrolls; most rings; some wands, rods, and staves; many other magical items; and all of the non-edged, non-pointed magical weaponry. As they are able to wear armor, clerics can employ all forms of magic and magic shields, too.
 
-               <publisher>Random House, Inc</publisher>
+When a cleric achieves 8th level (Patriarch or Matriarch) he or she automatically attracts followers if the cleric establishes a place of worship — a building of not less than 2,000 square feet in floor area and serve without pay so long as the cleric does not change deities and/or alignment. These followers number between 20 and 200 (wd10, totaled, and multiplied by 10). In addition, there will be followers who are *men-at-arms* (q.v.), and your referee will relay the types and numbers at the appropriate time.
 
-               <address>
+Upon reaching 9th level (High Priest or High Priestess), the cleric has the option of constructing a religious stronghold. This fortified place must contain a large temple, cathedral, or church of not less than 2500 square feet on the ground floor. It can be a castle, a monastery, an abbey or the like. It must be dedicated to the cleric's deity (or deities). The cost of construction will be only one-half the usual for such a place because of religious help. If the cleric then clears the surrounding territory and humans dwell in this area, there will be a monthly revenue of 9 silver pieces per inhabitant from trade, taxation, and tithes.
 
-                  <addrLine>TSR Hobbies, POB 756</addrLine>
-
-                  <addrLine>Lake Geneva, WI 53147</addrLine>
-
-               </address>
-
-               <date when="1978">1978</date>
-
-            </bibl>
-
-         </sourceDesc>
-
-      </fileDesc>
-
-   </teiHeader>
-
-   <text>
-
-      <body>
-
-         *The number in parentheses is the number of chances out of six for the fighter to be able to force open a locked, barred, magically held, or wizard locked
-
-door, but only one attempt ever (per door) may be made, and if it fails no further attempts can succeed.
-
-Notes Regarding Strength Table II:
-
-Hit Probability adjustments refer to the score generated by dice roll in
-
-melee combat. Subtraction from or addition to the number rolled is made
-
-according to the table as applicable. (A full listing of combat tables
-
-appears in the DUNGEON MASTERS GUIDE.)
-
-Damage Adjustment likewise applies to melee combat. The damage done
-
-by scoring a successful hit on an opponent is adjusted downwards or
-
-upwards as applicable. Thus, if a hit would normally score 1-6 points of
-
-damage upon the opponent, and the character's strength was only 3, the
-
-actual damage done would be reduced by 1 point; but, on the other hand,
-
-if the attacker had strength of 18/00, the actual damage done would be
-
-adiusted upwards by 6 hit points, and possible damage would jump from
-
-1-6 to 7-1 2.
-
-Weight Allowance is given in number of gold pieces over and above the
-
-maximum normally stated for unencumbered movement. (See
-
-MOVEMENT.) The conversion ratio of gold pieces to pounds of weight is 10
-
-to 1. If a character could normally carry 500 gold pieces without
-
-encumbrance, but the character had strength of 17 instead of the normal 8-
-
-11 range, 1,OOO gold pieces could be carried without incurring movement
-
-penalty.
-
-Open Doors indicates the number of chances out of 6 which the character
-
-has of opening a stuck or heavy door on that try. Successive attempts may
-
-be made at no penalty with regard to damage to the character attempting
-
-to force the door open, but each such attempt requires time and makes
-
-considerable noise.
-
-Bend bars/lift Gates states the percentage chance the character has of
-
-bending normal soft iron bars or of lifting a vertically moving gate (such as
-
-a small portcullis barring a passage). The attempt may be made but once,
-
-and if the score required is not made, the character will never succeed in
-
-the task. Example: A character with 16 strength is trapped in a dead end
-
-passoge by a set of iron bars which drop down from the ceiling when a
-
-stone slab is stepped on and triggers the release of the gate. The character
-
-first attempts to lift the gate, a roll of 01-10 indicating success, but the
-
-percentile dice come up 74, so failure is indicated. The character next
-
-attempts to bend the bars in order to squeeze between them, the
-
-percentage chance of success is the same as for lifting the gate, and this
-
-time a 07 is rolled, so the character slips out and is free.
-
-9
-
-      </body>
-
-   </text>
-
-</TEI>
-
-
-
-
-# Page 10
-
-intelligence: Intelligence is quite similar to what is currently known as intelligence quotient, but it also includes mnemonic ability, reasoning, and learning ability outside those measured by the written word. Intelligence dictates the number of languages in which the character is able to converse.* Moreover, intelligence is the forte of magic-users, for they must be perspicacious in order to correctly understand magic and memorize spells. Therefore, intelligence is the major characteristic of magic-users, and those with intelligence of 16 or more gain a bonus of 10% of earned experience. Spells above 4th level cannot be learned by magic-users with minimal intelligence, and intelligence similarly dictates how many spells may be known and what level spells may be known, for only the highest intelligence is able to comprehend the mighty magics contained in 9th level spells. The tables below allow ready assimilation of the effects of intelligence on all characters - and with regard to magic-users in particular.
-
-*Non-human characters typically are able to speak more languages than are human characters, but intelligence likewise affects the upper limit of their abilities as well, and there are racial limitations. (See **CHARACTER RACES.**) **INTELLIGENCE TABLE 1**
+**CLERICS TABLE I**
 
 
 |     |     |
 | --- | --- |
 |     |     |
+225,000 experience points per level for each additional level beyond the 11th. 
 
+Clerics gain 2 h.p. per level after the 9th.
 
-**INTELLIGENCE TABLE II.: ABILITY FOR MAGIC-USER**
-
-
-|     |     |
-| --- | --- |
-|     |     |
-
-**Notes Regarding Intelligence Table II:** 
-
-Each and every magic-user character must employ the Table in order to determine which and how many of each group of spells (by level) he or she can learn. At first, only the 1st level group of spells are checked. Successive level groups are checked only when the character reaches a level at which the appropriate group of spells is usable by him or her.
-
-Chance to Know Each Listed Spell pertains to the percentage chance the character has by reason of his or her intelligence to learn any given spell in the level group. The character may select spells desired in any order he or she wishes. Each spell may be checked only once. Percentile dice are rolled, and if the number generated is equal to or less than the percentage chance shown, then the character can learn and thus know that spell (it may be in his or her spell books - explained hereafter). Example: A character with an intelligence of 12 desires to know a charm person spell that he finds in a book or scroll, percentile dice are rolled, but the number generated is 52, so that spell is not understood and can not be used by the character (see, however, the paragraph below regarding the minimum number of spells knowable). Minimum Number of Spells/Level states the fewest number of spells by level group a magic-user can learn. If one complete check through the entire group fails to generate the minimum number applicable according to intelligence score, the character may selectively go back through the group, checking each spell not able to be learned once again. This process continues until the minimum number requirement has been fulfilled. This means, then, that certain spells, when located, can be learned - while certain other spells can never be learned and the dice rolls indicate which ones are in each category. Example: The magic-user mentioned above who was unable to learn a charm person spell also fails to meet the minimum number of spells he or she can learn. The character then begins again on the list of 1st level spells, opts to see if this time charm person is able to be learned, rolls 04, and has acquired the ability to learn the spell. If and when the character locates such a spell, he or she will be capable of learning it. Maximum Number of Spells/Level is the obverse of the minimum number which can be known. According to the character’s intelligence, this maximum number which the magic-user can possibly know (have in his or her spell books) varies from 6 to an unlimited number. As soon as this maximum is reached, the character may not check any further in the level group. Change in Intelligence: If intelligence goes down or up for any reason, and such change is relatively permanent, the magic-user must check again as explained above far known spells by level group. Acquisition of Heretofore Unknown Spells: Although the magic-user must immediately cease checking to determine if spells are known after the first complete check of each spell in the level group, or immediately thereafter during successive checks when the minimum number of spells which can be known is reached, it is possible to acquire knowledge of additional spells previously unknown as long as this does not violate the maximum number of spells which can be known. New spells can be gained from captured or otherwise acquired spell books or from scrolls of magic spells. In the latter event the scroll is destroyed in learning and knowing the new spell or spells. (This subject is detailed more fully in the section explaining magic-users as characters.)
-
-# Page 11
-
-Wisdom: Wisdom is a composite term for the character’s enlightenment, judgement, wile, will power, and (to a certain extent) intuitiveness. It has a certain effect on saving throws against some magical attack modes. It is of utmost importance to clerics, their major characteristic, and those with wisdom of 16 or greater add 10% to earned experience. Furthermore, clerics with exceptional wisdom (16 or greater) also gain bonus spells over and above the number they are normally able to use. The two tables which follow detail the information pertaining to the effects of wisdom. 
-
-**WISDOM TABLE I.**
-
-|     |     |
-| --- | --- |
-|     |     |
-**Wisdom:** Wisdom is a composite term for the character’s enlightenment, judgement, wile, will power, and (to a certain extent) intuitiveness. It has a certain effect on saving throws against some magical attack modes. It is of utmost importance to clerics, their maior characteristic, and those with wisdom of 16 or greater add 10% to earned experience. Furthermore, clerics with exceptional wisdom (16 or greater) also gain bonus spells over and above the number they are normally able to use. The two tables which follow detail the information pertaining to the effects of wisdom.
-
-**WISDOM TABLE I**
+**SPELLS USABLE BY CLASS AND LEVEL-CLERICS**
 
 
 |     |     |
 | --- | --- |
 |     |     |
-*This adjustment applies to the saving throw of the character in question, the penalfy for low wisdom, or the bonus for high wisdom, being used to alter the result of the die roll accordingly. The adjustment applies only to mental attack forms involving will force, i.e. beguiling, charming, fear, hypnosis, illusion, magic jarring, mass charming, phantasmal forces, possession, rulership, suggestion, telepathic attack, etc.
+*Usable only by clerics of 17 or greater wisdom 
+**Usable only by clerics of 18 or greater wisdom
+
+**The Druid**
+
+The druid is a sub-class of clerics. They are the only absolute neutrals (see **ALIGNMENT**), viewing good and evil, law and chaos, as balancing forces of nature which are necessary for the continuation of all things. As priests of nature, they must have a minimum wisdom of 12 and a charisma of 15. Both of these major attributes must exceed 15 if a druid is to gain a 10% bonus to earned experience.
+
+It will be noted that the spells usable by druids are more attuned to nature and the outdoors than are the spells of other clerics or magic-users.
+
+# Page 21
+
+Nonetheless, druids serve to strengthen, protect, and revitalize as the usual cleric does. The more powerful druidic spells, as well as their wider range of weaponry, make up for the fact that druids are unable to use any armor or shields other than leather armor and wooden shields (metallic armor spoils their magical powers). They must speak or read spells aloud. Due to their involvement with living, growing things, druids have no power to turn or control undead, demons, or devils. 
+
+Druids can be visualized as medieval cousins of what the ancient Celtic sect of Druids would have become had it survived the Roman conquest. They hold trees (particularly oak and ash), the sun, and the moon as deities. Mistletoe is the holy symbol of druids, and it gives power to their spells. They have an obligation to protect trees and wild plants, crops, and to a lesser extent, their human followers and animals. Thus, druids will never destroy woodlands or crops no matter what the circumstances. Even though a woods, for example, were evilly hostile, druids would not destroy it, although nothing would prevent them from changing the nature of the place if the desire and wherewithal existed. In similar fashion, they avoid slaying wild animals or even domestic ones except as necessary for self-preservation and sustenance. 
+
+If druids observe any creature destroying their charges, the druids are unlikely to risk their lives to prevent the destruction. Rather, it is probable that the druids will seek retribution and revenge at a later date as opportunity presents itself. 
+
+In connection with their nature worship, druids have certain innate powers which are gained at higher level. At 3rd level (Initiate of the 1st Circle), a druid gains the following obilities:
+
+ 1. Identification of plant type
+
+ 2. Identification of animal type
+
+ 3. Identification of pure water
+
+ 4. Power to pass through overgrown areas (undergrowth of tangled thorns, briar patches, etc.) without leaving a discernible trail and at normal movement rate (q.v.)
+
+At 7th level (Initiate of the 5th Circle), the following additional powers are gained:
+
+ 1. Immunity from charm spells cast by any creature basically associated with the woodlands, i.e. dryads, nixies, sylphs, etc.
+ 2. Ability to change form up to three times per day, actually becoming, in all respects save the mind, a reptile, bird or mammal.
+ A. Each type of creature form can be assumed but once per day.
+
+ B. The size of creature form assumed con vary from as small as        a bullfrog, bluejay or bat to as large as a large snake, an                    eagle, or o black bear (about double the weight of the druid).
+
+ C. Each assumption of a new form removes from 10% to 60%           (d6, multiply by 10) of the hit points of damage, if any, the            druid has sustained prior to changing form.
+
+Druids have their own secret language, and all speak it in addition to their other tongues (alignment, common, and others known). Upon becoming a 3rd level druid (Initiate of the 1st Circle), and with each level increase thereafter, a druid gains a language of his choice: centaur, dryad, elvish, faun, gnome, green dragon, hill giant, lizardman, manticore, nixie, pixie, sprite, treantish.
+
+In melee combat, druids fight as clerics, but they do suffer somewhat from their inability to wear protective armor of metal. They likewise make saving throws (9.v.) as clerics, but against fire and lightning (electrical) attacks they get a bonus of +2 on their dice rolls.
+
+Druids can use those magic items not otherwise proscribed which are for all classes and those for regular clerics which are not written, i.e. books and scrolls. 
+
+At the upper levels there are only a limited number of characters. At 12th level (Druid) there can be but nine of these nature priests. Each such 12th level druid is the leader of a body of lesser druids and will have an entourage of three of their underlings, i.e. the lowest (in experience) Druid (12th level) will have three Aspirants (1st level) to serve him or her, while the highest (in experience) will have three Initiates of the 7th Circle (9th level). Initiates of the 8th and 9th Circles are under direct supervision of the three Archdruids and The Great Druid respectively.
+
+Above all other druids is a lone figure, The Great Druid. The supreme druid is always attended by nine Initiates of the 9th Circle.
+
+(Note: It is possible that other henchmen and hirelings, as well as worshippers, will be found with any particular druid. All servitors of upper-level druids are faithful protectors. They are not otherwise considered henchmen (q.v.) per se.) 
+
+At such time as a druid class player character attains experience points sufficient to advance him or her to Druid (12th level), the corresponding powers are gained only:
+
+ 1. If there are currently fewer than nine other characters of Druid level, or
+
+ 2. The player character bests one of the nine Druid level characters in spell or hand-to-hand combat. If the combat is not mortal, the losing combatant drops the exact number of experience points necessary to place him or her in the beginning of the next lower level.
+
+If the player character succeeds, he or she becomes a Druid, with full powers, and the former Druid (assuming case 2, above) becomes an Initiate of the 9th Circle. If the player character loses, he or she remains at lower level and actually has fewer experience points in the bargain. 
+
+This process is repeated with respect to a Druid becoming an Archdruid and for an Archdruid becoming the Great Druid. Multiple attempts to move upwards are possible as long as the character survives.
+
+**DRUIDS (Clerics) TABLE I.**
+
+|     |     |
+| --- | --- |
+|     |     |
+**SPELLS USABLE BY CLASS AND LEVEL—DRUIDS (CLERICS)**
+
+|     |     |
+| --- | --- |
+|     |     |
+# Page 22
+
+Druids as a class do not dwell permanently in castles, or even in cities or towns. All druids prefer to live in scared groves, dwelling in sod, log, or stone buildings of smallish size. When attaining levels above the 1 lth, characters will generally inhabit building complexes set in woodlands and similar natural surroundings.
+
+**The Fighter**
+
+The principal attribute of a fighter is strength. To become a fighter, a character must have a minimum strength of 9 and a constitution of 7 or greater. A good dexterity rating is also highly desirable. If a fighter has strength above 15, he or she adds 10% to experience points awarded by the Dungeon Master. Also, high strength gives the fighter a better chance to hit an opponent and causes an increased amount of damage. 
+
+Fighters have a ten-sided die (d10) for determination of their hit points per level. No other class of character (save the paladin and r​anger (qq.v.) sub-classes of fighters) is so strong in this regard. Fighters ore the strongest of characters in regards to sheer physical strength, and they are the best at hand-to-hand combat Any sort of armor or weapon is usable by fighters. Fighters may be of any alignment - good or evil, lawful or chaotic, or neutral. 
+
+Although fighters do not have magic spells to use, their armor and weapons can compensate. They have the most advantageous combat table and generally have good saving throw (q.v.) possibilities as well. 
+
+Fighters can employ many magical items, including potions; "protection" scrolls; many rings; a few wands; one rod; many other magic items; and all forms of armor, shields and weapons. 
+
+When a fighter attains 9th level (Lord), he or she may opt to establish a freehold. This is done by building some type of castle and clearing the area in a radius of 20 to 50 miles around the stronghold, making it free from a11 sorts of hostile creatures. Whenever such a freehold is established and cleared, the fighter will:
+
+ 1.  Automatically attract a body of men-at-arms led by an above average fighter. These men will serve as mercenaries so long as the fighter maintains his or her freehold and pays the men-at-arms; and
+ 2. Collect a monthly revenue of 7 silver pieces for each and every inhabitant of the freehold due to trade, tariffs, and taxes.
+
+**FIGHTERS TABLE**
 
 
 |     |     |
 | --- | --- |
 |     |     |
-**WISDOM TABLE II.: ADJUSTMENTS FOR CLERICS**
+250,000 experience points per level for each additional level beyond the 11th. 
+
+Fighters gain 3 h.p. per level after the 9th.
+
+**The Paladin**
+
+A paladin character is a fighter sub-class, but unlike normal fighters, all paladins must begin as lawful good in alignment (q.v.) and always remain lawful good or absolutely lose all of the special powers which are given to them. They have both fighting abilities and limited spell powers (at high level). To become a paladin a character must be human, have a strength of not less than 12, a minimum intelligence of 9, a wisdom of 13 or more, a minimum constitution of 9, and not less than 17 charisma. If a paladin has
+
+both strength and wisdom in excess of 15, he or she gains the benefit of adding 10% to the experience points awarded by the Dungeon Master. 
+
+Law and good deeds are the meat and drink of paladins. If they ever knowingly perform an act which is chaotic in nature, they must seek a high level (7th or above) cleric of lawful good alignment, confess their sin, and do penance as prescribed by the cleric. If a paladin should ever knowingly and willingly perform on evil act, he or she loses the status of paladinhood immediately and irrevocably All benefits are then lost, and no deed or magic can restore the character to paladinhood; he or she is everafter a fighter.
+
+The benefits of a paladin are:
+
+ 1. Detect evil at up to 60' distance, as often as desired, but only when the paladin is concentrating on determining the presence of evil and seeking to detect it in the right general direction.
+ 2.  Make all *saving throws* (q.v.) at +2 on the dice.
+ 3. Immunity to all forms of disease
+ 4. The ability to "lay on hands", either on others, or on his or her own person, to cure wounds; this heals 2 hit points of damage per level of experience the paladin has attained, but laying on hands can be performed but once per day.
+ 5. The ability to cure disease of any sort; this can be done once per week for each five levels of experience the paladin has attained, i.e. at levels 1 through 5 one disease per week, at levels 6 through 10 two diseases, at levels 11 through 15 three diseases, ect.
+ 6. The continuing emanation of protection from evil (see **CHARACTER SPELLS**) in a 1" radius round the paladin.
+
+Furthermore:
+
+ 7. At 3rd level, the paladin gains the power to affect undead and devils and demons as if he or she were a 1 st level cleric, and this power goes upwards with each level of experience the paladin gains; sa at 4th level the effect is that of a 2nd level cleric, at 5th it is that of a 3rd level cleric, etc. (See The Cleric above.)
+ 8. At 4th level — or at any time thereafter — the paladin may call for his warhorse; this creature is an intelligent heavy warhorse, with 5 +5 hit dice (5d8 plus 5 hit points), AC 5, and the speed of a medium warhorse (18"); it will magically appear, but only one such animal is available every ten years, so that if the first is lost the paladin must wait until the end of the period for another.
+ 9. If a paladin has a "Holy Sword" (a special Magic Sword which your referee is aware of and will explain to you if the need arises), he or she projects a circle of power 1" in diameter when the Holy Sword is unsheathed and held; and this power dispels magic (see **CHARACTER SPELLS**, dispel magic) at the level of magic use equal to the experience level of the paladin.
+ 10. At 9th level (through 20th level) of experience, paladins gain the ability to employ cleric spells (q.v.). They may never use scrolls of spells, however, except those normally usable by fighters.
+
+The following strictures apply to paladins:
+
+ 1. They may never retain more than ten magic items; these may never exceed: 
+		armor, 1 (suit) 
+		shield, 1
+		weapons*, 4
+		any other magic items, 4
+
+*these include daggers, swords, etc.; and such items as magic bows and magic arrows are considered as but 1 weapon
+
+d
+
+This class of character bears a certain resemblance to religious orders of knighthood of medieval times... The cleric is dedicated to a deity, or deities, and at the same time a skilled combatant at arms. 
+
+The cleric can be of any alignment (q.v.) save (true) neutral (see Druid hereafter) alignment, depending upon that of the deity the cleric serves.
+
+All clerics have certain holy symbols which aid them and give power to their spells. All are likewise forbidden to use edged and/or pointed weapons which shed blood. All clerics have their own spells, bestowed upon them by their deity for correct and diligent prayers and deeds.
 
 
-|     |     |
-| --- | --- |
-|     |     |
 
-**Notes Regarding Wisdom Table II:**
+2. They will never retain wealth, keeping only sufficient treasures to support themselves in a modest manner, pay henchmen, men-at-arms, and servitors, and to construct or maintain a small castle. (Your DM will give details of this as necessary.) Excess is given away, as is the tithe (see 3. below). 
+3. An immediate tithe (10%) of all income - be it treasure, wages, or whatever - must be given to whatever charitable religious institution (not a clerical player character) of lawful good alignment the paladin selects.
+4. Paladins will have henchmen of lawful good alignment and none other; they will associate only with characters and creatures of good alignment; paladins can join a company of adventurers which contains non-evil neutrals only on a single expedition basis, and only if some end which will further the cause of lawful good is purposed. 
+5. If possible, paladins will take service or form an alliance with lawful good characters, whether players or not, who are clerics or fighters (of noble status).
 
-*Spell Bonus* indicates the number of additional spells the cleric is entitled to according to wisdom ability score. Note that these spells are only available when the cleric is entitled to spells of the applicable level. Bonus spells are cumulative, so a cleric with 14 wisdom is entitled to two 1st level bonus spells, one with 15 wisdom has two 1st and one 2nd level bonus spells, etc.
+Paladins do not attract a body of men-at-arms to service as do regular fighters.
 
-Chance of *Spell Failure* states the percentage chance of failure clerics with low wisdom risk when casting spells. To determine if a spell fails, percentile dice are rolled, and if the number generated is equal to or less than the number shown for failure, the spell is expended and has absolutely no effect whatsoever.
+**PALADINS (FIGHTERS) TABLE I.**
 
-For additional information regarding clerics, see the section pertaining to clerics as characters given hereafter
-(**CHARACTER CLASSES**).
+<!-- table -->
 
-**Dexterity**: Dexterity encompasses a number of physical attributes including hand-eye coordination, agility, reflexes, precision, balance, and speed of movement. A high dexterity indicates superiority in all of the above attributes, while a low dexterity might well indicate that one of these attributes is actually superior, but that the others are very poor. Dexterity affects a11 characters with regard to initiative in attack, the projection of missiles from hand or other means, and in defensive measures. Dexterity is the major characteristic of the thief class of character, and it affects their professional activities (such as picking pockets, opening lacks, and so forth) accordingly. Thieves with a dexterity ability score of 16 or more gain a bonus of 10% of earned experience. The two tables which follow outline the effects of dexterity on characters.
+350,000 experience points per level for each additional level above the 11th.
 
-**DEXTERITY TABLE I.**
+Paladins gain 3 h.p. per level after the 9th.
 
+**SPELLS USABLE BY CLASS AND LEVEL — PALADINS (FIGHTERS)**
 
-|     |     |
-| --- | --- |
-|     |     |
-**Notes Regarding Dexterity Table I:**
+*Maximum spell ability
 
-*Reaction/Attacking Adjustment* is the penalty or bonus for both surprise (q.v.) situations and missile combat attacks.
+**The R​anger**
 
-*Defensive Adjustment* refers to the penalty or bonus applicable to a character’s saving throws against certain forms of attack (such as fire ball, lightning bolts, etc.) due to dodging ability. It also applies to the character‘s parrying and/or dodging ability in missile or melee combat; in this case the penalty subtracts from the armor class (q.v.) of the character, making him or her easier to hit, while the bonus adds to the defensive value of the character’s armor class, making him or her harder ta hit. For example, a character with plate moil and shield is normally treated as armor class 2; if the character has 3 dexterity, there is o +4 penalty, so the armor class changes to 6 (2 + 4). However, if the same character has a dexterity of 18, there is a bonus of -4, so armor class changes from 2 to a -2 (2 + -4 = 1, 0, -1, -2).
+R​angers are a sub-class of fighter who are adept at woodcraft, tracking, scouting, and infiltration and spying. All r​angers must be of good alignment (q.v.), although they can be lawful, chaotic, or neutral otherwise. A r​anger must have strength of not less than 13, intelligence of not less than 13, wisdom of not less than 14, and a 14 or greater constitution. If the r​anger has ability scores of greater than 15 in strength, intelligence and wisdom, he or she gains the benefit of adding 10% to experience points awarded by the referee.
 
-# Page 12
+Unlike other fighter-types, r​angers have eight-sided hit dice (d8) but at first level they get two, rather than but one, hit dice. It should also be noted that r​angers get 11 hit dice rather than the 9 of other fighter-types. In addition to considerable prowess as fighters, r​angers have druidic and magical spell capabilities when they attain high level; thus, they are very formidable opponents, for they have other abilities and benefits as well:
 
-**DEXTERITY TABLE II.: ADJUSTMENTS FOR THIEVES**
+1. When fighting humanoid-type creatures of the "giant class", listed hereafter, r​angers add 1 hit point for each level of experience they have attained to the points of damage scored when they hit in melee combat. Giant class creatures are: bugbears, ettins, giants, gnolls, goblins, hobgoblins, kobolds, ogres, ogre magi, orcs, and trolls. Example: a 5th level r​anger hits a bugbear in melee combat, and the damage done to the opponent will be according to the r​anger's weapon type, modified by strength, and +5 (for his or her experience level) because the opponent is a bugbear — a "giant class" humanoid.
+2. R​angers surprise (q.v.) opponents 50% of the time (d6, scare 1 through 3) and are themselves surprised only 16⅔% of time (d6, score 1).
+3. Tracking is possible both outdoors and underground in dungeons and like settings:
+ a. Underground the r​anger must have observed the creature to be tracked within 3 turns (30 minutes) of the commencement of tracking, and the r​anger must begin tracking at a place where the creature was observed:
 
-|     |     |
-| --- | --- |
-|     |     |
-**Notes Regarding dexterity Table II:**
+ <!-- table -->
 
-All ”Penalty or Bonus for” categories are fully detailed under CHARACTER CLASSES, Thieves. The penalties and bonuses are applied to the base chances of success for each named category. Racial adjustments for dwarves, elves, etc. are additional pluses. 
+ b. Outdoors there is a base 90% chance of a r​​anger being able to follow a creature, modified as follows:
 
-**Constitution:** Constitution is a term which encompasses the character’s physique, fitness, health, and resistance. Since constitution affects the character‘s hit dice and chances of surviving such great system shocks as being changed by magic spell or resurrected from the dead, it is of considerable importance to all classes. Constitution scores of above a certain number are necessary for becoming certain sub-classes of characters. Effects of constitution are given on the table below.
+ <!-- table -->
 
-It is of utmost importance to understand that a character’s initial constitution score is also the maximum number of times the character can be raised from the dead/resurrected, and that each such revivification reduces the character’s constitution score by 1. Although a character’s constitution can be restored to its former score, or even raised above this number, by magical means, this in no way alters the initio1 score limitation, nor does such magical change in constitution restore to the character additional chances for revivification. Thus, if a character has an initial constitution of 15, he or she can never be brought back to life by a raise dead or resurrection spell more often than 15 times. Note that a rod of resurrection is considered the same as a spell of the same sort. The 16th death is final and irrevocable without use of some other magical means such as a wish.
+ 4. At 8th level, r​​angers gain limited druidic spell ability, and additional spells are added through 17th level. 
+ 5. At 9th level r​angers gain limited magic-user spell ability, as with druidic spell ability. R​​angers cannot read druid or magic-user spells from magic scrolls in any event. 
+ 6. At 10th level (R​anger Lord), r​angers are able to employ all non-written magic items which pertain to clairaudience, clairvoyance, ESP, and telepathy. 
+ 7. Also at 10th level, each r​anger attracts a body of 2-24 followers. Note that these henchmen once lost, can never be replaced, although mercenaries can be hired, of course. These followers are determined by the DM who then informs the r​anger.
 
-**CONSTITUTION TABLE**
+The following restrictions and strictures apply to r​angers:
 
-*Bonus applies only to fighters; all other classes may be given a maximum hit point bonus adjustment for constitution of +2.
+ 1. Any change to non-good alignment immediately strips the r​anger of all benefits, and the character becomes a fighter, with eight-sided hit dice, ever after, and can never regain r​anger status. 
+ 2. R​angers may not hire men-at-arms, servants, aides, or henchmen until they attain 8th or higher level. 
+ 3. No more than three r​angers may ever operate together at any time.
+ 4. R​angers may own only those goods and treasure which they can carry on their person and/or place upon their mount; all excess must be donated to a worthy communal or institutional cause (but never to another player character). (cf. Paladin above.)
 
-**Notes Regarding Constitution Table:**
+Although r​angers do not attract a body of mercenaries to serve them when, and if, r​angers construct strongholds, they conform to the fighter class in other respects
 
-*Hit Point Adjustment* indicates the subtraction from or addition to each hit die for a character. (Hit dice are explained fully under the appropriate heading.) Note that subtraction can never reduce any hit die below 1, i.e. if a die is rolled and a 1 comes up, or if a 2 is rolled and the penalty due to constitution is -2, the die is read as 1 (hit point) regardless of subtractions. Note also that the only class of characters which is entitled to bonuses above +2 per hit die is fighters (including the fighter sub-classes paladins and rangers ). Thus, even though o cleric, magic-user, or thief has a constitution of 17 or 18, the additional hit points for each hit die due to superior constitution is +2. 
+**R​ANGERS (FIGHTERS) TABLE I.**
 
-*System Shock Survival* states the percentage chance the character has of surviving the following forms of magical attacks (or simple application of the magic): aging, petrification (including flesh to stone spell), polymorph any object polymorph others. Example: The wicked necromancer polymorphs (others) his hireling into a giant roc, with the rather foolish agreement of the changee; the hireling must make a saving throw based on his consitution score using the table above. Assuming he survives, o further saving throw would hove to be made if he was again polymorphed or dispelled back to original form. The saving throw must be equal to or less than the percentage shown. 
-
-*Resurrection Survival* shows the percentage chance the character has of being successfully raised from the dead or resurrected by a cleric. The score of the percentile dice must be equal to or less than the number shown on the table, or the character fails to be revivified and is completely and totally dead forever. Remember that a character can never be raised from the dead resurrected a total.
-
-# Page 13
-
-**Charisma:** Charisma is the measure of the character's combined physical attractiveness, persuasiveness, and personal magnetism. A generally nonbeautiful character can have a very high charisma due to strong measures of the other two aspects of charisma. It is important to all characters, as it has an effect on dealings with others, principally non-player characters, mercenary hirelings, prospective retainers, and monsters. It absolutely dictates the total number of henchmen a character is able to retain. It affects loyalty of a11 hirelings and retainers. It is the key to leadership. The following table expresses the facts regarding charisma scores.
-
-|     |     |
-| --- | --- |
-|     |     |
-**CHARISMA TABLE**
-
-|     |     |
-| --- | --- |
-|     |     |
-*Charisma maximum applies only with respect to non-dwarves (see half-orcs (see **CHARACTER RACES**, Half-Orcs). **CHARACTER RACES**, Dwarves).
-
-**CHARACTER RACE TABLE I.: CHARACTER CLASS LIMITATIONS**
-
-
-|     |     |
-| --- | --- |
-|     |     |
-
-**Notes Regarding Character race Table I:**
-
-*Character Class* names are shown in capital letters if the class is major, sub-classes are shown with the first letter capitalized only. The letter or letters appearing after each class indicate the alignment (q.v.) possibilities of each character class: (**A**) means any, (**N**) means neutral only, (**LG**) means lawful good only, (**G**) means good only, (**N to E**) means any neutral to any evil alignment, (E) means evil only, and (**L**) means lawful only. (**A**)* a cleric cannot be true neutral unless of the druid subclass. 
-
-Racial Stock of Characters shows the seven races of player characters, and reading down each heading gives quick reference -- as to what classes each race is able to become in regard to their player character role. 
-
-A "no" indicates that the race cannot become the character class in question. 
-
-A "yes" indicates that the race is able to become the character class in question.
-
-**Notes Regarding Charisma Table:** 
-
-*Maximum Number of Henchmen* states the number of non-player characters who will serve as permanent retainers of the player character. It does not affect the number of mercenary soldiers, men-at-arms, servitors, and similar persons in the pay of the character. 
-
-*Loyalty Base* simply shows the subtraction from or addition to the henchmen's and other servitors' loyalty (q.v.) scores.
-
-*Reaction Adjustment* indicates the penalty or bonus due to the character because of charisma in meeting and dealing with persons and creatures encountered. For example, the character might encounter a basically neutral intelligent creature and seek to converse in order to gain some advantage. If the charisma of the character is low, he or she will be working under a handicap which will have to be overcome by generous offers and gifts if a chance of success is hoped for. On the other hand, if the character's charisma score is high, he or she will begin negotiations from a strong starting position due to charm and magnetism.
-
-**CHARACTER RACES**
-
-After a player has determined the abilities of his or her character, it is then time to decide of what racial stock the character is to be. For purposes of the game the racial stocks are limited to the following: dwarven, elven, gnome, half-elven, halfling, half-orc, and human. Each racial stock has advantages and disadvantages, although in general human is superior to the others for reasons you will discover as you read on. The Dungeon Master may have restrictions as to which races are allowed in the campaign due to the circumstances of the milieu. 
-
-Two tables for easy reference are given below in order that you can select the racial stock of your character based on abilities generated and with an eye towards what class (q.v.) of adventurer the character will be. Most non-human races are able to work in two or more classes at the same time, and some gain ability score bonuses as well, but most are limited as to how great a level they may attain in a given class, except in the case of a thief.
+ㅤ
