@@ -10,7 +10,7 @@
 
 #### Actions
 
-- **(A) Strike** 3m 🗡 Strike 2d8+2 Slash + 1d6 Stress.
+- **(A) Strike** 3m 🗡 Strike 2d8+2 Slash.
 
 - **(AA) Horrific Strike** 1m 🗡 Strike 2d12 Slash +2d8 Stress.
 

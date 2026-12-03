@@ -2,6 +2,8 @@
 
 **Blind** It cannot see and is Impaired.
 
+**Burning** It takes 2d6 Burn damage on turn start.
+
 **Charmed** It cannot willingly harm the charmer. Charmer has Weal on Presence Checks against creature.
 
 **Grappled** Its speed is 0. It can take an Action to try and break the condition's DT.

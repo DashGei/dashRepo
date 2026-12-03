@@ -10,7 +10,7 @@
 
 #### Actions
 
-- **(A) Strike** 3m 🗡 Strike 3d6+1 Slash + 1d6 Stress.
+- **(A) Strike** 3m 🗡 Strike 3d6+1 Slash.
 `dice: 3d6+1`
 - **(AA) Horrific Strike** 3m 🗡 Strike 4d12+1 Slash +2d8 Stress.
 `dice: 3d12+1`

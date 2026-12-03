@@ -10,7 +10,7 @@
 
 #### Actions
 
-- **(A) Strike** 1m 🗡 Strike 2d8 Slash + 1d4 Stress ║ 30m ➶ Strike 3d6 Pierce + 1d6 Stress.
+- **(A) Strike** 1m 🗡 Strike 2d8 Slash ║ 30m ➶ Strike 3d6 Pierce.
 
 - **(AA) Venom Arrow** 30m ➶ Strike 2d10 Slash + 1d8 Toxic. DT 4 MIG Save or Poisoned, CD d4.
 
