@@ -28,7 +28,6 @@ Iconic Champions:
 | 18    | +1 Stamina          | Expert Technique       |
 | 19    | Major Perk          |                        |
 | 20    | 2 Stances           | The Equalizer          |
-
 ## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Champion features refers to your Physical Modifier or Mental Modifier.
@@ -83,7 +82,7 @@ When the party finishes a Rest Test, you may treat its result as **one degree hi
 
 ## Eye for Victory: 5
 
-As an Action, spend 2 Strain and choose up to **4 creatures** you can see within **12m**. You then learn their maximum and current Mental Health.
+As an Action, spend 2 Strain and choose up to **4 creatures** you can see within **12m**. You then learn their PDs along with their maximum and current Mental Health.
 
 Using this Action out of combat gives you different information on the chosen creatures. The GM tells you their current disposition to you and eagerness to start combat.
 
@@ -111,7 +110,7 @@ When you succeed on a Save, all Friendlies within 3m who are making the same Sav
 
 ## Power Through II: 15
 
-As a Free Action when you are not **Miserable**, you can sacrifice 1 Mental Health in order to ignore the effects of being **Distressed** or **Irate** for the next minute.
+When you are not **Miserable**, you can sacrifice 1 Mental Health in order to ignore the effects of being **Distressed** or **Irate** for the next minute.
 
 ## Disciplined Footwork: 17
 
@@ -124,4 +123,4 @@ When your group takes their turn, one Friendly group member of your choice gains
 ## The Equalizer: 20
 
 Your inner strength and wholeness overcomes lesser attempts to alter the reality around you.
-You have Weal on Saves against all magical effects, and you are immune to all spell damage where the damage dice are **d6** or lower.
+You have Weal on Saves against all magical effects, and you are immune to all spell damage from spells cast as 1 Action.

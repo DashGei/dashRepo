@@ -1,24 +1,18 @@
 # Ko'ar Tai
 
-
 ## Blaang Territory
 **39% of city ⋄ Mining**
-
 
 ## Elwei Territory
 **31% of city ⋄ Manufacturing**
 
-
 ## Rockmund Territory
 **8% of city ⋄ Business and High Income**
-
 
 International businessman Kethy Rockmund 
 
 ## Kelp Territory
 **22% of city ⋄ Food and Imports**
-
-
 
 
 # Ko'ar Tai: The City in the Trench
@@ -41,13 +35,18 @@ The city is built in **five vertical tiers**, each with its own character:
 
 The volcanic islands above the trench. Docks for surface trade, air-breathing embassies, and the estates of those wealthy enough to afford open sky. Steam vents power the lifts that connect to the upper trench. The air here is sulfurous and warm. **Who's here:** Rockmund family (partially), foreign merchants, surface colony representatives. **Sensory:** Sunlight (filtered through ash clouds), the cry of seabirds, the clank of cargo cranes, the smell of tar and volcanic gas.
 
+The surface isles and *The Ledge* leading to the depths comprises the wealthiest of all 
+
 ### Tier 2: The Upper Trench (The Ledge)
 
 The wealthiest part of the city, clinging to the trench walls just below the surface. Gas lamps line promenades. Iron-and-glass buildings with pressurized balconies overlook the drop. Private submersibles dock at personal moorings. **Who's here:** Rockmund territory (business, high income), Garren family compound, foreign banks, luxury shops. **Sensory:** Warm currents, the hum of private generators, the scent of imported tea and perfume, the distant roar of the smelters below.
 
-### Tier 4: The Plains 
+### The Plains 
 
 Where the volcanic islands reach the ocean floor is also where the majority of the city lies. 
+For a couple of miles outside stretches moss and kelp fields, where most food is grown.
+
+
 
 ### Tier 3: The Mid-Trench (The Works)
 
@@ -220,8 +219,6 @@ Victorian manners prevail: calling cards, formal introductions, and elaborate et
 - _"Kethy Rockmund is meeting with the Kelp elders. That can't be good for Elwei."_
     
 - _"A surface ship brought something strange last week. A crate that hummed. The Kelp family took it straight to their compound."_
-    
-- _"The gods are silent. Haven't you noticed? No blessings, no omens. Just... nothing."_
 
 ---
 
@@ -245,5 +242,3 @@ Victorian manners prevail: calling cards, formal introductions, and elaborate et
 - **Class divide:** The wealthy live near the surface; the poor live near the vents. The middle tiers are the most diverse and the most tense.
     
 - **Family loyalty:** Everyone has a family. Even the poor have cousins in the mines, aunts in the factories, or siblings in the Diamond Teeth. Betrayal is personal.
-    
-- **The gods are silent:** This should be a background dread. Temples are empty, prayers go unanswered, and people are looking for something else to believe in. The Primordials are an option—and Ahmrose knows it.

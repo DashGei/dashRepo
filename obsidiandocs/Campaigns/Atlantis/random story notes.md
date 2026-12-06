@@ -1,14 +1,370 @@
-Innenza's father Zeke is cheating on their mother
+Delta Kelp, daughter of Fjord and Reef, is blind and the only heir to the Kelp family. Her guardian, Grey Prol the massive sahuagin follows her everywhere.
 
-Ahmrose ordered the Assassination of Innenza's father
+Delta knows just as well as 
 
-
-Sorin sacrifices herself, maybe temporarily? to stave off Vericellion and teleports the party to Innenza's bedroom
-
+The murder played
 
 
 
-2 Veterans, 1 Illusionist Wizard, 2 Bandit captains
+
+
+
+# The Murder of Reven Blaang: Case File
+
+## Official Record
+
+**Victim:** Reven Blaang, heir to the Blaang family, age 23  
+**Date of Death:** 12th of Harvest, 1459 A.A. (approximately 10 months before campaign start)  
+**Location:** The Tideglass Cabin, a private retreat on the volcanic isle of Vashar's Rest, approximately 40 miles from Ko'ar Tai's surface docks  
+**Official Cause of Death:** Acute cardiac arrest due to sudden barometric pressure change (a known hazard of deep-sea travel)  
+**Officiating Examiner:** Dr. Vellis Orun, a Rockmund-funded physician with no known ties to any family  
+**Inquest:** Closed after three days. No autopsy performed. Body cremated per Blaang family tradition.
+
+**Official Statement (issued jointly by Blaang and Kelp families):**  
+_"The tragic death of Reven Blaang was a natural occurrence. The pressures of the deep are unforgiving. We ask for privacy as both families mourn a beloved son, brother, and fiancé. There is no evidence of foul play, and any suggestion otherwise is a insult to his memory and a threat to the peace of our city."_
+
+**Reality:** The official story is a lie. Reven Blaang was murdered. The Blaang and Kelp families both know it (or suspect it), but neither wants war. They agreed to bury the truth. Most of Ko'ar Tai accepts that he was murdered anyway—rumors spread faster than official statements.
+
+---
+
+## The Truth
+
+### The Assassin
+
+**Name:** Cira Vex  
+**Race:** Water Genasi  
+**Occupation:** Freelance poisoner and infiltrator, formerly a Diamond Teeth "acquisition specialist"  
+**Current Status:** Dead (killed by Ahmrose's agents three weeks after the murder to tie up loose ends)  
+**Method:** Poisoned wine—a rare toxin called **Comb Kill**, derived from a deep-trench jellyfish. It causes cardiac arrest that mimics the symptoms of pressure-induced heart failure. Undetectable without a specific alchemical test that only three people in Ko'ar Tai know how to perform.
+
+**How She Did It:**
+
+- Posed as a cabin servant, hired through a legitimate service (the agency was later found to have been paid off by a shell company linked to Elwei).
+    
+- Slipped the poison into a bottle of Reven's favorite vintage—a surface wine imported through Kelp territory. The bottle was delivered to the cabin as a "honeymoon gift" from an anonymous admirer.
+    
+- Delta Kelp drank from the same bottle but survived—she had a congenital resistance to the toxin (discovered later, much to Ahmrose's frustration).
+    
+- Cira Vex left the isle on a private submersible before the body was discovered. She was paid 50,000 gp and given passage to the surface colonies. Three weeks later, she was shot in her home and disposed of in an unknown location.
+
+**Ahmrose's Involvement:**
+
+- Ahmrose ordered the hit personally. Her goal: prevent the Blaang-Kelp alliance from solidifying. Reven's death throws both families into chaos—Blaang loses its heir, Kelp loses its political foothold, and Ahmrose gains room to expand.
+    
+- She used a freelance assassin to maintain deniability. The Diamond Teeth provided logistics (transport, false identity, payment laundering) but no direct involvement.
+    
+- She has since eliminated everyone who could connect her to the crime: Cira Vex, the service agency manager, and two Diamond Teeth agents who knew too much. One survived—a low-level courier named **Pell**—and is currently hiding in Kelp territory, terrified and willing to talk for protection.
+
+---
+
+## The Red Herring: Delta Kelp's Parents
+
+**Names:** Elder Maren Kelp (Delta's mother) and Harro Kelp
+
+### Why They Look Guilty
+
+**Motive:**
+
+- Elder Maren Kelp publicly opposed the marriage. She believed Reven was "unworthy of a Kelp" and that the Blaang family was "a sinking ship." She wanted Delta to marry into the Rockmund family instead (for financial stability).
+    
+- Harro Kelp, before his death, had a bitter business dispute with Zeke Blaang over mining rights near the Kelp manatee pastures. The dispute was settled, but bad blood remained.
+    
+- Delta was Maren's only daughter. Maren is fiercely protective and known to hold grudges.
+
+**Suspicious Behavior:**
+
+- Maren refused to attend the honeymoon send-off. She was the only Kelp elder absent.
+    
+- She hired a private investigator (a triton named **Kaelen Voss**) to look into Reven's background in the weeks before the wedding. Voss found nothing damning, but the hiring looks suspicious.
+    
+- After Reven's death, Maren was the loudest voice demanding the official story be accepted without investigation—which some interpret as a cover-up.
+
+
+**The Alibi:**
+
+- Maren was in Ko'ar Tai on the night of the murder, attending a Kelp family dinner with 12 witnesses (including two Rockmund bankers and a surface diplomat). She could not have been on Vashar's Rest.
+    
+- Her private submersible was in dry dock for repairs. The mechanic's logs confirm this.
+    
+- The private investigator, Kaelen Voss, confirms that Maren's investigation was about Reven's debts and drinking habits—not about hiring an assassin. She wanted ammunition to call off the wedding, not to kill him.
+    
+
+**The Truth:**  
+Maren Kelp is innocent of the murder—but she knows something is wrong. She suspects Ahmrose (correctly) but has no proof. She has been quietly gathering evidence since Reven's death, waiting for the right moment to strike. She is a potential ally for the party if they can convince her they're not with the Diamond Teeth.
+
+**Why the Red Herring Exists:**
+
+- The party will likely hear rumors that "the Kelp family did it" or "Delta's mother hated Reven."
+    
+- Maren's suspicious behavior is real—she's hiding her investigation, not her guilt.
+    
+- The actual evidence (poison bottle, payment records, Cira Vex's movements) points away from Maren and toward Elwei.
+
+---
+
+## The Investigation: What the Party Can Find
+
+### Clue 1: The Wine Bottle
+
+**Location:** The Tideglass Cabin, Vashar's Rest. The cabin has been closed since the murder—sealed by the Blaang family, but not well. A DC 13 Thieves' Tools or DC 15 Athletics check gets the party inside.
+
+**What They Find:**
+
+- A half-empty bottle of surface wine (label: _Silverleaf Vineyard, Year 1445_). The bottle is coated in dust but still intact.
+    
+- The wine inside is dark red and smells faintly of bitter almonds (DC 15 Arcana or DC 14 Poisoner's Kit to identify Comb Kill).
+    
+- A small residue at the bottom—enough for one dose. The poison was delivered through the cork, which was re-sealed with wax that doesn't match the vineyard's official seal.
+    
+- **Evidence Value:** If analyzed properly (see below), this is the murder weapon.
+
+**How to Analyze:** The party needs access to an alchemical lab or a skilled poisoner. Options:
+
+- **Lathos** can analyze it with DC 16 Arcana (he's a necromancer, not a poisoner, but he knows his toxins).
+    
+- **Nibin** can analyze it with DC 15 Arcana (necromancy overlaps with poison).
+    
+- **Habel** knows a retired alchemist in Elwei territory who can analyze it for 200 gp or a favor.
+    
+- **The Kelp family** has a poisoner on staff (a bitter old sea elf named **Sessa Vane**) who will analyze it for free if the party convinces Maren Kelp they're not enemies.
+
+**Result:** The poison is identified as Comb Kill, a toxin derived from a deep-trench jellyfish. The jellyfish is found only in the Bloom Fields—Kelp territory. This makes the Kelp family look guilty, but the processing method (refined, concentrated) is Elwei-style alchemy.
+
+---
+
+### Clue 2: The Servant Agency
+
+**Location:** The Silver Scale Service Agency, Elwei territory (Tier 3). The agency provided the cabin servant (Cira Vex) who delivered the wine.
+
+**What They Find:**
+
+- The agency is a front. The manager, a nervous water genasi named **Orla Fen**, closed the business two months after the murder and fled to the surface. She was found dead in a Rockmund boarding house, "suicide" (poisoned, same toxin).
+    
+- Her records are incomplete—someone burned the hiring files. But a DC 15 Investigation check finds a partial ledger in a hidden drawer: _"Vashar's Rest assignment—paid in full by E.C."_
+    
+- **E.C.** stands for Elwei Company (the Diamond Teeth's legal front). This is the first direct link to Ahmrose.
+    
+- A DC 14 Perception check finds a torn shipping label on the floor: _"Cira Vex, care of the Diamond Teeth compound, Elwei territory."_
+    
+
+---
+
+### Clue 3: The Courier (Pell)
+
+**Location:** Hiding in Kelp territory, in the manatee pastures. Pell is a young triton, barely 19, who was a low-level Diamond Teeth courier. He delivered payment to Cira Vex and helped her escape Atlantis. He's been in hiding since he heard she was killed.
+
+**How to Find Him:**
+
+- **Kelp family contacts:** If the party allies with Maren Kelp, she knows where Pell is hiding (she's been protecting him in exchange for information).
+    
+- **Rumors in Kelp territory:** DC 15 Investigation or DC 14 Persuasion to find someone who knows "a boy who's scared of the Diamond Teeth."
+    
+- **Lathos's knowledge:** Lathos remembers a courier named Pell who used to bring him research materials. He can describe him.
+    
+
+**What Pell Knows:**
+
+- He delivered a payment of 50,000 gp to Cira Vex on Ahmrose's orders.
+    
+- He was told to "forget the face, forget the name, forget the job."
+    
+- He saw Cira Vex board a private submersible with a Diamond Teeth pilot.
+    
+- He overheard Ahmrose say: _"The Blaang heir is a problem. The Kelp girl is irrelevant. Make it look natural."_
+    
+- He is terrified of Ahmrose and will only talk if the party promises protection. He wants passage to the surface colonies and enough money to start over.
+
+**Evidence Value:** Pell's testimony is enough to convince Maren Kelp and potentially the Rockmund family. It is not enough to convict Ahmrose in a court of law (the families don't have courts), but it is enough to justify a vendetta.
+
+---
+
+### Clue 4: The Autopsy That Never Happened
+
+**Location:** The Hall of Records, Rockmund territory. The official inquest file is sealed, but a DC 16 Investigation or DC 15 Thieves' Tools check can access it.
+
+**What They Find:**
+
+- Dr. Vellis Orun's notes: _"No signs of violence. Heart stopped. Pressure change likely. Recommend cremation to prevent family distress."_
+    
+- A margin note in different handwriting: _"Cremation was ordered before examination. Blaang family insisted. I had no choice."_
+    
+- A separate document: a request from Zeke Blaang to perform a private autopsy, denied by the Rockmund magistrate (who was paid off by Ahmrose).
+    
+- **Evidence Value:** This shows that Zeke Blaang suspected murder but was overruled. It also shows that someone wanted the body destroyed before it could be examined.
+    
+
+---
+
+### Clue 5: Cira Vex's Death
+
+**Location:** The scuttled submersible in the deep trench, Kelp territory. The wreck was found by a Kelp salvage crew, but they sold it for scrap.
+
+**What They Find:**
+
+- DC 15 Investigation or DC 14 Perception to track down the salvage crew (in the Sump).
+    
+- The submersible's logbook is water-damaged but partially readable: _"Payment received. Leaving Ko'ar Tai. Destination: surface. Passenger: Vex. Cargo: none. Pilot: Diamond Teeth."_
+    
+- A hidden compartment contains a small pouch of Comb Kill residue—Cira Vex kept a sample as insurance.
+    
+- The pilot's name is **Dorn Krell**, a Diamond Teeth enforcer (brother of Bosun Krell from the under-boat encounter—a potential link for the party).
+
+---
+
+## Who Knows What
+
+|NPC|Knows|Suspects| Evidence They Have                                         |Willing to Share?|
+|---|---|---|---|---|
+|Zeke Blaang|Reven was murdered|Ahmrose| Requested autopsy (denied)                                 |Only if Innenza asks directly|
+|Grace Blaang|Reven was murdered|Ahmrose| Letters between Reven and Delta mentioning "Elwei threats" |Only if trust is earned|
+|Maren Kelp|Reven was murdered|Ahmrose| Hired PI, protecting Pell                                  |Only if party proves they're not Diamond Teeth|
+|Delta Kelp|Reven was murdered|Her mother (wrongly)| Survivor's guilt, trauma                                   |Only if comforted and convinced|
+|Kethy Rockmund|Suspects foul play|Elwei| Financial records showing Elwei shell company payments     |Only if it benefits him|
+|Jacel Garren|Heard rumors|Elwei| Business contacts, no direct evidence                      |Only if Habel asks|
+|Habel Garren|Doesn't know|Doesn't know| Her father mentioned "Elwei trouble"                       |Will help if asked|
+|Lathos|Doesn't know|Doesn't know| Overheard Diamond Teeth agents mention "the Blaang job"    |Only if Anadine asks|
+|Pell (courier)|Direct witness|Ahmrose| Testimony, payment records                                 |Only with protection|
+|Sessa Vane (Kelp poisoner)|Knows the poison|Elwei alchemy| Can identify Comb Kill                                     |Only if Maren approves|
+
+---
+
+## The Cover-Up: Who Benefits and Why
+
+**Ahmrose Elwei:** The mastermind. Reven's death creates chaos in both Blaang and Kelp families, giving her room to expand. She has spent the last 10 months eliminating witnesses and consolidating power.
+
+**Zeke Blaang:** The grieving father. He suspects Ahmrose but lacks proof. He agreed to the official story to prevent war, but he's been quietly investigating—and failing. His withdrawal into grief and infidelity is partly an act, partly real.
+
+**Maren Kelp:** The angry mother. She knows Reven was murdered but doesn't know who. She suspects Ahmrose but can't prove it. She's been protecting Pell and gathering evidence, waiting for an opportunity.
+
+**Kethy Rockmund:** The neutral businessman. He suspects Elwei involvement but won't act without proof. He's using the investigation as leverage against Ahmrose.
+
+**The Diamond Teeth:** The enforcers. Most of them don't know the truth. Only Ahmrose, Blayne, and a few senior agents are aware.
+
+**The Public:** They accept Reven was murdered. They don't know who did it. They whisper about Kelp family conspiracies, Blaang weakness, and Elwei ambition. The truth is a currency traded in taverns and drawing rooms.
+
+---
+
+## DM Guidance: Running the Investigation
+
+### Pacing
+
+- **Session 1:** Discover the murder (rumors, official story, emotional reactions from Blaang/Kelp NPCs). Find the cabin, the bottle, and the first clues.
+    
+- **Session 2:** Follow the trail to the service agency, find the burned ledger, and learn about Cira Vex. Encounter Diamond Teeth interference (they're covering tracks).
+    
+- **Session 3:** Find Pell, protect him from Diamond Teeth assassins, and get his testimony. Learn Ahmrose's direct involvement.
+    
+- **Session 4+:** Decide what to do with the evidence. Options:
+    
+    - Take it to Maren Kelp (alliance with Kelp family).
+        
+    - Take it to Zeke Blaang (rally the Blaang family).
+        
+    - Take it to Kethy Rockmund (financial pressure on Elwei).
+        
+    - Use it as blackmail against Ahmrose (risky).
+        
+    - Expose it publicly (starts a war—chaotic, but potentially effective).
+        
+
+### Key Emotional Beats
+
+- **Innenza** confronting her father about Reven's death.
+    
+- **Innenza** meeting Delta Kelp, who survived the same poisoning and is wracked with survivor's guilt.
+    
+- **Habel** realizing her family's company (Garren, Rockmund, Zalthbash) may have unknowingly facilitated the cover-up (Jacel Garren's mining equipment was used in the cabin construction; the Rockmund magistrate was paid off).
+    
+- **Callahan** confronting Ahmrose about the murder (she will deny it, but her reaction will tell him the truth).
+
+
+### Complications
+
+- **Diamond Teeth agents** are following the party's investigation. Every time they find a clue, they must also deal with surveillance, sabotage, or direct attacks.
+    
+- **The Kelp family's paranoia:** Maren Kelp doesn't trust outsiders, especially anyone associated with the Blaang family. Innenza will need to prove herself.
+    
+- **Zeke Blaang's guilt:** He knows he failed his son. Confronting him about the murder may break him—or rally him.
+    
+- **Delta Kelp's trauma:** She survived the murder. She may have seen something she's repressed. A careful conversation (DC 15 Persuasion or DC 14 Insight) could unlock a memory: _"The servant had a tattoo. A diamond with teeth. I thought it was a coincidence."_
+    
+
+### Failure Forward
+
+- If the party botches the investigation, Ahmrose accelerates her plans. Diamond Teeth mercenaries seize more of Blaang territory. Pell is killed. The Kelp family retreats into isolation. The party must act with less evidence and more risk.
+    
+- If the party succeeds, they have enough evidence to justify a strike against Ahmrose—or to unite the Blaang, Kelp, and Rockmund families against Elwei.
+    
+
+---
+
+## Quick Reference: The Murder Investigation
+
+|Clue|Location|Skill Check| Points To            |Key Evidence|
+| ---------------------- | ------------------- | ------------------------------------ | -------------------- | ----------------------- |
+|Wine bottle|Tideglass Cabin|Thieves' Tools 13 / Athletics 15| Poison (Comb Kill)   |Murder weapon|
+|Service agency ledger|Silver Scale Agency|Investigation 15| Elwei Company (E.C.) |First link to Ahmrose|
+|Courier (Pell)|Kelp territory|Investigation 15 / Persuasion 14| Ahmrose's orders     |Direct testimony|
+|Autopsy request|Hall of Records|Investigation 16 / Thieves' Tools 15| Cover-up             |Zeke suspected murder|
+|Cira Vex's submersible|Deep trench (Sump)|Investigation 15| Diamond Teeth pilot  |Assassin's escape route|
+|Delta's memory|Wherever she is|Persuasion 15 / Insight 14| Diamond Teeth tattoo |Eyewitness account|
+
+---
+
+## NPC Cheat Sheet: Murder Investigation
+
+| NPC            | Role                  | Attitude              | What They Need                            |
+| -------------- | --------------------- | --------------------- | ----------------------------------------- |
+| Maren Kelp     | Delta's mother        | Suspicious, hostile   | Proof that party isn't with Diamond Teeth |
+| Zeke Blaang    | Reven's father        | Broken, guilty        | Someone to blame (gently)                 |
+| Seni Blaang    | Reven's mother        | Grieving, determined  | Justice for her son                       |
+| Delta Kelp     | Reven's widow         | Traumatized, guilty   | Comfort, safety, a reason to live         |
+| Pell           | Courier               | Terrified             | Protection, money, escape                 |
+| Kethy Rockmund | Banker                | Neutral, calculating  | Leverage against Elwei                    |
+| Jacel Garren   | Habel's father        | Paranoid, controlling | Proof his family isn't complicit          |
+| Sessa Vane     | Kelp poisoner         | Bitter, loyal         | Respect for her craft                     |
+| Orla Fen       | Agency manager (dead) | —                     | —                                         |
+| Cira Vex       | Assassin (dead)       | —                     | —                                         |
+| Dorn Krell     | Diamond Teeth pilot   | Hostile               | Dead or captured                          |
+
+---
+
+## Final Note: The Human Cost
+
+Reven Blaang was not just a political pawn. He was a son, a brother, a fiancé. He loved Delta Kelp. He was excited about the wedding. He had plans for the Blaang family—reforms he wanted to make, alliances he wanted to build. Ahmrose killed him to prevent those plans.
+
+The party should feel that loss. They should meet people who loved Reven (Grace, Delta, even Zeke in his own broken way). They should see the hole his death left in the city—the Blaang family's slow collapse, the Kelp family's fury, the Diamond Teeth's rise.
+
+And when they find Ahmrose, when they confront her with the truth, they should remember Reven. They should remember what she took from the city. And they should make her pay.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

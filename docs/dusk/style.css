@@ -10,6 +10,7 @@
     cursor: url("images/cursoractive.png"), auto;
     list-style: none;
 
+
     padding-bottom: 6px;
 }
 
@@ -138,14 +139,99 @@ li {
 }
 
 
+
+
+
+.tooltip-trigger {
+    position: relative;
+    background-image: linear-gradient(to right, #d6b0da, #e0bae4, #dfabdf);
+    background-clip: text;
+    font-family: Bookerly, Draconis;
+    font-weight: 50px;
+    color: transparent;
+    cursor: url("images/cursoractive.png"), auto;
+    text-decoration: none;
+    text-shadow: 0 0px 8px #6d5cc9a1
+}
+
+.tooltip-trigger:hover .tt-frame {
+    display: block;
+
+}
+
+span.tt-frame {
+    
+    display: none;
+    background-color: #4c6280;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px #030f16;
+    position: absolute;
+    z-index: 100;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    padding: 8px;
+    color: #FFFFEB;
+    animation: fadeIn 0.15s ease-in-out forwards;
+}
+
+span.tt-cont {
+    
+    display: block;
+    border: 3px solid;
+    border-image: linear-gradient(to top left, #c1ba86, #B5A642, #758e42) 1;
+    padding: 8px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+
+@font-face {
+    font-family: Bookerly;
+    src: url(font/Bookerly.ttf);
+
+}
+
+
 body {
-    background: url(images/wallpaperfgif.gif);
+
+    background: url("images/starfall.gif") fixed;
     background-attachment: fixed;
+    background-size: 125%;
+    animation: scroll 80s linear infinite;
     line-height: 22px;
     font-family: Bookerly, Draconis;
     font-size: 20px;
     color: #eaebe2;
     cursor: url("images/cursorpassive.png"), auto;
+}
+
+@keyframes scroll
+{ 
+    100% {
+        background-position: 0 0;
+}
+    0% {
+        background-position: 100% 20%;
+    }
+}
+
+strong {
+    line-height: 22px;
+    font-family: Bookerly, Draconis;
+    font-size: 20px;
+    color: #c7dfd9;
+    cursor: url("images/cursorpassive.png"), auto;
+    text-shadow: 0 0px 8px #5cc99286
 }
 
 img {
@@ -183,10 +269,10 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #104a6c;
+    background-color: #072231;
     padding: 10px;
     border-radius: 5px;
-    box-shadow: 0 5px 10px #03456e;
+    box-shadow: 0 5px 10px #030f16;
     max-width: 900px;
     min-width: 300px;
     margin: 10px auto 0
@@ -197,11 +283,12 @@ img {
 }
 
 .text-frame {
-    background-color: #104a6c;
+    background-color: #072231ef
+;
     padding-top: 10px;
     padding: 10px;
     border-radius: 5px;
-    box-shadow: 0 5px 10px #03456e
+    box-shadow: 0 5px 10px #030f16
 }
 
 .centered {
@@ -222,7 +309,7 @@ figure.block {
     padding: 20px;
     max-width: 350px;
     border-radius: 5px;
-    box-shadow: 0 5px 10px #062131
+    box-shadow: 0 5px 10px #030f16
 }
 
 figure.block:hover {
@@ -240,7 +327,7 @@ figure.block:hover {
     transform: scale(1.4);
     transition-duration: 0.2s;
     transition-property: all;
-    box-shadow: 0 7px 15px #036e47
+    box-shadow: 0 7px 15px #030f16
 }
 
 hr {
@@ -263,13 +350,14 @@ a {
 
 
 
-.styled-table {
+.st {
     border-collapse: collapse;
     font: Bookerly;
     width: 100%;
     max-width: 100%;
-    box-shadow: 0 5px 10px #062131;
-    background-color: #1b5b80;
+    box-shadow: 0 5px 10px #030f16;
+    background-image: linear-gradient(to right, #0e2f44, #092333);
+
     color: #eaebe2;
 
     text-align: left;
@@ -278,29 +366,25 @@ a {
 
 }
 
-.table-scroll {
+.ts {
     overflow-x: auto;
     break-inside: avoid;
-    box-shadow: 0 5px 10px #062131;
+    box-shadow: 0 5px 10px #030f16;
 }
 
-.styled-table tbody tr:nth-child(odd) {
-    background-color: #104a6c;
+.st tbody tr:nth-child(odd) {
+    background-color: #072231
+;
 }
 
-.styled-table td,
-.styled-table th {
+.st td,
+.st th {
     padding: 12px 15px;
 }
 
-.styled-table tr.active-row {
+.st tr.active-row {
     background-color: #114360;
 }
-
-
-
-
-
 
 button {
     cursor: url("images/cursoractive.png"), auto;

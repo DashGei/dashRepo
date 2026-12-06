@@ -25,7 +25,7 @@ When the party finishes a long rest together, they may ask the DM to reveal thei
 | -5          | Disfavored | Moderate Woe  |
 | -3          | Displeased | Minor Woe     |
 | 0           | Neutral    | -             |
-| 1 - 2       | Noticed    | -             |
+| 2           | Noticed    | -             |
 | 4           | Favored    | Minor Boon    |
 | 7           | Honored    | Moderate Boon |
 | 15          | Champion   | Major Boon    |

@@ -2,7 +2,7 @@
 
 Whenever a creature attempts something with an uncertain outcome, you run a Threshold Test to determine the outcome. There are three main Threshold Tests, (Saves, Checks, and Damage) and they always follow this formula:
 
- 1. **Roll your dice**. This is always 1d20 if you are making a Save or a Check, or you roll your Damage dice. Regardless, you want the highest roll.
+ 1. **Roll your dice**. This is always 1d12 if you are making a Save or a Check, or you roll your Damage dice. Regardless, you want the highest roll.
 
  2. **Add bonuses**. Almost every Threshold Test will let you add one of your Ability Modifiers, Training, or some other bonus.
 

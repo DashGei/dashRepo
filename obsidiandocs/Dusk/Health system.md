@@ -1,18 +1,3 @@
-I am creating a brand new Heroic TTRPG called Mordschlag, the design principles are the following:
-
-No narrative dissonance - all systems are to be designed so that there is as little separating from the mechanics, and what people actually expect to happen in the table. Systems should encourage players to think about the world in the table.
-
-Ease of entry - the best systems are easy to learn and rewarding to master
-
-Tactical decisions - combat should be about positioning, and thinking ahead, not just your build.
-
-Party Cohesion - the party progresses as a unit, and some systems such as the already finished divine favor system, need to be managed collectively.
-
-Low/medium Fantasy, Tight bounded accuracy - the party should never feel like they are incapable of becoming the underdogs. Player power should cap out where games like pathfinder do at around level 13. As an example, effective health only ever increases by 2x across 20 levels
-
-
-As an example mechanic which much of the game will be based off of, here is the system's damage resolution mechanic:
-
 ## 1. Damage Resolution
 
 ### Defense

@@ -1,5 +1,7 @@
 # Spellcasting
 
+15  Strain 2 actions
+
 Magic allows you to shape the world through spells, each formed from a **Formula** and a **Delivery**. The formula determines what the spell does, while the delivery determines which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's damage or enhance its area.
 
 ## Casting a Spell
@@ -8,14 +10,9 @@ Casting a spell takes **2 Actions**, wherein you may spend up to 2 Strain on the
 
 For each Strain you devote to damage, all targets of the spell take **2 dice** of the spell's damage. The size of these dice depend on what class your character is.
 
-| Class      | Die |
-| ---------- | --- |
-| Conduit    | d8  |
-| Druid      | d8  |
-| Faithful   | d8  |
-| Wizard     | d8  |
-| Paladin    | d6  |
-| Spellblade | d6  |
+| Class | d8      | d8    | d8       | d8     | d6      | d6         |
+| ----- | ------- | ----- | -------- | ------ | ------- | ---------- |
+| Die   | Conduit | Druid | Faithful | Wizard | Paladin | Spellblade |
 Spending Strain on the spell's delivery affects the area of the spell. Each delivery has an initial Strain cost, and then an additional cost if you choose to enhance it.
 
 | Delivery | Cost | Increase                    |
@@ -43,11 +40,11 @@ Spending Strain on the spell's delivery affects the area of the spell. Each deli
 
 ## Areas and Targets
 
-Some spells affect an individual creature or object, while others affect an area. An area delivery affects everything within its area unless the spell says otherwise. A spell's area must originate from a point you can see within 12 meters, unless its Delivery specifies that it originates from you.
+Some deliveries affect an individual creature or object, while others affect an area. An area delivery affects everything within its area. A spell's area must originate from a point you can see within 12 meters, unless the Delivery specifies that it originates from you.
 
 A creature is affected by an area spell when the spell takes effect, when it enters the area, or when it starts its turn there. The spell's formula determines what happens when a creature is affected.
 
-When a spell has an associated Ability Modifier, any creature who does not wish to undergo the effects of the spell makes a Save against the caster's Mental Modifier. On a success the creature is unaffected by the spell, but still takes the damage.
+When a spell has an associated Ability Modifier, any creature who does not wish to undergo the effects of the spell makes a Save against the caster's Mental Modifier. On a success the creature is unaffected by the spell, but still takes the damage. 
 
 ## Duration and Focus
 
@@ -59,48 +56,9 @@ Taking Major damage or Moderate Mental damage breaks your Focus, immediately end
 
 Sometimes a spell caster may not want to spend Strain, or may want to take another Action on their turn, quick casting allows a spell caster to do both.
 
-When you choose to Quick Cast, you take **1 Action** to cast a spell against one creature with the Bolt or Touch deliveries. The target takes one die + 4 damage from the spell. The spell's effect only lasts until the start of your next turn.
+When you choose to Quick Cast, you take **1 Action** to cast a spell against one creature with the Bolt or Touch delivery. The target takes two damage dice from the spell. The spell's effect only lasts until the start of your next turn.
 
-# Spell Deliveries
-
-A spell's Delivery determines its initial range, shape, and number of targets. You can spend additional Strain to expand the delivery or affect more targets, as shown below. The listed cost is the initial cost of the Delivery; any expansion adds to that cost.
-
-| Delivery | Cost | Increase                    |
-| -------- | ---- | --------------------------- |
-| Aura     | 1    | +2 per 1m radius            |
-| Cone     | 1    | +2 per additional 1m length |
-| Cube     | 1    | +1 per additional 1m length |
-| Imbue    | 1    | +2 per additional target    |
-| Line     | 1    | +1 per 3m length            |
-| Bolt     | 0    | +2 per additional target    |
-| Sphere   | 1    | + 1 per 1m radius           |
-| Touch    | 0    | +1 per additional target    |
-- **Aura** - A 2m-radius area centered on  you. You can choose to be unaffected.
-
-- **Cone** - A 3-meter cone extending in front of you.
-
-- **Cube** - A 2-meter cube 
-
-- **Imbue** - Targets a weapon within 12m. A creature struck with the weapon becomes targeted by the spell, but the damage dice are one size smaller.
-
-- **Line** - A 1m-wide, 4m-long, 2m-tall area extending from you.
-
-- **Bolt** - Strike a creature within 12m who is the target.
-
-- **Sphere** - A 2m-radius sphere centered on a point you can see.
-
-- **Touch** - Targets yourself or a creature you can touch within 1m.
-
-Distance Shorthand
-
-| Name     | Distance  |
-| -------- | --------- |
-| Adjacent | 1m        |
-| Close    | 3m        |
-| Near     | 6m        |
-| Far      | 12 meters |
-| Distant  | 30 meters |
-## Spell Formulas
+# Spell Formulas
 
 **Banish** _INS_ Targets must use their movement to leave the area.
 
@@ -124,17 +82,15 @@ Distance Shorthand
 
 **Cloak** Targets are Invisible for the duration or until they Strike or Cast.
 
-**Command** _PRE_ On their turn, targets must either move in a direction, or Strike a creature of your choice once.
+**Command** _PRE_ On their turn, targets must perform a non-combative action of your choice.
 
 **Crush** _Blunt MIG_ Targets are prone and flying targets fall to the ground.
 
 **Dark** _Necrotic_ The area is filled with Darkness.
 
-**Door** _MIG_ Two linked 1m portals appear in the area. A creature who occupies the space of one portal appears next to the other, and a projectile continues from one portal to the next in the same direction it was when entering.
+**Door** _MIG_ Two small linked portals appear in the area. A creature who occupies the space of one portal appears next to the other, and a projectile continues from one portal to the next in the same direction it was when entering.
 
 **Dream** _INS_ Targets fall unconscious until pushed or damaged.
-
-**Dirge** _Radiant_ Targets are Deaf.
 
 **Dispel** A magic effects are targets and dispelled.
 
@@ -144,7 +100,7 @@ Distance Shorthand
 
 **Faux** Medium, dead, Mortal targets are raised as Zombies under your control.
 
-**Freeze** _Cold_ Targets have a -1 to speed for every Strain spent to do so.
+**Freeze** _Cold_ Targets have a -5 to speed.
 
 **Gale** _Slash_ Choose a direction. The area is difficult terrain when moving against that direction, and creatures spend no movement when moving with it.
 
@@ -166,6 +122,10 @@ Distance Shorthand
 
 **Quiet** _Numb_ Targets make no sound.
 
+**Reckoning** _Radiant_ Targets are Deaf.
+
+**Rot** *Toxic* Targets take 2 damage dice when taking the Attack or Cast action.
+
 **See** Creatures seeing into the area have Blindsight.
 
 **Seize** _Volt_ Targets have Woe on AGI and MIG Saves.
@@ -186,7 +146,7 @@ Distance Shorthand
 
 **Wave** *Blunt* *MIG* Targets are pushed 2m away from the origin and fall Prone.
 
-**Wither** *Necrotic* Targets take 1 damage die when taking the Attack or Cast action.
+**Wraith** *Necrotic* Targets must move 2m away from where they started their turn or take 2 damage dice at the end of their turn.
 
 # Rituals
 

@@ -56,15 +56,17 @@ As a Cleric, you have Training in a few areas according to the list below:
 
 ## Spellcasting
 
-At 1st level, you learn three Spell Formulas and one Ritual of your choice. You learn additional formulas and rituals as specified by your class boons.
+At 1st level, you know 4 Formulae, and 1 Ritual Spell. You learn new Spell Formulae at levels 4, 8, 12, 16, and 20, along with one new Ritual Spell every 2 levels, the next being level 4.
 
-You cast spells by combining a Formula with a Delivery. The Formula determines the spell's effect, while the Delivery determines its targets or area. Casting takes at least 1 Action, and for each Action you devote to casting, you may invest up to 2 Strain. Each Strain spent on damage adds 1d6 damage of the spell's type, while a spell's effect requires 1 Strain to activate. You may also spend Strain to modify a spell's Delivery. The spell takes effect when you finish casting.
+The details of how spellcasting functions is located in page __ Spellcasting.
 
-A spell normally lasts until the start of your next turn. You may spend 1 Strain at that point to maintain Focus, extending the spell for one additional turn. You can continue spending 1 Strain at the start of each subsequent turn to maintain Focus, or end it at any time. Taking Major damage or Moderate Mental damage breaks your Focus, immediately ending the spell.
+### Formulae
+
+Magic allows you to shape the world through spells, each formed from a **Formula** and a **Delivery**. The formula determines what the spell does, while the delivery determines which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's damage or enhance its area.
 
 ### Rituals
 
-Rituals are distinct magical workings, each with its own Casting Time, Components, and effects. Unlike spells, rituals need not follow the standard rules for Formula and Delivery. Follow each ritual's description to perform it and resolve its effects. Ritual components are consumed when the ritual specifies.
+Rituals are distinct magical workings, each with its own Casting Time, Components, and effects. Unlike Formulae, each Ritual has its own set of procedures and materials required when casting the spell.
 
 ## Physical and Mental Modifiers
 

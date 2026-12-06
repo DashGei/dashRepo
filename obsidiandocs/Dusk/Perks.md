@@ -20,13 +20,13 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 {A}**Defensive Positions** You can prepare a 3m cube as a defensive position by taking 10 min to set up barricades, trenches, or other structures. Creatures in the position can take the Defend action as one action, and they have Half Cover against all Strikes and effects from outside the position. A 2m border around the edge of the area is difficult terrain, you may add sections which are not difficult terrain.
 
-{F}**Detonate** When you reduce a creature to 0 Vitality with **Immolate**, and that spell was delivered via Bolt, the target explodes and all creatures within 3m take 3d6 Burn.
+{F}**Detonate** When you reduce a creature to 0 Vitality with **Immolate**, and that spell was delivered via Bolt, you can explode the target dealing 3d6 Burn to all creatures within 3m.
 
 {F}**Disarm** When you Strike a creature you can activate this Perk. The creature must succeed a MIG Save or drop one object it holds, which lands at its feet. 
 
 {F}**Distracting Strike** Once per turn when you deal Moderate damage to a creature with a Strike, the next Strike against that creature made by another creature before the start of your next turn has Weal.
 
-{F}**Duck and Cover** When you make a DEX Save, you can choose to fall Prone in order to have Weal on the Save.
+{F}**Duck and Cover** When you make a AGI Save, you can choose to fall Prone in order to have Weal on the Save.
 
 {F}**Eriel's Furious Fireworks** When you roll Major for damage with a Bolt delivery, a 3m Cone of the same spell emanates out of the target away from you.
 
@@ -42,6 +42,8 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 {F}**Gravitational Anomaly** When you cast Levitate, you can instead increase the gravity of the area. Targets take fall damage as d12, and flying targets immediately fall. Targets cannot jump or leave the ground while the effect is active.
 
+{P}**Hands of the Dead** When you focus on a line of **Wither**, you can cause writhing, grasping hands to hold those who move on the line. Creatures must succeed Mental DC MIG saves or become Grappled. 
+
 {P}**Handy** You become Trained with one tool or vehicle of your choice.
 
 (MIG:2){P}**Heavy Blows** When you deal Moderate or Major Blunt damage with a Strike, you can push the target up to 2m away from you.
@@ -52,7 +54,7 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 {R}**Interception** When a creature within 1m of you is targeted by a physical Strike, you can use your Reaction to interpose yourself. You become the target of the Strike instead. Resolve the Strike against your Physical Defense rather than the original target's.
 
-{F}**Lockdown** When a creature rolls Miss on a MIG save to avoid being grappled by you, they are Impaired.
+{F}**Lockdown** When a creature rolls Miss on a MIG save to avoid being grappled by you, they are Impaired for as long as they are grappled.
 
 {P}**Luminous Secrets** All light you create with spells is Moonlight.
 
@@ -60,15 +62,15 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 {P}**Mystic Eye** Choose a sense you have such as Darkvision, Thermal, or Veilsight. Distance at which you can use that sense is doubled.
 
-{A}**Nod** Make a vague gesture to a creature that can see you within 30m. The gesture conveys a 3 word message composed by you, but it has no special ability to return the message.
+{A}**Nod** Make a vague gesture to a creature that can see you within 30m. The gesture conveys a 3 word message composed by you.
 
-(MIG:2){P}**Pack Mule** You gain an additional Moderate item slot.
+(MIG:2){P}**Pack Mule** You gain two additional Moderate item slots.
 
 {F}**Permafrost** When focusing on **Freeze**, all water in the area becomes frozen for the duration. A creature in the water is Impaired and their speed is 0 unless they take an action to make a Mental DT MIG Save. If you focus for the duration, the water becomes frozen until it thaws naturally.
 
 {P}**Preacher** When serve as Director and have 3 Favor with a god you follow. You add 1d4 to your Recreation Test.
 
-{P}**Quiet Meditations** You regain 1 Mental HP when taking a rest if you choose to spend your Rest Action to meditate.
+{P}**Quiet Meditations** You regain 1 Mental HP when taking a rest if you choose to spend a Downtime Action to meditate.
 
 {P}**Ritual Master** You use half the Enchanter's chalk when conducting rituals.
 
@@ -110,8 +112,6 @@ The effect ends early if you attack another creature or move **12m** away from t
 {R}**Evasion** When you are targeted within an area, you may use your **reaction** to act before the effect hits, giving yourself additional speed to your Dexterity score during your movement, possibly out of the area.
 
 {A}**Fleeting** As an action target an indifferent or friendly creature who you have only interacted with for at most 5 minutes, and you can see or hear you within 6m. That creature makes a Mental DT INT Save, or it forgets your name, voice, and face completely in the next 30 seconds. Taking this perk again increases the possible number of targets by 3.
-
-{P}**Hands of the Dead** When you focus on a line of **Wither**, you can cause writhing, grasping hands to hold those who move on the line. Creatures must succeed Mental DC MIG saves or become Grappled. 
 
 **{A} Hurl** When you have a creature Grappled, you can attempt to throw it. The creature must be no more than one size larger than you and must make a Physical DT Might Save. On a failure, you throw it up to **3m**. On a successful Save, the Grappled condition ends and the creature is not thrown.
 

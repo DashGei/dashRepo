@@ -8,28 +8,28 @@ Iconic Wizards:
 - Merlin -Arthurian Legend
 - Roy Mustang -Full Metal Alchemist
 
-| Level | Boon                 | Features             |
-| ----- | -------------------- | -------------------- |
-| 1     | 4 Spells, Minor Perk | Spellbook            |
-| 2     | Moderate Perk        | Signature Spell      |
-| 3     | Major Perk           |                      |
-| 4     | 2 New Spells         |                      |
-| 5     | 2 Minor Perks        | Transcribe           |
-| 6     | +1 Stamina           | Comprehend the Weird |
-| 7     | Major Perk           |                      |
-| 8     | 2 New Spells         |                      |
-| 9     | Moderate Perk        | Arcane Analysis      |
-| 10    | +1 Flesh             | Signature Mastery    |
-| 11    | 2 Minor Perks        | Double Major         |
-| 12    | 2 New Spells         |                      |
-| 13    | Major Perk           |                      |
-| 14    | +1 Stamina           | Magical Mechanation  |
-| 15    | 2 Minor Perks        | Formula Copy         |
-| 16    | 2 New Spells         |                      |
-| 17    | Moderate Perk        | Spell Swap           |
-| 18    | +1 Stamina           | Arcane Analysis II   |
-| 19    | Major Perk           |                      |
-| 20    | 2 New Spells         | Fabric Shredding     |
+| Level | Boon               | Features             |
+| ----- | ------------------ | -------------------- |
+| 1     | Spells, Minor Perk | Spellbook            |
+| 2     | Moderate Perk      | Signature Spell      |
+| 3     | Major Perk         |                      |
+| 4     | 2 New Spells       |                      |
+| 5     | 2 Minor Perks      | Transcribe           |
+| 6     | +1 Stamina         | Comprehend the Weird |
+| 7     | Major Perk         |                      |
+| 8     | 2 New Spells       |                      |
+| 9     | Moderate Perk      | Arcane Analysis      |
+| 10    | +1 Flesh           | Signature Mastery    |
+| 11    | 2 Minor Perks      | Double Major         |
+| 12    | 2 New Spells       |                      |
+| 13    | Major Perk         |                      |
+| 14    | +1 Stamina         | Magical Mechanation  |
+| 15    | 2 Minor Perks      | Formula Copy         |
+| 16    | 2 New Spells       |                      |
+| 17    | Moderate Perk      | Spell Swap           |
+| 18    | +1 Stamina         | Arcane Analysis II   |
+| 19    | Major Perk         |                      |
+| 20    | 2 New Spells       | Fabric Shredding     |
 ## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** to determine your Physical Modifier. Then use **Acumen** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Warlock features refers to your Physical Modifier or Mental Modifier.
@@ -54,17 +54,18 @@ As a Wizard, you have Training in a few areas according to the list below:
 
 ## Spellcasting
 
-At 1st level, you learn four Spell Formulas and two Rituals of your choice. You learn additional formulas according to your Boons, and you learn ottttttt.
+At 1st level, you know 5 Formulae, and 2 Ritual Spells. You learn new Spell Formulae at levels 4, 8, 12, 16, and 20, along with one new Ritual Spell every other level, the next being level 3.
 
-You cast spells by combining a Formula with a Delivery. The Formula determines the spell's effect, while the Delivery determines its targets or area. Casting takes at least 1 Action, and for each Action you devote to casting, you may invest up to 2 Strain. Each Strain spent on damage deals 1d6 damage of the spell's type, while a spell's effect requires 1 Strain to activate. You may also spend Strain to modify a spell's Delivery. The spell takes effect when you finish casting.
+The details of how spellcasting functions is located in page __ Spellcasting.
 
-A creature targeted by a spell with an associated Ability Modifier may make a Save against your Mental Modifier to resist its effects. On a success, the creature is unaffected by the spell's effects but still takes its damage.
+### Formulae
 
-A spell normally lasts until the start of your next turn. You may spend 1 Strain at that point to maintain Focus, extending the spell for one additional turn. You can continue spending 1 Strain at the start of each subsequent turn to maintain Focus, or end it at any time. Taking Major damage or Moderate Mental damage breaks your Focus, immediately ending the spell.
+Magic allows you to shape the world through spells, each formed from a **Formula** and a **Delivery**. The formula determines what the spell does, while the delivery determines which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's damage or enhance its area.
 
 ### Rituals
 
 Rituals are distinct magical workings, each with its own Casting Time, Components, and effects. Unlike Formulae, each Ritual has its own set of procedures and materials required when casting the spell.
+
 
 ## Physical and Mental Modifiers
 
@@ -88,7 +89,7 @@ During downtime you can spend time studying, memorizing, and analyzing your Spel
 You gain access to the Review Downtime Move, and you gain others at higher levels
 
 **Review - 2 Downtime Actions**
-Choose one Spell Formula you know, you then gain an additional 3 Strain which you may only use when casting this Formula. The Strain is permanently lost when spent, until you take this Downtime Move again. 
+Choose one Spell Formula you know, you then gain an additional 3 Strain which you may only use when casting this Formula. When spent, the Strain is permanently lost until you take this Downtime Move again.
 
 You may store a total maximum of 6 Strain at a time with this feature.
 
@@ -96,9 +97,7 @@ You may store a total maximum of 6 Strain at a time with this feature.
 
 Choose a Spell formula you know and make that spell your signature.
 
-When you cast a that Formula from your Spellbook, you can choose to use Measured Casting. Doing so requires **2 Actions** and costs no Strain.
-
-When determining damage, spell effect, and delivery, you treat the casted spell as if you had spent **2 Strain** on it.
+When you Quick Cast that Formula from your Spellbook, you can either make the spell deal one more damage die, or be effected by one delivery.
 
 ## Transcribe: 5
 

@@ -2,7 +2,7 @@
 
 Adventurers recover through rest, but not all rest is equal. The quality of a party's sleep, shelter, food, and company can determine how well they recover.
 
-Whenever the party completes a period of rest, the party makes one **Rest Test**. The entire party shares the result.
+Before the party completes a period of rest, the party makes one **Rest Test**. The entire party shares the result.
 
 ## The Rest Test
 

@@ -30,7 +30,7 @@ A Ranger does not need to be a woodsman, archer, or spellcaster. A Ranger is def
 |     6 | +1 Base PD         | 1d8           | Hit List             |
 |     7 | Major Perk         | 1d8           |                      |
 |     8 | Stance             | 1d8           |                      |
-|     9 | Moderate Perk      | 1d8           | Killer Instincts     |
+|     9 | Moderate Perk      | 1d6           | Killer Instincts     |
 |    10 | 2 Minor Perks      | 1d8           | Predatory Perception |
 |    11 | + 1 Base PD        | 1d10          | Trailcraft II        |
 |    12 | Stance             | 1d10          |                      |
@@ -73,7 +73,7 @@ At 1st level, choose one Minor Perk for which you meet the prerequisites.
 
 ## Stance
 
-At level one, you gain access to a Stance of your choosing. While active, you have all features of that Stance. At later levels you will gain new Stances which you may swap between on a Minor Rest. Losing the old features and gaining the new until you choose to swap back to that Stance.
+At level one, you gain access to a Stance of your choosing. When you start your turn you can activate a Stance by spending 2 Strain, and the benefits of that stance are active until you start your next turn. You may only have one 
 
 A perk with a Stance prerequisite is active only while its associated Stance is active.
 

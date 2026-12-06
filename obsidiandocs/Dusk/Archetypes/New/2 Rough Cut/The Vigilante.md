@@ -133,7 +133,7 @@ Once per turn, when you roll a 1 on your Combo Die, you may reroll it and use th
 
 ## Deflect Energy: 17
 
-Your ability to intercept attacks extends beyond ordinary physical force.
+Your ability to intercept attacks extends beyond ordinary physical capability.
 
 You can now use Redirection against Strikes that deal any damage type, not just physical damage. When you do so, your Strike's damage type is that of the deflected attack.
 
@@ -147,4 +147,4 @@ At the end of your turn, you may end one of the following conditions on yourself
 
 Your evasive instincts leave foes lashing out at the air.
 
-When a Creature rolls Miss or Minor on a Strike against you and it is their turn, they must use their next Action to Strike again, and that Strike is always a Miss. If they do not have another Action, they cannot make the Strike.
+The first time a Creature rolls Miss or Minor on a Strike against you and it is their turn, they must use their next Action to Strike again, and that Strike is always a Miss unless it rolls Major. If they do not have another Action, they cannot make the Strike.
