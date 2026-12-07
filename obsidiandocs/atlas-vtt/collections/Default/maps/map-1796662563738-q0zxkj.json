@@ -1,0 +1,21 @@
+{
+  "id": "map-1796662563738-q0zxkj",
+  "name": "halltest",
+  "mapFilePath": "atlas-vtt/assets/halltest_1796662563701_1v61cf.png",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1796662563738,
+  "modifiedAt": 1796662563738,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "halltest",
+    "mapFilePath": "atlas-vtt/assets/halltest_1796662563701_1v61cf.png",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/halltest_1796662563701_1v61cf-e3b41b76.webp",
+    "id": "map-1796662563738-q0zxkj",
+    "createdAt": 1796662563738,
+    "modifiedAt": 1796662563738
+  }
+}

@@ -1,6 +1,6 @@
 # Divine Favor
 
-**For many in the world of Gaia**, Religion plays a communal and utilitarian role in one's life. Rarely will individuals devote themselves to singular gods, or swear all of them off outright.
+**For many in the world of Erl**, Religion plays a communal and utilitarian role in one's life. Rarely will individuals devote themselves to singular gods, or swear all of them off outright.
 
 A typical peasant may pray to Gri in the morning for a safe crop, evoke Ilxi's name while gambling with their friends, and then go home where an emblem of Helm sits above the door and guards against evils.
 

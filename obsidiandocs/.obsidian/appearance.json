@@ -2,5 +2,6 @@
   "cssTheme": "ITS Theme",
   "theme": "moonstone",
   "showRibbon": true,
-  "accentColor": "#454d3d"
+  "accentColor": "#454d3d",
+  "enabledCssSnippets": []
 }
