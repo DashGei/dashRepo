@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Whelk Goldspin",
+    "imagePath": "atlas-vtt/assets/Eurus_and_Whelk_Token__2__1796686252952_q6388e.webp",
+    "playerCharacter": true,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Eurus_and_Whelk_Token__2__1796686252952_q6388e-b8bfe0cc.webp",
+    "id": "token-1796686252959-j54dpd",
+    "createdAt": 1796686252959,
+    "modifiedAt": 1796686280097
+  }
+}

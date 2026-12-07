@@ -3,27 +3,27 @@
 
 ### Blindsight
 
-3
+It can see anything making sound
 
 ### Darkvision
 
-You are not Blind when looking viewing subjects that are Heavily Obscured because it is dark.
+It can see through darkness
 
 ### Sunbane
 
-You have Darkvision but treat non-dark areas as Heavily Obscured Terrain.
+It has Darkvision but cannot see in not dark areas.
 
 ### Thermal
 
-You are never Blind when viewing subjects that emit heat. An open flame or similar heat source within 2m of you or a subject spoils this feature.
+It can see anything that emits heat.
 
 ### Truesight
 
-You are never Blind when viewing any subject.
+It can see any subject.
 
 ### Veilsight
 
-You can see into the Spirit Realm
+It can see into the Spirit Realm.
 
 ## Heavily Obscured Terrain
 

@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Hable Garren",
+    "imagePath": "atlas-vtt/assets/Hable_Garren_1796683471363_fbdth5.webp",
+    "playerCharacter": true,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Hable_Garren_1796683471363_fbdth5-099d439d.webp",
+    "id": "token-1796683471381-e7o87p",
+    "createdAt": 1796683471381,
+    "modifiedAt": 1796685034339
+  }
+}

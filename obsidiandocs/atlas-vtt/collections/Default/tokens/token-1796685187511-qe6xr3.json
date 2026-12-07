@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Blayne Horvath",
+    "imagePath": "atlas-vtt/assets/234f247d_e9ff_473a_bb54_456c8802be85_1796685187504_caak5p.webp",
+    "playerCharacter": true,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/234f247d_e9ff_473a_bb54_456c8802be85_1796685187504_caak5p-ef0c1bbc.webp",
+    "id": "token-1796685187511-qe6xr3",
+    "createdAt": 1796685187511,
+    "modifiedAt": 1796685492143
+  }
+}

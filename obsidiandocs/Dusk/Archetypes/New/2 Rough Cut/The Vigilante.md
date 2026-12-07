@@ -13,19 +13,19 @@ Iconic Champions:
 | 3     | Major Perk         |                           |
 | 4     | Stance             |                           |
 | 5     | 2 Minor Perks      | Redirection               |
-| 6     | +1 Stamina         | Acrobatic Movement        |
+| 6     | +1 Base PD         | Acrobatic Movement        |
 | 7     | Major Perk         |                           |
 | 8     | Stance             |                           |
 | 9     | Moderate Perk      | Focused Combo             |
-| 10    | +1 Flesh           | Dazzling Evasion          |
-| 11    | 2 Minor Perks      | Defensive Posture         |
+| 10    | 2 Minor Perks      | Dazzling Evasion          |
+| 11    | + 1 Base PD        | Defensive Posture         |
 | 12    | Stance             |                           |
 | 13    | Major Perk         |                           |
-| 14    | +1 Stamina         | Fall Break                |
-| 15    | 2 Minor Perks      | Fluid Rhythm              |
-| 16    | Stance             |                           |
-| 17    | Moderate Perk      | Deflect Energy            |
-| 18    | +1 Stamina         | Perseverance              |
+| 14    | 2 Minor Perks      | Fall Break                |
+| 15    | Moderate perk      | Fluid Rhythm              |
+| 16    | +1 Base PD         | Deflect Energy            |
+| 17    | Stance             |                           |
+| 18    | Minor Perk         | Perseverance              |
 | 19    | Major Perk         |                           |
 | 20    | Stance             | After Image               |
 
@@ -131,7 +131,7 @@ You learn to recover quickly when a Combo falters.
 
 Once per turn, when you roll a 1 on your Combo Die, you may reroll it and use the new result.
 
-## Deflect Energy: 17
+## Deflect Energy: 16
 
 Your ability to intercept attacks extends beyond ordinary physical capability.
 

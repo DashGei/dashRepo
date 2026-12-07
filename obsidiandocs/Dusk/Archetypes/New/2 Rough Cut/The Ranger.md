@@ -22,26 +22,26 @@ A Ranger does not need to be a woodsman, archer, or spellcaster. A Ranger is def
 
 | Level | Boon               | Hunter's Mark | Feature              |
 | ----: | ------------------ | ------------- | -------------------- |
-|     1 | Stance, Minor Perk | 1d6           | Hunter's Mark        |
-|     2 | Moderate Perk      | 1d6           | Trailcraft           |
-|     3 | Major Perk         | 1d6           |                      |
-|     4 | Stance             | 1d6           |                      |
-|     5 | 2 Minor Perks      | 1d6           | Mortal Reminder      |
-|     6 | +1 Base PD         | 1d8           | Hit List             |
-|     7 | Major Perk         | 1d8           |                      |
-|     8 | Stance             | 1d8           |                      |
-|     9 | Moderate Perk      | 1d6           | Killer Instincts     |
-|    10 | 2 Minor Perks      | 1d8           | Predatory Perception |
-|    11 | + 1 Base PD        | 1d10          | Trailcraft II        |
-|    12 | Stance             | 1d10          |                      |
-|    13 | Major Perk         | 1d10          |                      |
-|    14 | 2 Minor Perks      | 1d10          | Relentless           |
-|    15 | Moderate perk      | 1d10          | Setup                |
-|    16 | +1 Base PD         | 1d12          | Analyzed             |
-|    17 | Stance             | 1d12          |                      |
-|    18 | Minor Perk         | 1d12          | Feral Senses         |
-|    19 | Major Perk         | 1d12          |                      |
-|    20 | Stance             | 1d12          | Lord of the Land     |
+|     1 | Stance, Minor Perk | d6            | Hunter's Mark        |
+|     2 | Moderate Perk      | d6            | Trailcraft           |
+|     3 | Major Perk         | d6            |                      |
+|     4 | Stance             | d6            |                      |
+|     5 | 2 Minor Perks      | d6            | Mortal Reminder      |
+|     6 | +1 Base PD         | d8            | Hit List             |
+|     7 | Major Perk         | d8            |                      |
+|     8 | Stance             | d8            |                      |
+|     9 | Moderate Perk      | d8            | Killer Instincts     |
+|    10 | 2 Minor Perks      | d8            | Predatory Perception |
+|    11 | + 1 Base PD        | d10           | Trailcraft II        |
+|    12 | Stance             | d10           |                      |
+|    13 | Major Perk         | d10           |                      |
+|    14 | 2 Minor Perks      | d10           | Relentless           |
+|    15 | Moderate perk      | d10           | Setup                |
+|    16 | +1 Base PD         | d12           | Analyzed             |
+|    17 | Stance             | d12           |                      |
+|    18 | Minor Perk         | d12           | Feral Senses         |
+|    19 | Major Perk         | d12           |                      |
+|    20 | Stance             | d12           | Lord of the Land     |
 ## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen** or **Instinct** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Ranger features refers to your Physical Modifier or Mental Modifier.

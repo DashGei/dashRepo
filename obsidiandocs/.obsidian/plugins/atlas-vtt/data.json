@@ -7,10 +7,16 @@
       "dashboard": true,
       "assets": true,
       "map": true,
-      "palette": true
-    }
+      "palette": true,
+      "tokenStatblocks": true,
+      "online": true
+    },
+    "tokenImported": true
   },
   "localPlayerView": {
     "showDiceRolls": false
+  },
+  "experimental": {
+    "onlinePlay": true
   }
 }

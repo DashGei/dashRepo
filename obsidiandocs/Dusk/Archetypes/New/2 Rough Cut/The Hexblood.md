@@ -6,26 +6,26 @@ Iconic Hexbloods:
 
 | Level | Boon               | Hemo Die | Features           |
 | ----- | ------------------ | -------- | ------------------ |
-| 1     | Stance, Minor Perk | 1d4      | Bloodhound         |
-| 2     | Moderate Perk      | 1d4      | Pact of Doom       |
-| 3     | Major Perk         | 1d4      |                    |
-| 4     | Stance             | 1d4      |                    |
-| 5     | 2 Minor Perks      | 1d4      | Pain Bank          |
-| 6     | +1 Stamina         | 1d4      | Shadowfell Magicks |
-| 7     | Major Perk         | 1d6      | Comfortably Numb   |
-| 8     | Stance             | 1d6      |                    |
-| 9     | Moderate Perk      | 1d6      | Kickstart my Heart |
-| 10    | +1 Flesh           | 1d6      | Hand of Doom       |
-| 11    | 2 Minor Perks      | 1d6      | Deepened pact      |
-| 12    | Stance             | 1d6      |                    |
-| 13    | Major Perk         | 1d8      |                    |
-| 14    | +1 Stamina         | 1d8      | Blood Letting      |
-| 15    | 2 Minor Perks      | 1d8      | Double the Pain    |
-| 16    | Stance             | 1d8      |                    |
-| 17    | Moderate Perk      | 1d10     | Crimson Chain      |
-| 18    | +1 Stamina         | 1d10     | Doomtide           |
-| 19    | Major Perk         | 1d10     |                    |
-| 20    | Stance             | 1d10     | Die Another Day    |
+| 1     | Stance, Minor Perk | d4       | Bloodhound         |
+| 2     | Moderate Perk      | d4       | Pact of Doom       |
+| 3     | Major Perk         | d4       |                    |
+| 4     | Stance             | d4       |                    |
+| 5     | 2 Minor Perks      | d4       | Pain Bank          |
+| 6     | +1 Base PD         | d6       | Shadowfell Magicks |
+| 7     | Major Perk         | d6       | Comfortably Numb   |
+| 8     | Stance             | d6       |                    |
+| 9     | Moderate Perk      | d6       | Kickstart my Heart |
+| 10    | 2 Minor Perks      | d6       | Hand of Doom       |
+| 11    | + 1 Base PD        | d8       | Deepened pact      |
+| 12    | Stance             | d8       |                    |
+| 13    | Major Perk         | d8       |                    |
+| 14    | 2 Minor Perks      | d8       | Blood Letting      |
+| 15    | Moderate perk      | d8       | Double the Pain    |
+| 16    | +1 Base PD         | d10      | Crimson Chain      |
+| 17    | Stance             | d10      |                    |
+| 18    | Minor Perk         | d10      | Doomtide           |
+| 19    | Major Perk         | d10      |                    |
+| 20    | Stance             | d10      | Die Another Day    |
 
 ## Physical and Mental Modifiers
 
@@ -107,7 +107,7 @@ When you take Pain damage, you add the amount you took to your next Strike. The 
 
 You can also choose to drop or regain your Pain resistance at any time in order to benefit more from this feature.
 
-## Crimson Chain: 17
+## Crimson Chain: 16
 
 When you take Major Physical damage, you can spend 1 Strain as a Reaction in order to curse a creature in your aura who then has Vulnerability to Necrotic damage.
 

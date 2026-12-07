@@ -1,26 +1,26 @@
 
 | Level | Boon               | Order Die | Features                   |
 | ----- | ------------------ | --------- | -------------------------- |
-| 1     | Stance, Minor Perk | 1d6       | Orders, Tactical Maneuvers |
-| 2     | Moderate Perk      | 1d6       | Advanced Maneuvers         |
-| 3     | Major Perk         | 1d6       |                            |
-| 4     | Stance             | 1d6       |                            |
-| 5     | 2 Minor Perks      | 1d6       | Versatile Tactics          |
-| 6     | +1 Stamina         | 1d8       | Recuperate                 |
-| 7     | Major Perk         | 1d8       |                            |
-| 8     | Stance             | 1d8       |                            |
-| 9     | Moderate Perk      | 1d8       | Unbreakable Will           |
-| 10    | +1 Flesh           | 1d8       | Advanced Leadership        |
-| 11    | 2 Minor Perks      | 1d10      | Double Time                |
-| 12    | Stance             | 1d10      |                            |
-| 13    | Major Perk         | 1d10      |                            |
-| 14    | +1 Stamina         | 1d10      | Sovereign Intuition        |
-| 15    | 2 Minor Perks      | 1d10      | Warlord’s Expertise II     |
-| 16    | Stance             | 1d12      |                            |
-| 17    | Moderate Perk      | 1d12      | Tireless Leader            |
-| 18    | +1 Stamina         | 1d12      | Orders Improved            |
-| 19    | Major Perk         | 1d12      |                            |
-| 20    | Stance             | 1d12      | Advanced Leadership II     |
+| 1     | Stance, Minor Perk | d6        | Orders, Tactical Maneuvers |
+| 2     | Moderate Perk      | d6        | Advanced Maneuvers         |
+| 3     | Major Perk         | d6        |                            |
+| 4     | Stance             | d6        |                            |
+| 5     | 2 Minor Perks      | d6        | Versatile Tactics          |
+| 6     | +1 Base PD         | d8        | Recuperate                 |
+| 7     | Major Perk         | d8        |                            |
+| 8     | Stance             | d8        |                            |
+| 9     | Moderate Perk      | d8        | Unbreakable Will           |
+| 10    | 2 Minor Perks      | d8        | Advanced Leadership        |
+| 11    | + 1 Base PD        | d10       | Double Time                |
+| 12    | Stance             | d10       |                            |
+| 13    | Major Perk         | d10       |                            |
+| 14    | 2 Minor Perks      | d10       | Sovereign Intuition        |
+| 15    | Moderate perk      | d10       | Warlord’s Expertise II     |
+| 16    | +1 Base PD         | d12       | Tireless Leader            |
+| 17    | Stance             | d12       |                            |
+| 18    | Minor Perk         | d12       | Orders Improved            |
+| 19    | Major Perk         | d12       |                            |
+| 20    | Stance             | d12       | Advanced Leadership II     |
 
 ## Physical and Mental Modifiers
 
@@ -145,7 +145,7 @@ Choose a Minor Perk with the **Social** tag. You gain that Perk without spending
 
 Once per Major Rest as two Actions, you can give yourself and up to 4 creatures within 12m of you the benefits of a.
 
-## Tireless Leader: 17
+## Tireless Leader: 16
 
 When you enter combat, you gain two Orders.
 

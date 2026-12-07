@@ -13,19 +13,19 @@ Iconic Rogues:
 | 3     | Major Perk         | 2d4          |                   |
 | 4     | Stance             | 2d4          |                   |
 | 5     | 2 Minor Perks      | 2d6          | Opportunist       |
-| 6     | +1 Stamina         | 2d6          | Exploit           |
+| 6     | +1 Base PD         | 2d6          | Exploit           |
 | 7     | Major Perk         | 2d6          |                   |
 | 8     | Stance             | 2d6          |                   |
 | 9     | Moderate Perk      | 2d8          | Evasion           |
-| 10    | +1 Flesh           | 2d8          | Quick Feet II     |
-| 11    | 2 Minor Perks      | 2d8          | Reliable Talent   |
+| 10    | 2 Minor Perks      | 2d8          | Quick Feet II     |
+| 11    | + 1 Base PD        | 2d8          | Reliable Talent   |
 | 12    | Stance             | 2d8          |                   |
 | 13    | Major Perk         | 2d10         |                   |
-| 14    | +1 Stamina         | 2d10         | Blindside         |
-| 15    | 2 Minor Perks      | 2d10         | Uncanny Dodge<br> |
-| 16    | Stance             | 2d10         |                   |
-| 17    | Moderate Perk      | 2d12         | Slippery          |
-| 18    | +1 Stamina         | 2d12         | Dirty Tactics     |
+| 14    | 2 Minor Perks      | 2d10         | Blindside         |
+| 15    | Moderate perk      | 2d10         | Uncanny Dodge<br> |
+| 16    | +1 Base PD         | 2d10         | Slippery          |
+| 17    | Stance             | 2d12         |                   |
+| 18    | Minor Perk         | 2d12         | Dirty Tactics     |
 | 19    | Major Perk         | 2d12         |                   |
 | 20    | Stance             | 2d12         | Elusive           |
 ## Physical and Mental Modifiers
@@ -100,7 +100,7 @@ When you Sneak Strike a creature, you can spend 3 Strain to remove their Reactio
 
 When an attacker that you can see hits you with an attack, you can use your **Reaction** to halve the attack's damage against you.
 
-## Slippery: 17
+## Slippery: 16
 
 Whenever you make a Save you have Training in, you roll 2d20 and use the higher roll for the Save.
 

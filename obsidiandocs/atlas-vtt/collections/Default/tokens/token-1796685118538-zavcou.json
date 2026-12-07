@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Emile Frelaux Token (9)",
+    "imagePath": "atlas-vtt/assets/Emile_Frelaux_Token__9__1796685118530_71omp9.webp",
+    "playerCharacter": true,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Emile_Frelaux_Token__9__1796685118530_71omp9-1555b531.webp",
+    "id": "token-1796685118538-zavcou",
+    "createdAt": 1796685118538,
+    "modifiedAt": 1796685118538
+  }
+}

@@ -22,8 +22,21 @@
         "defeatedWhenSpent": true,
         "visibleToPlayers": false
       }
-    ]
+    ],
+    "gridDefaults": {
+      "unitType": "meters",
+      "unitDistance": 1,
+      "measurementMode": "metric",
+      "abstractRangeBands": [],
+      "diagonalRule": "equidistant",
+      "areaCellRule": "any"
+    },
+    "defaultWidgets": {},
+    "customCreatureFilters": [],
+    "hiddenCreatureFilters": [],
+    "lootBases": [],
+    "party": []
   },
   "createdAt": 0,
-  "modifiedAt": 1796596923495
+  "modifiedAt": 1796685317977
 }

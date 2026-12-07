@@ -8,49 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b0a280eb0bed27b6",
+            "id": "e7b648776975eef2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaigns/Atlantis/Atlantis.md",
+                "file": "Dusk/Archetypes/New/2 Rough Cut/The Vigilante.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Atlantis"
-            }
-          },
-          {
-            "id": "51b130b94299f6ab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dusk/Resolution.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Resolution"
-            }
-          },
-          {
-            "id": "378e63c3a02b0db7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dusk/Party Systems/Divine Favor.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Divine Favor"
+              "title": "The Vigilante"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -125,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Dusk/Resolution.md",
+                "file": "Block test.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -209,11 +180,11 @@
         ]
       },
       {
-        "id": "f6891279eb8528d4",
+        "id": "af3bad1556b284af",
         "type": "tabs",
         "children": [
           {
-            "id": "f2c637f49d837ec4",
+            "id": "6feed734020cebbb",
             "type": "leaf",
             "state": {
               "type": "fantasy-statblocks-creature-pane",
@@ -239,61 +210,57 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-leaflet-plugin:Open Leaflet Map": false,
-      "obsidian-5e-statblocks:Open Creature pane": false,
       "atlas-vtt:Display image on player view": false,
-      "atlas-vtt:Open Atlas VTT": false
+      "atlas-vtt:Open Atlas VTT": false,
+      "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "51b130b94299f6ab",
+  "active": "e7b648776975eef2",
   "lastOpenFiles": [
-    "Dusk/Perks.md",
-    "Dusk/Moves.md",
-    "Dusk/network.md",
-    "Dusk/Creatures/Mortals/Arani/Arani Assassin.md",
-    "atlas-vtt/library.json",
-    "atlas-vtt/collections/Default/scenes/Erl.atlasmap",
-    "Dusk/Party Systems/Divine Favor.md",
-    "Campaigns/Atlantis/Atlantis.md",
-    "atlas-vtt/collections/Default/scenes/Regions of Erl.atlasmap",
-    "atlas-vtt/collections/Default/scenes/halltest.thumb.jpg",
-    "atlas-vtt/collections/Default/scenes/halltest.atlasmap",
-    "atlas-vtt/collections/Default/scenes/Erl.thumb.jpg",
-    "atlas-vtt/collections/Default/scenes/Spiral.atlasmap",
-    "atlas-vtt/collections/Default/scenes/scene-1796662569930-6r8gnt.json",
-    "atlas-vtt/assets/thumbnails/halltest_1796662563701_1v61cf-e3b41b76.webp",
-    "atlas-vtt/assets/thumbnails/Spiral_1796662563620_tjkpze-85bb7149.webp",
-    "atlas-vtt/collections/Default/maps/map-1796662563738-q0zxkj.json",
-    "atlas-vtt/collections/Default/maps/map-1796662563738-4gt3ep.json",
-    "atlas-vtt/assets/halltest_1796662563701_1v61cf.png",
-    "atlas-vtt/assets/Spiral_1796662563620_tjkpze.jpg",
-    "atlas-vtt/collections/Default/scenes/Spiral.thumb.jpg",
-    "atlas-vtt/collections/Default/scenes/scene-1796662034927-vx2q2i.json",
-    "atlas-vtt/assets/thumbnails/d61792b9_0a1a_4215_936a_8b3b3fec3c3b_thumbnail_1796661993325_zbcsfv-4c8ae376.webp",
-    "atlas-vtt/assets/thumbnails/Spiral_1796662013228_5rusz0-5065a724.webp",
-    "atlas-vtt/assets/thumbnails/d61792b9_0a1a_4215_936a_8b3b3fec3c3b_thumbnail_1796661998329_l42iph-2814bd78.webp",
-    "atlas-vtt/collections/Default/maps/map-1796662013294-vqngnq.json",
-    "Untitled.canvas",
-    "Untitled 1.canvas",
-    "Excalidraw/Drawing 2026-12-07 11.29.56.excalidraw.md",
-    "DIGI.md",
-    "Untitled.md",
-    "Campaigns/Atlantis/Ko'ar Tai.md",
-    "DIGIT 110.md",
-    "Dusk/Spells.md",
-    "Da Lore/Erl/Sultic/Ko'ar Tai/Untitled.md",
-    "Campaigns/Atlantis/random story notes.md",
-    "Campaigns/Atlantis/Habel Garren.md",
-    "Dusk/Resolution.md",
-    "Untitled 1.md",
-    "Dusk/Layout.md",
+    "Dusk/Spatial Elements/Lighting.md",
     "Dusk/Archetypes/New/2 Rough Cut/The Vigilante.md",
-    "Dusk/Party Systems/Rest.md",
-    "Dusk/Party Systems/Inspiration.md",
-    "Dusk/MISC.md",
+    "atlas-vtt/collections/Default/scenes/halltest.atlasmap",
+    "atlas-vtt/collections/Default/tokens/token-1796686252959-j54dpd.json",
+    "atlas-vtt/assets/thumbnails/Eurus_and_Whelk_Token__2__1796686252952_q6388e-b8bfe0cc.webp",
+    "atlas-vtt/assets/Eurus_and_Whelk_Token__2__1796686252952_q6388e.webp",
+    "atlas-vtt/collections/Default/tokens/token-1796685187511-qe6xr3.json",
+    "atlas-vtt/assets/thumbnails/234f247d_e9ff_473a_bb54_456c8802be85_1796685187504_caak5p-ef0c1bbc.webp",
+    "atlas-vtt/assets/234f247d_e9ff_473a_bb54_456c8802be85_1796685187504_caak5p.webp",
+    "atlas-vtt/collections/Default/tokens/token-1796685118538-zavcou.json",
+    "atlas-vtt/assets/thumbnails/Emile_Frelaux_Token__9__1796685118530_71omp9-1555b531.webp",
+    "atlas-vtt/assets/Emile_Frelaux_Token__9__1796685118530_71omp9.webp",
+    "atlas-vtt/collections/Default/tokens/token-1796683471381-8xu11z.json",
+    "atlas-vtt/collections/Default/tokens/token-1796683471381-e7o87p.json",
+    "atlas-vtt/collections/Default/tokens/token-1796683471381-993awg.json",
+    "atlas-vtt/collections/Default/tokens/token-1796683471381-alqm0x.json",
+    "atlas-vtt/assets/thumbnails/Emile_Frelaux_1796683471371_0tv2uq-a65e7513.webp",
+    "atlas-vtt/assets/Emile_Frelaux_1796683471371_0tv2uq.webp",
+    "atlas-vtt/assets/thumbnails/Hable_Garren_1796683471363_fbdth5-099d439d.webp",
+    "atlas-vtt/assets/Hable_Garren_1796683471363_fbdth5.webp",
+    "Dusk/Moves.md",
+    "Dusk/Layout.md",
+    "Dusk/Initiative.md",
+    "Dusk/Time and Space.md",
+    "Dusk/stats.md",
+    "Dusk/Standard Monster Actions.md",
+    "Dusk/Stances.md",
+    "Dusk/Spells.md",
+    "Dusk/Resolution.md",
+    "Dusk/Perks.md",
+    "Dusk/network.md",
+    "Dusk/Health system.md",
     "Dusk/Dice.md",
-    "Dusk/Conditions.md",
-    "Dusk/Char Sheet.md",
-    "Dusk/Archetypes/New/2 Rough Cut/The Rogue.md"
+    "DIGI.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Champion.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Ranger.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Rogue.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Sovereign.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Hexblood.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Conduit.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Faithful.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Paladin.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Berserker.md",
+    "atlas-vtt/collections/Default/scenes/scene-1796662569930-6r8gnt.json",
+    "atlas-vtt/collections/Default/maps/map-1796662563738-q0zxkj.json"
   ]
 }

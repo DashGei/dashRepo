@@ -81,27 +81,32 @@
                     <table class="st">
 
                         <tr>
-                            <td>2</td>
-                            <td>Easy</td>
-                        </tr>
-
-                        <tr>
-                            <td>3</td>
-                            <td>Standard</td>
-                        </tr>
-                        <tr>
                             <td>4</td>
-                            <td>Hard</td>
+                            <td>Simple</td>
                         </tr>
 
                         <tr>
                             <td>5</td>
-                            <td>Very Hard</td>
+                            <td>Easy</td>
+                        </tr>
+
+                        <tr>
+                            <td>6</td>
+                            <td>Standard</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Difficult</td>
+                        </tr>
+
+                        <tr>
+                            <td>8</td>
+                            <td>Hard</td>
                         </tr>
                     </table>
                 </div>
 
-                <p>Next, the player rolls a d12 and adds one of the relevant Abilities. Depending on the total of the
+                <p>Next, the player rolls a d20 and adds one of the relevant Abilities. Depending on the total of the
                     roll, you may get a Miss, Minor, Moderate, or Major result. The requirement to roll each depends on
                     the DT.</p>
 
@@ -111,13 +116,13 @@
                             <tr>
                                 <th>Degree</th>
                                 <th>Required Roll</th>
-                                <th>Meaning</th>
+                                <th>Result</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
                                 <td><strong>Miss</strong></td>
-                                <td>Total &lt; DT</td>
+                                <td>Total < DT</td>
                                 <td>Failure, no effect</td>
                             </tr>
                             <tr>
@@ -139,15 +144,17 @@
                     </table>
                 </div>
                 <h3>As An Example:</h3>
-                <p> Whelk is attempting to force open a stuck trapdoor. The Sage determines it would be relatively
-                    difficult and sets the DT to 4.</p>
-                <p>Whelk's player then rolls a <strong>d12</strong> die and adds Whelk's Might score which is 4, rolling
-                    a total of 9.</p>
+                <p> Whelk is attempting to force open a stuck trapdoor. The Sage determines that it would be relatively
+                    difficult and sets the DT to 7.</p>
+                <p>Whelk's player then rolls a <strong>d20</strong> die, gets 11, and adds Whelk's Might Trait which is
+                    5, rolling
+                    a total of 16.</p>
                 <p>
-                    9 is larger than the DT×2 (8), and smaller than the DT×3 (12), so Whelk ends up rolling Moderate and is able
+                    Because 16 is larger than the DT×2 (14), and smaller than the DT×3 (21), Whelk ends up rolling
+                    Moderate and is able
                     to cleanly open the Trapdoor</p>
-                    <p><strong>If</strong> you can understand the process of this concept, you know how to play out most of the system.</p>
-                    <h2></h2>
+                <p>If you can understand the process of this concept, you know how to play out most of the system.</p>
+                <h2></h2>
 
                 <h2>Weal and Woe</h2>
 
@@ -162,18 +169,19 @@
                 <p>Weal and Woe cancel each other one-for-one. They never stack, and nothing can rise above Major or
                     fall below Miss.</p>
 
-                    <h1>Types of Tests</h1>
-                    <p>The most commonly used Threshold Tests are Checks, Saves, and Damage Tests.</p>
+                <h1>Types of Tests</h1>
+                <p>In that example the player rolled a d20 die, but depending on the Test it may be different, or there
+                    may be multiple dice. The most commonly used Tests are Checks, Saves, and Damage Tests. We
+                    saw an example of a <strong>Check</strong>.
+                </p>
 
                 <h2>Checks</h2>
 
                 <p>When a creature takes an action interacting with the world, and the result of that action is unsure,
                     the GM will call for a Check.</p>
 
-                <p>When a creature makes a Check, they roll <strong>1d12</strong>, and then add a relevant ability
-                    modifier along with an <strong>Experience Die</strong> if applicable.<br>
-                    Before making a Check, a player may also describe one way in which they are using the world around
-                    them to aid their roll, adding 1d4 to the total.</p>
+                <p>When a creature makes a Check, they roll <strong>1d20</strong>, and then add a relevant ability
+                    modifier.</p>
 
                 <p>There are two types of Checks, <strong>Binary</strong>, and <strong>Graded</strong></p>
 
@@ -182,45 +190,6 @@
                     In a <strong>Graded</strong> Check, your degree of success effects what kind of result you get more
                     directly. Rolling a Miss fails. Minor fails, or succeeds with a complication. Moderate succeeds
                     cleanly, and rolling Major succeeds exceptionally.</p>
-
-                <p>Typical DTs:</p>
-
-                <div class="ts">
-                    <table class="st">
-                        <thead>
-                            <tr>
-                                <th>DT</th>
-                                <th>Difficulty</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>3</td>
-                                <td>Trivial</td>
-                            </tr>
-                            <tr>
-                                <td>5</td>
-                                <td>Easy</td>
-                            </tr>
-                            <tr>
-                                <td>6</td>
-                                <td>Standard</td>
-                            </tr>
-                            <tr>
-                                <td>7</td>
-                                <td>Hard</td>
-                            </tr>
-                            <tr>
-                                <td>8</td>
-                                <td>Very Hard</td>
-                            </tr>
-                            <tr>
-                                <td>10</td>
-                                <td>Heroic</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
 
                 <h3>Experience Dice</h3>
 
@@ -231,17 +200,18 @@
                 <p>Whenever a creature makes a Check, and both the player and Sage agree that on of their Experiences is
                     relevant to the situation at hand and would provide an advantage.</p>
 
-                <p>When a creature makes a Check, they may add an <strong>Experience Die (1d4)</strong> if both the
+                <p>When a creature makes a Check, they may add an <strong>Experience Die (1d6)</strong> if both the
                     player and GM agree that one of their Experiences is relevant to the situation and provides a
                     meaningful advantage.</p>
 
-                <h2>Saving Throws</h2>
+                <h2>Save</h2>
 
-                <p>The defender rolls <strong>1d12 + relevant stat</strong> against the DT, which is determined by the
-                    attacker's Physical or Mental modifier.</p>
+                <p>The defender rolls <strong>1d20</strong> against the DT, which is determined by the
+                    attacker's Physical or Mental Trait.</p>
+                    <p>All Saves indicate the Trait</p>
 
-                <p>The DT of an effect is either determined by the GM, or the attacker's relevant ability score. Almost
-                    every saving throw is Binary, so depending on your roll you will either succeed or fail.</p>
+                <p>The DT of an effect is either determined by the GM, or the attacker's relevant Trait. Every
+                    Save is Binary, so depending on your roll you will either succeed or fail.</p>
 
                 <div class="ts">
                     <table class="st">
@@ -274,7 +244,8 @@
 
                 <h2>Damage</h2>
 
-                <p>Roll damage and compare the total to the target’s relevant Defense.</p>
+                <p>Roll damage and compare the total to the target’s relevant Defense. Which is either Physical Defense
+                    (PD), or Mental Defense (MD)</p>
 
                 <div class="ts">
                     <table class="st">
@@ -311,11 +282,11 @@
                 </div>
 
                 <p>Apply damage to the appropriate pool. Physical damage goes <strong>Stamina → Flesh →
-                        Vitality</strong>. Mental and Spiritual damage go to their own tracks.</p>
+                        Vitality</strong>. Mental damage goes to Mental Health.</p>
 
-                <h3>Opposed Checks</h3>
+                <h2>Opposed Checks</h2>
 
-                <p>When two creatures oppose each other, both roll <strong>1d12 + bonuses</strong>. The higher total
+                <p>When two creatures oppose each other, both roll <strong>1d20 + bonuses</strong>. The higher total
                     wins. If creatures tie then creatures roll again.</p>
 
                 <h2>Test Modifiers</h2>
