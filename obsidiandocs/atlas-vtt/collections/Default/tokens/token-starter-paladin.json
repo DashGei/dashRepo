@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Paladin",
+    "imagePath": "atlas-vtt/assets/Paladin_1796596923608_dmjgwl.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-starter-paladin",
+    "createdAt": 1796596923610,
+    "modifiedAt": 1796596923610,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Paladin_1796596923608_dmjgwl-564a548b.webp"
+  }
+}

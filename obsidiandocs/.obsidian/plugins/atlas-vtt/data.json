@@ -1,0 +1,16 @@
+{
+  "diceColour": "violet",
+  "diceFont": "medieval",
+  "onboarding": {
+    "completed": {
+      "welcome": true,
+      "dashboard": true,
+      "assets": true,
+      "map": true,
+      "palette": true
+    }
+  },
+  "localPlayerView": {
+    "showDiceRolls": false
+  }
+}

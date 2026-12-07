@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Warlock",
+    "imagePath": "atlas-vtt/assets/Warlock_1796596923634_jp3bsk.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-starter-warlock",
+    "createdAt": 1796596923637,
+    "modifiedAt": 1796596923637,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Warlock_1796596923634_jp3bsk-a12d2a94.webp"
+  }
+}

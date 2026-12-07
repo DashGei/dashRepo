@@ -1,8 +1,8 @@
-# Mordschlag
+# Dusk
 
 ## System Overview & Design Reference
 
-This document is the current design reference for **Mordschlag**, a low/medium-fantasy tabletop roleplaying game. It is intended to provide another LLM with enough context to understand the game's design philosophy, core mechanics, progression, combat, health, magic, rests, perks, and current areas of uncertainty so that it can create new content consistent with the system.
+This document is the current design reference for **Dusk**, a low/medium-fantasy tabletop roleplaying game. It is intended to provide another LLM with enough context to understand the game's design philosophy, core mechanics, progression, combat, health, magic, rests, perks, and current areas of uncertainty so that it can create new content consistent with the system.
 
 This document is a **living design reference**, not a final rulebook. Rules explicitly marked **[Working]**, **[Prototype]**, or **[Unresolved]** should not be treated as immutable.
 
@@ -10,7 +10,7 @@ This document is a **living design reference**, not a final rulebook. Rules expl
 
 # 1. Design Philosophy
 
-Mordschlag is built around five major principles.
+Dusk is built around five major principles.
 
 ## No Narrative Dissonance
 
@@ -38,38 +38,7 @@ Examples:
 - Forced movement interacts naturally with environmental hazards and spell areas.
     
 - Concentration/focus on a spell can be broken by sufficiently severe injury rather than requiring an unrelated mini-game.
-    
 
-## Ease of Entry
-
-The game should be easy to learn while rewarding mastery.
-
-Mechanics should use a small number of repeated concepts rather than introducing unique procedures for every subsystem.
-
-The Core Resolution system, Weal/Woe, Threshold Tests, Strain, distance categories, conditions, and Rest Tests are intended to provide a common vocabulary across the game.
-
-## Tactical Decisions
-
-Combat should emphasize:
-
-- positioning;
-    
-- prediction;
-    
-- reactions;
-    
-- resource management;
-    
-- battlefield control;
-    
-- movement;
-    
-- interacting with allies and enemies;
-    
-
-rather than primarily rewarding character-build optimization.
-
-A character should become more capable largely by acquiring new tactical options rather than by gaining massive numerical bonuses.
 
 ## Party Cohesion
 
@@ -94,7 +63,7 @@ The game should create situations where characters meaningfully contribute to on
 
 ## Mid Fantasy, and Thematic
 
-Mordschlag aims for the power level of settings such as:
+Dusk aims for the power level of settings such as:
 
 - _Blue Eye Samurai_
     
@@ -169,7 +138,7 @@ When a creature makes a Check, they may add an **Experience Die (1d4)** if both 
 
 When a creature takes an action interacting with the world, and the result of that action is unsure, the GM will call for a Check.
 
-When a creature makes a Check, they roll **1d20**, and then add a relevant ability modifier as well as Experience.
+When a creature makes a Check, they roll **1d12**, and then add a relevant ability modifier as well as Experience.
 Before making a Check, a player may also describe one way in which they are using the world around them to aid their roll, adding 1d4 to the total.
 
 There are two types of Checks, **Binary**, and **Graded**
@@ -192,11 +161,11 @@ Typical DTs:
 
 ## Saving Throws
 
-The defender rolls **1d20 + relevant stat** against the DT, which is determined by the attacker's Physical or Mental modifier.
+The defender rolls **1d12 + relevant stat** against the DT, which is determined by the attacker's Physical or Mental modifier.
 
 The DT of an effect is either determined by the GM, or the attacker's relevant ability score. Almost every saving throw is Binary, so depending on your roll you will either succeed or fail.
 
- **1d20 + relevant Ability Modifier**
+ **1d12 + relevant Ability Modifier**
 
 | Degree       | Outcome |
 | ------------ | ------- |
@@ -260,7 +229,7 @@ A Save is generally rolled by the defender.
 
 The defender rolls:
 
-> **1d20 + relevant Ability Modifier
+> **1d12 + relevant Ability Modifier
 
 against a DT determined by the effect.
 
@@ -303,16 +272,8 @@ The relevant Defense may be:
 
 # 8. Opposed Checks
 
-When two creatures directly oppose one another:
 
-- both roll 1d20 + bonuses;
-    
-- the higher result wins;
-    
-- ties are rolled again.
-    
-
-When two creatures oppose each other, both roll **1d20 + bonuses**. The higher total wins. If creatures tie then creatures roll again.
+When two creatures oppose each other, both roll **1d12 + bonuses**. The higher total wins. If creatures tie then creatures roll again.
 
 ---
 
@@ -386,7 +347,7 @@ Acumen represents **knowledge, comprehension, and deliberate reasoning**. It gov
 
 # 10. Distance
 
-Mordschlag uses broad spatial categories rather than requiring constant exact measurement.
+Dusk uses broad spatial categories rather than requiring constant exact measurement.
 
 |Distance|Range|
 |---|--:|
@@ -572,7 +533,7 @@ When a creature takes Vitality damage, it also suffers Pain damage.
 
 Current rule:
 
-> **1d20 Pain damage per point of Vitality removed.**
+> **1d12 Pain damage per point of Vitality removed.**
 
 Pain represents the psychological and neurological impact of serious bodily injury.
 
@@ -582,14 +543,17 @@ The precise interaction between Pain damage and the Mental Health track should b
 
 # 17. Dying
 
-When a creature reaches **0 Vitality**:
+When a creature starts their turn with 0 Vitality they roll a d4 to see what their turn looks like:
 
-- it is incapacitated;
-    
-- it can only crawl;
-    
-- it will die after approximately 10 rounds unless stabilized.
-    
+
+| Roll | Result                                     |
+| ---- | ------------------------------------------ |
+| 1    | 1 Mark, no Actions, fall prone on turn end |
+| 2    | 1 Mark, 1 Action                           |
+| 3    | 1 Action                                   |
+| 4    | 2 Actions                                  |
+At 4 marks, a creature dies. Once per turn when they take damage, they receive a mark
+
 
 ## Stabilize
 
@@ -610,7 +574,7 @@ A blocked Vitality point cannot naturally recover until the blockage is removed.
 
 A blocked wound can be treated by:
 
-> successful DT 2 Medicine Check using Healer's Tools.
+> successful DT 3 Medicine Check using Healer's Tools.
 
 Treating the wound inflicts **1d12 Pain damage**.
 
@@ -828,7 +792,7 @@ The detailed Divine Favor system is managed collectively and exists elsewhere.
 
 # 21. Party Progression
 
-Mordschlag includes a separate concept of **party-level progression**.
+Dusk includes a separate concept of **party-level progression**.
 
 Not all progression belongs to individual characters.
 
@@ -858,206 +822,89 @@ A spell can be understood as:
 
 > **Formula + Delivery + Strain Investment + Duration**
 
-## Base Spell Rules
+## Casting a Spell
 
-By default:
+Casting a spell takes **2 Actions**, wherein you may spend up to 2 Strain on the damage and up to 3 Strain on delivery.
 
-- a spell with a damage base deals **2d6 damage**;
-    
-- a spell with an effect applies that effect;
-    
-- additional Strain can increase damage;
-    
-- additional Strain can modify area, length, radius, targets, or other delivery characteristics.
+For each Strain you devote to damage, all targets of the spell take **2 dice** of the spell's damage. The size of these dice depend on what class your character is.
 
-- A spell can use 2 Strain for every action taken to cast it
+| Class | d8      | d8    | d8       | d8     | d6      | d6         |
+| ----- | ------- | ----- | -------- | ------ | ------- | ---------- |
+| Die   | Conduit | Druid | Faithful | Wizard | Paladin | Spellblade |
+Spending Strain on the spell's delivery affects the area of the spell. Each delivery has an initial Strain cost, and then an additional cost if you choose to enhance it.
 
-A spell formula example is 
-**Wave** *Blunt* *MIT* Targets are pushed 2m away from the origin and fall Prone.
+| Delivery | Cost | Increase                    |
+| -------- | ---- | --------------------------- |
+| Aura     | 1    | +2 per 1m radius            |
+| Cone     | 1    | +1 per additional 1m length |
+| Imbue    | 1    | -                           |
+| Line     | 1    | +1 per 3m length            |
+| Bolt     | 0    | +1 per additional target    |
+| Sphere   | 1    | + 1 per 1m radius           |
+| Touch    | 0    | +1 per additional target    |
+- **Aura** - A 2m-radius area centered on  you. You can choose to be unaffected.
 
-### Damage Scaling
+- **Cone** - A 3-meter cone extending in front of you.
 
-Every:
+- **Imbue** - Targets a weapon within 12m. A creature struck with the weapon becomes targeted by the spell, but the damage dice are one size smaller.
 
-> **2 Strain = +1d6 spell damage**
+- **Line** - A 1m-wide, 4m-long, 2m-tall area extending from you.
 
-The caster may spend additional Strain when desired to increase damage. This is very much up to later scrutiny and will change
+- **Bolt** - Strike a creature within 12m who is the target.
 
-## Area Origins
+- **Sphere** - A 2m-radius sphere centered on a point you can see.
 
-An area spell must originate from:
+- **Touch** - Targets yourself or a creature you can touch within 1m.
 
-> a point the caster can see within **12 meters**.
+## Areas and Targets
 
-A creature suffers an area's effects when:
+Some deliveries affect an individual creature or object, while others affect an area. An area delivery affects everything within its area. A spell's area must originate from a point you can see within 12 meters, unless the Delivery specifies that it originates from you.
 
-- it enters the area; or
-    
-- it starts its turn in the area.
+A creature is affected by an area spell when the spell takes effect, when it enters the area, or when it starts its turn there. The spell's formula determines what happens when a creature is affected.
 
+When a spell has an associated Ability Modifier, any creature who does not wish to undergo the effects of the spell makes a Save against the caster's Mental Modifier. On a success the creature is unaffected by the spell, but still takes the damage. 
 
----
+## Duration and Focus
 
-# 23. Spell Delivery
+A spell normally lasts until the start of your next turn. At that point, you may spend 1 Strain to maintain Focus, extending the spell's duration by one additional turn. You may continue maintaining Focus on subsequent turns in the same way, or at any point while focusing you can choose to stop instantly.
 
-Current standard Delivery types:
+Taking Major damage or Moderate Mental damage breaks your Focus, immediately ending any spell whose duration depends on it. Regardless, losing Focus causes the spell's effects to immediately disappear.
 
-|Delivery|Base Cost|Scaling|
-|---|--:|---|
-|Aura|2|+1 Strain per additional 1m radius|
-|Cone|2|+2 Strain per additional 1m length|
-|Cube|1|+1 Strain per additional 1m cube|
-|Imbue|0|+2 Strain per additional target|
-|Line|1|+1 Strain per additional 2m length|
-|Bolt|0|+3 Strain per additional target|
-|Sphere|2|+1 Strain per additional 1m radius|
-|Touch|0|No listed scaling|
+## Quick Casting
 
-### Aura
+Sometimes a spell caster may not want to spend Strain, or may want to take another Action on their turn, quick casting allows a spell caster to do both.
 
-A **2m-radius** area centered on the caster.
-
-The caster may choose to be unaffected.
-
-### Cone
-
-A **3m cone** extending in front of the caster.
-
-### Cube
-
-A **1m cube**.
-
-### Imbue
-
-Targets a weapon held by a willing creature within 12m.
-
-### Line
-
-A **1m-wide, 4m-long, 2m-tall** area extending from the caster.
-
-### Bolt
-
-Targets a creature within 12m.
-
-### Sphere
-
-A **2m-radius sphere** centered on a visible point.
-
-### Touch
-
-Targets:
-
-- the caster; or
-    
-- a creature the caster can touch within 1m.
-    
-
-The latest standardized list does not currently include the previously proposed Glyph delivery.
-
----
-
-# 24. Spell Duration and Focus
-
-A spell normally lasts until the **start of the caster's next turn**.
-
-The caster may extend it one additional turn by spending 1 Strain to maintain Focus.
-
-Taking either:
-
-- **Major damage**, or
-    
-- **Moderate Mental damage**
-
-
-breaks the spell's Focus.
+When you choose to Quick Cast, you take **1 Action** to cast a spell against one creature with the Bolt or Touch delivery. The target takes two damage dice from the spell. The spell's effect only lasts until the start of your next turn.
 
 ---
 
 # 26. Conditions
 
-Conditions are intentionally compact and generally modify the existing resolution system rather than adding entirely new subsystems.
+## List
 
-## Blind
+**Blind** It cannot see and is Impaired.
 
-- Cannot see.
-    
-- Strikes against the creature have Weal.
-    
-- The creature's Strikes have Woe.
-    
+**Burning** It takes 2d6 Burn damage on turn start.
 
-## Charmed
+**Charmed** It cannot willingly harm the charmer. Charmer has Weal on Presence Checks against creature.
 
-- Cannot willingly harm the charmer.
-    
-- Charmer has Weal on Presence Checks against the creature.
-    
+**Grappled** Its speed is 0. It can take an Action to try and break the condition's DT.
 
-## Grappled
+**Drunk** It has Resistance to Pain and Stress. It is Poisoned, and has Woe on Dexterity Saves.
 
-- Speed = 0.
-    
+**Exhausted** A creature has a -1 to all rolls and speed for each level Exhaustion they have. A creature dies if it has 10 levels of Exhaustion.
 
-## Exhausted
+**Frightened** It takes 1d12 Stress damage on turn start. It has Woe on Checks and Strikes. It will not move towards the source of fear.
 
-- -1 to all rolls and Speed per level.
-    
-- A creature dies at 10 levels of Exhaustion.
-    
+**Incapacitated** It cannot focus, take Actions, or Reactions. It fails all Might and Dexterity Checks. It is Impaired.
 
-## Frightened
+**Poisoned** It has Woe on Checks and Strikes.
 
-- Takes 1d12 Stress damage at turn start.
-    
-- Woe on Checks and Strikes.
-    
-- Cannot walk toward the source of fear.
-    
+**Prone** It is Impaired with the exception that Ranged Strike against it have Weal not Woe. One can fall or stand from Prone by expending 3m of speed.
 
-## Incapacitated
+**Impaired** Strikes against it have Weal, and its own Strikes have Woe.
 
-- Cannot Focus.
-    
-- Cannot take Actions or Reactions.
-    
-- Automatically fails Might and Agility Checks.
-    
-- Strikes against it have Weal.
-    
-
-## Poisoned
-
-- Woe on Checks and Strikes.
-    
-
-## Prone
-
-- Woe on Strikes.
-    
-- Ranged Strikes against it have Woe.
-    
-- Melee Strikes against it have Weal.
-    
-- Standing costs 2 Speed.
-    
-
-## Restrained
-
-- Speed = 0.
-    
-- Strikes against it have Weal.
-    
-- Its own Strikes have Woe.
-    
-
-## Slow
-
-- -1 Speed.
-    
-- -1 Reaction.
-    
-
----
+**Slow** -1 to speed and has no reactions.
 
 # 27. Stances
 
@@ -1106,49 +953,33 @@ They answer:
 
 # 29. Progression
 
-Mordschlag uses a 20-level progression.
+Dusk uses a 20-level progression.
 
-The current general progression template is:
+Example Ranger progression:
 
-| Level | Boon Features                   | Class Features     |
-| ----- | ------------------------------- | ------------------ |
-| 1     | Stance / 4 Spells, l Minor perk | Core Class Feature |
-| 2     | Moderate Perk                   | Secondary Feature  |
-| 3     | Major Perk                      | —                  |
-| 4     | Stance / New Spell              | —                  |
-| 5     | 2 Minor Perks                   | Core Upgrade       |
-| 6     | +1 Stamina                      | Secondary Upgrade  |
-| 7     | Major Perk                      | —                  |
-| 8     | Stance / New Spell              | —                  |
-| 9     | Moderate Perk                   | —                  |
-| 10    | +1 Flesh                        | Core Upgrade       |
-| 11    | 2 Minor Perks                   | Secondary Upgrade  |
-| 12    | Stance / New Spell              | —                  |
-| 13    | Major Perk                      | —                  |
-| 14    | +1 Stamina                      | Core Upgrade       |
-| 15    | 2 Minor Perks                   | Secondary Upgrade  |
-| 16    | Stance / New Spell              | —                  |
-| 17    | Moderate Perk                   | Core Upgrade       |
-| 18    | +1 Stamina                      | —                  |
-| 19    | Major Perk                      | —                  |
-| 20    | Stance / New Spell              | Capstone           |
+| Level | Boon Features      | Class Features       |
+| ----- | ------------------ | -------------------- |
+| 1     | Stance, Minor Perk | Hunter's Mark        |
+| 2     | Moderate Perk      | Trailcraft           |
+| 3     | Major Perk         |                      |
+| 4     | Stance             |                      |
+| 5     | 2 Minor Perks      | Mortal Reminder      |
+| 6     | +1 Base PD         | Hit List             |
+| 7     | Major Perk         |                      |
+| 8     | Stance             |                      |
+| 9     | Moderate Perk      | Killer Instincts     |
+| 10    | 2 Minor Perks      | Predatory Perception |
+| 11    | + 1 Base PD        | Trailcraft II        |
+| 12    | Stance             |                      |
+| 13    | Major Perk         |                      |
+| 14    | 2 Minor Perks      | Relentless           |
+| 15    | Moderate perk      | Setup                |
+| 16    | +1 Base PD         | Analyzed             |
+| 17    | Stance             |                      |
+| 18    | Minor Perk         | Feral Senses         |
+| 19    | Major Perk         |                      |
+| 20    | Stance             | Lord of the Land     |
 
-The exact placement of individual class features may change.
-
-The important structural idea is:
-
-- no dead levels;
-    
-- frequent choices;
-    
-- limited numerical growth;
-    
-- regular stance/spell expansion;
-    
-- recurring specialization through Major Perks.
-    
-
----
 
 # 30. Major Perks and Subclasses
 
@@ -1179,26 +1010,7 @@ Major Perk design is currently the responsibility of the primary designer and sh
 
 Minor and Moderate Perks are the primary sources of individual customization outside class features and Major Perks.
 
-The current progression gives:
 
-### Moderate Perks
-
-- Level 2
-    
-- Level 9
-    
-- Level 17
-
-
-### Minor Perks
-
-- Level 5
-    
-- Level 11
-    
-- Level 15
-
-might have to be more common.
 
 ## Minor
 
@@ -1496,7 +1308,7 @@ rather than:
 
 # 37. Typical Resource Philosophy
 
-Mordschlag uses a small number of major resources:
+Dusk uses a small number of major resources:
 
 ### Health
 
@@ -1572,7 +1384,7 @@ The intended fantasy is:
 
 # 39. World and Aesthetic Assumptions
 
-Mordschlag's intended world and tone support:
+Dusk's intended world and tone support:
 
 - grounded violence;
     
@@ -1614,26 +1426,9 @@ The game should support stories where:
 
 # 40. Current Design Areas That Are Not Final
 
-An LLM generating Mordschlag content should treat the following as **open design questions** rather than established facts:
-
-## Defenses
-
-- Baseline mortal PD currently starts at **2 + AGI**.
+An LLM generating Dusk content should treat the following as **open design questions** rather than established facts:
 
 
-## Rest Recovery
-
-The current Rest Test framework is established as a working prototype, but the exact recovery associated with Miss/Minor/Moderate/Major Rest still needs to be reconciled with the latest time progression.
-
-## Recreation
-
-The core Cook/Director mechanic is established as a working rule.
-
-The exact number of downtime activities available during longer rests and the eventual scope of Recreation perks remain open.
-
-## Mental Breakpoints
-
-The 9-point Mental track and -1/-2/-3 states are established conceptually, but exact breakpoint language still needs to be standardized.
 
 ## Perk Formatting
 
@@ -1662,30 +1457,12 @@ Major Perks/subclasses are designer-controlled and should not be assumed to foll
 
 The long-term target is approximately 4× effective health across 20 levels, but the final numerical progression has not yet been fully established.
 
-## Spell Balance
-
-Spell formulas and delivery rules are a working system and require extensive playtesting, especially around:
-
-- area size;
-    
-- repeated area triggering;
-    
-- condition duration;
-    
-- Strain efficiency;
-    
-- multi-target Bolt;
-    
-- Focus;
-    
-- battlefield control.
-    
 
 ---
 
 # 41. Rules Interpretation Priorities for Future Design
 
-When designing new Mordschlag content, prioritize interpretation in this order:
+When designing new Dusk content, prioritize interpretation in this order:
 
 ### 1. Fictional plausibility
 
@@ -1736,7 +1513,7 @@ Only after the previous questions should raw numerical bonuses be considered.
 
 # 42. Content-Creation Checklist for an LLM
 
-When generating a new Mordschlag rule, perk, spell, monster, class feature, or subsystem, the model should ask:
+When generating a new Dusk rule, perk, spell, monster, class feature, or subsystem, the model should ask:
 
 ### Fiction
 
@@ -1793,7 +1570,7 @@ When generating a new Mordschlag rule, perk, spell, monster, class feature, or s
 
 - Is this mostly horizontal or vertical?
     
-- Is the numerical bonus small enough for Mordschlag?
+- Is the numerical bonus small enough for Dusk?
     
 - Is the effect Minor or Moderate in scope?
     
@@ -1824,9 +1601,9 @@ When generating a new Mordschlag rule, perk, spell, monster, class feature, or s
     
 # 43. Rules Language and Formatting Standards
 
-All new and revised Mordschlag content should follow the language and formatting conventions described here. The purpose is to make rules easy to read, consistent across the game, and precise enough that players and GMs can understand how an ability works without having to infer its intended behavior.
+All new and revised Dusk content should follow the language and formatting conventions described here. The purpose is to make rules easy to read, consistent across the game, and precise enough that players and GMs can understand how an ability works without having to infer its intended behavior.
 
-These conventions are intended to standardize the presentation of rules, not to make every rule sound identical. Mordschlag should retain a conversational writing style wherever possible. Mechanics should be explained in natural language, with lists and structured fields used when they make a rule easier to reference or resolve.
+These conventions are intended to standardize the presentation of rules, not to make every rule sound identical. Dusk should retain a conversational writing style wherever possible. Mechanics should be explained in natural language, with lists and structured fields used when they make a rule easier to reference or resolve.
 
 ## General Writing Style
 
@@ -1842,11 +1619,13 @@ Not every feature needs to present these elements as separate labels. A short pa
 
 Use established game terms consistently. When referring to a defined mechanic, use its established name rather than an informal substitute.
 
-Capitalize formal resolution mechanics such as **Threshold Test**, **Check**, **Save**, **Strike**, and **Rest Test** when referring to those specific mechanics. Capitalize **Action** and **Reaction** when referring to the defined action types. Use **Weal** and **Woe** consistently, including when describing their application to a roll.
+Capitalize words whenever they might need to be quickly referenced by someone looking at the text. For example **12m, 2 Actions, until start of next turn**.
 
-Capitalize the names of abilities, resources, and conditions when referring to their formal game-defined forms. These include **Stamina**, **Flesh**, **Vitality**, **Mental Health**, **Strain**, **Focus**, and conditions such as **Irate**, **Distressed**, and **Miserable**.
+Capitalize the names of abilities, resources, and conditions when referring to their formal game-defined forms. These include Stamina, Flesh, Vitality, Mental Health, Strain, Focus, and conditions such as Irate, Distressed, and Miserable.
 
 Use ordinary lowercase wording when a term is not being used as a specific game mechanic. Capitalization should help distinguish defined rules concepts from ordinary prose, not serve as general emphasis.
+
+*Italics* are used for flavor text.
 
 Use the same name for the same mechanic throughout a document. Do not alternate between expressions such as "Technique die," "Technique Dice," and "Technique resource" when their intended meanings are identical. If a distinction exists between these concepts, define it explicitly.
 
@@ -1890,41 +1669,13 @@ Examples should demonstrate the general rule without accidentally narrowing or c
 
 ## Targets, Ranges, and Effects
 
-State the target, range, and relevant restrictions of an ability whenever they affect its use. Prefer formulations such as "choose up to 4 creatures you can see within 12 m" over shorter phrases that leave the target count or line of sight ambiguous.
+State the target, range, and relevant restrictions of an ability whenever they affect its use. Prefer formulations such as "choose up to 4 creatures you can see within 12m" over shorter phrases that leave the target count or line of sight ambiguous.
 
 Use "target" when discussing the creature or object selected by an ability. Use "creature" when the effect can apply to any creature, regardless of allegiance. Use "ally," "enemy," or "hostile creature" only when the distinction is mechanically relevant.
 
 If an ability affects multiple targets, clarify whether its effect applies independently to each target or collectively to the group. If an area or effect continues to operate over time, specify when creatures are affected, using the existing spell and condition conventions where applicable.
 
 When a feature replaces a value, state what is replaced and for which resolution. When it grants a bonus, state what receives that bonus. When it grants immunity, state precisely which effects are excluded. Avoid broad phrases such as "magic resistance" unless the term has a defined mechanical meaning.
-
-## Feature Names and Headings
-
-Use the feature name as the heading. Do not append the feature's level to the name unless a document-wide format explicitly requires it. The progression table should communicate when the feature is acquired.
-
-For example, use:
-
-### Technique
-
-rather than:
-
-### Technique: 1
-
-The body of the feature should explain its mechanics. Avoid placing important rules only in the heading, table, or descriptive text if the reader needs them to resolve the ability.
-
-When a feature improves an existing ability, explicitly identify the ability being modified and describe how the new rule changes it. Do not require the reader to compare several disconnected sections to determine whether the new feature replaces, supplements, or removes an earlier benefit.
-
-## Bold, Italics, and Emphasis
-
-Use headings to distinguish sections and features. Feature names do not need to be repeatedly bolded within their own descriptions.
-
-**Bold** is to be used any time a player might need to quickly reference the document. What is the area? Oh its **12m**, what condition does this apply again? **Frightened**.
-
-Use _italics_ primarily for flavor text, quotations, and other descriptive material that is intentionally separated from the mechanical rule. Flavor text may establish a feature's tone, cultural context, or fictional explanation, but it must not introduce mechanical requirements or effects that are absent from the rules text.
-
-Keep mechanical instructions in normal text unless a specific emphasis is needed. Avoid using bold and italics together for ordinary rules, and do not rely on formatting alone to communicate an important distinction.
-
-Tables should be used for information that benefits from direct comparison, such as progression, costs, damage categories, or options. Tables should not replace the explanation of a rule when the reader needs additional context to understand how its entries operate.
 
 ## Unresolved Rules and Mechanical Dependencies
 
@@ -1936,7 +1687,7 @@ Mark provisional or uncertain rules using the established **[Working]**, **[Prot
 
 A final review should verify that the wording is grammatically correct, the timing and resource costs are clear, all referenced mechanics exist, and the examples match the rule as written.
 
-The ultimate goal is for a reader to understand not only what an ability allows a character to do, but also when it can be used, what it costs, what it changes, and how it interacts with the rest of Mordschlag.
+The ultimate goal is for a reader to understand not only what an ability allows a character to do, but also when it can be used, what it costs, what it changes, and how it interacts with the rest of Dusk.
 
 # (side notes from the designer)
 

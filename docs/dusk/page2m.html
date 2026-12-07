@@ -63,90 +63,99 @@
     <figure>
         <div class="text-frame">
             <div class="content">
-                <h5>Chapter 2, Dice, Ability Scores, and Proficiency</h5>
+                <h5>Chapter II. Playing The Game</h5>
 
-                <h2>Dice</h2>
+                <h1>Materials</h1>
 
-                <p>Mordschlag uses the following polyhedral dice:</p>
+                <p>Before dice and paper</p>
 
-                <ul>
-                    <li>d2</li>
+                <h1>Interacting With The World</h1>
+                <p>Whenever someone's character interacts with the world and the outcome is uncertain, a test must
+                    be made to find the outcome.</p>
+                <p>The test, called a Threshold Test, compares the character's abilites and the world's
+                    circumstances against the objective.</p>
 
-                    <li>d4</li>
 
-                    <li>d6</li>
-
-                    <li>d8</li>
-
-                    <li>d10</li>
-
-                    <li>d12</li>
-
-                    <li>d20</li>
-                </ul>
-
-                <p>For d2, flip a coin, heads is always a 1, and tails is always 2.</p>
-
-                <p>Whenever the rules instruct you to roll a die, the notation indicates both the number of dice and the
-                    type of die rolled.</p>
-
-                <p><strong>Examples:</strong></p>
-
-                <ul>
-                    <li>1d6 means one six-sided die.</li>
-
-                    <li>2d8 means two eight-sided dice.</li>
-
-                    <li>3d4 means three four-sided dice.</li>
-                </ul>
-
-                <p>If a rule tells you to add a modifier, add that value to the result after rolling.</p>
-
-                <p><strong>Example:</strong></p>
-
-                <p>A Strike deals 1d8 + 2 damage. If the d8 shows a 5, the total damage is 7.</p>
-
-                <p>If a rule tells you to multiply by a modifier, you roll a number of dice equal to the modifier.</p>
-
-                <p><strong>Example:</strong></p>
-
-                <p>A feature dictates you roll Might x 1d2. You roll a number of dice equal to your
-                    Might. It may also be written as PB x 1d2 in shorthand.</p>
-
-                <hr>
+                <p>The Sage first sets the Difficulty Threshold of the Test(DT).</p>
                 <div class="ts">
                     <table class="st">
-                        <thead>
-                            <tr>
-                                <th></th>
-                            </tr>
-                        </thead>
+
                         <tr>
-                            <td></td>
+                            <td>2</td>
+                            <td>Easy</td>
                         </tr>
 
+                        <tr>
+                            <td>3</td>
+                            <td>Standard</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Hard</td>
+                        </tr>
+
+                        <tr>
+                            <td>5</td>
+                            <td>Very Hard</td>
+                        </tr>
                     </table>
                 </div>
 
-                <h2>Interacting With The World</h2>
+                <p>Next, the player rolls a d12 and adds one of the relevant Abilities. Depending on the total of the
+                    roll, you may get a Miss, Minor, Moderate, or Major result. The requirement to roll each depends on
+                    the DT.</p>
 
+<div class="ts">
+                    <table class="st">
+                        <thead>
+                            <tr>
+                                <th>Degree</th>
+                                <th>Required Roll</th>
+                                <th>Meaning</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Miss</strong></td>
+                                <td>Total &lt; DT</td>
+                                <td>Failure, no effect</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Minor</strong></td>
+                                <td>Total ≥ DT</td>
+                                <td>Success at a cost, glancing blow, partial failure</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Moderate</strong></td>
+                                <td>Total ≥ 2× DT</td>
+                                <td>Clean success, solid swing</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Major</strong></td>
+                                <td>Total ≥ 3× DT</td>
+                                <td>Exceptional success, devastating blow</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+
+                <h1>Core Resolution</h1>
 
                 <p>Whenever a creature attempts something with an uncertain outcome, you run a Threshold Test to
-                    determine the outcome. There are three main Threshold Tests, (<strong>Saves, Checks, and
-                        Damage</strong>) and they
+                    determine the outcome. There are three main Threshold Tests, (Saves, Checks, and Damage) and they
                     always follow this formula:</p>
 
                 <ol>
                     <li><strong>Roll your dice</strong>. This is always 1d12 if you are making a Save or a Check, or you
                         roll your Damage dice. Regardless, you want the highest roll.</li>
                     <li><strong>Add bonuses</strong>. Almost every Threshold Test will let you add one of your Ability
-                        Modifiers,
-                        Training, or some other bonus.</li>
+                        Modifiers, Training, or some other bonus.</li>
                     <li><strong>Compare with the Difficulty Total (DT)</strong>. Rolling a number under the DT means you
-                        rolled Miss,
-                        rolling equal or higher than the DT means you rolled Minor, rolling equal to or higher than the
-                        DT × 2 means you rolled Moderate, and rolling equal to or higher than the DT × 3 means you
-                        rolled Major.</li>
+                        rolled Miss, rolling equal or higher than the DT means you rolled Minor, rolling equal to or
+                        higher than the DT x 2 means you rolled Moderate, and rolling equal to or higher than the DT x 3
+                        means you rolled Major.</li>
                 </ol>
 
                 <div class="ts">
@@ -155,35 +164,231 @@
                             <tr>
                                 <th>Degree</th>
                                 <th>Required Roll</th>
-                                <th>Result</th>
+                                <th>Meaning</th>
                             </tr>
                         </thead>
-                        <tr>
-                            <td>Miss</td>
-                            <td>Total < DT</td>
-                            <td>Failure, no effect</td>
-                        </tr>
-                        <tr>
-                            <td>Minor</td>
-                            <td>Total ≥ DT</td>
-                            <td>Success at a cost, glancing blow, partial failure</td>
-                        </tr>
-                        <tr>
-                            <td>Moderate</td>
-                            <td>Total ≥ 2× DT</td>
-                            <td>lean success, solid swing</td>
-                        </tr>
-                        <tr>
-                            <td>Major</td>
-                            <td>Total ≥ 3× DT</td>
-                            <td>Exceptional success, devastating blow</td>
-                        </tr>
-
+                        <tbody>
+                            <tr>
+                                <td><strong>Miss</strong></td>
+                                <td>Total &lt; DT</td>
+                                <td>Failure, no effect</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Minor</strong></td>
+                                <td>Total ≥ DT</td>
+                                <td>Success at a cost, glancing blow, partial failure</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Moderate</strong></td>
+                                <td>Total ≥ 2× DT</td>
+                                <td>Clean success, solid swing</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Major</strong></td>
+                                <td>Total ≥ 3× DT</td>
+                                <td>Exceptional success, devastating blow</td>
+                            </tr>
+                        </tbody>
                     </table>
                 </div>
 
-                
+                <p>For attacks, use the target’s <strong>Physical Defense (PD)</strong>, <strong>Mental Defense
+                        (MD)</strong>, or <strong>Spiritual Defense (SD)</strong> in place of the DT.</p>
+
+                <h3>Weal and Woe</h3>
+
+                <p>Sometimes a feature or circumstance will apply Weal or Woe to one of your Threshold Tests.</p>
+
+                <p><strong>Weal</strong> represents positive circumstances surrounding your roll, and it shifts the
+                    degree up by one: Miss → Minor → Moderate → Major.</p>
+
+                <p><strong>Woe</strong> represents negative circumstances surrounding your roll, and it shifts the
+                    degree down by one: Major → Moderate→ Minor → Miss.</p>
+
+                <p>Weal and Woe cancel each other one-for-one. They never stack, and nothing can rise above Major or
+                    fall below Miss.</p>
+
+                <h2>Checks</h2>
+
+                <p>When a creature takes an action interacting with the world, and the result of that action is unsure,
+                    the GM will call for a Check.</p>
+
+                <p>When a creature makes a Check, they roll <strong>1d12</strong>, and then add a relevant ability
+                    modifier along with an <strong>Experience Die</strong> if applicable.<br>
+                    Before making a Check, a player may also describe one way in which they are using the world around
+                    them to aid their roll, adding 1d4 to the total.</p>
+
+                <p>There are two types of Checks, <strong>Binary</strong>, and <strong>Graded</strong></p>
+
+                <p>In a <strong>Binary</strong> Check, rolling Moderate or Major succeeds, whereas rolling Miss or Minor
+                    fails.<br>
+                    In a <strong>Graded</strong> Check, your degree of success effects what kind of result you get more
+                    directly. Rolling a Miss fails. Minor fails, or succeeds with a complication. Moderate succeeds
+                    cleanly, and rolling Major succeeds exceptionally.</p>
+
+                <p>Typical DTs:</p>
+
+                <div class="ts">
+                    <table class="st">
+                        <thead>
+                            <tr>
+                                <th>DT</th>
+                                <th>Difficulty</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>3</td>
+                                <td>Trivial</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>Easy</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>Standard</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>Hard</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>Very Hard</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td>Heroic</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Experience Dice</h3>
+
+                <p>A creature's Experiences represent the knowledge, skills, and understanding they have acquired
+                    throughout their life. These Experiences come from their upbringings, occupations, trainings,
+                    travels, or other significant events.</p>
+
+                <p>Whenever a creature makes a Check, and both the player and Sage agree that on of their Experiences is
+                    relevant to the situation at hand and would provide an advantage.</p>
+
+                <p>When a creature makes a Check, they may add an <strong>Experience Die (1d4)</strong> if both the
+                    player and GM agree that one of their Experiences is relevant to the situation and provides a
+                    meaningful advantage.</p>
+
+                <h2>Saving Throws</h2>
+
+                <p>The defender rolls <strong>1d12 + relevant stat</strong> against the DT, which is determined by the
+                    attacker's Physical or Mental modifier.</p>
+
+                <p>The DT of an effect is either determined by the GM, or the attacker's relevant ability score. Almost
+                    every saving throw is Binary, so depending on your roll you will either succeed or fail.</p>
+
+                <div class="ts">
+                    <table class="st">
+                        <thead>
+                            <tr>
+                                <th>Degree</th>
+                                <th>Outcome</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Miss</strong></td>
+                                <td>Failure</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Minor</strong></td>
+                                <td>Failure</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Moderate</strong></td>
+                                <td>Success</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Major</strong></td>
+                                <td>Success</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2>Damage</h2>
+
+                <p>Roll damage and compare the total to the target’s relevant Defense.</p>
+
+                <div class="ts">
+                    <table class="st">
+                        <thead>
+                            <tr>
+                                <th>Result</th>
+                                <th>Damage Category</th>
+                                <th>Points Applied</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Total &lt; D</td>
+                                <td>Miss</td>
+                                <td>0 HP</td>
+                            </tr>
+                            <tr>
+                                <td>Total ≥ D</td>
+                                <td>Minor</td>
+                                <td>1 HP</td>
+                            </tr>
+                            <tr>
+                                <td>Total ≥ 2× D</td>
+                                <td>Moderate</td>
+                                <td>2 HP</td>
+                            </tr>
+                            <tr>
+                                <td>Total ≥ 3× D</td>
+                                <td>Major</td>
+                                <td>3 HP</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>Apply damage to the appropriate pool. Physical damage goes <strong>Stamina → Flesh →
+                        Vitality</strong>. Mental and Spiritual damage go to their own tracks.</p>
+
+                <h3>Opposed Checks</h3>
+
+                <p>When two creatures oppose each other, both roll <strong>1d12 + bonuses</strong>. The higher total
+                    wins. If creatures tie then creatures roll again.</p>
+
+                <h2>Test Modifiers</h2>
+
+                <h3>Weal</h3>
+
+                <p>When rolling with Weal you increase the tests outcome by one step to a maximum of Major</p>
+
+                <h3>Woe</h3>
+
+                <p>When rolling with Woe you decrease the tests outcome by one step to a minimum of Miss</p>
+
+                <h3>Gate</h3>
+
+                <p>A Gate modifier can either be Moderate or Major, and it means you must roll at least that high to
+                    have an effect.</p>
+
+                <h3>Resistance</h3>
+
+                <p>A Resistance modifier can either be Minor or Moderate, and it means all rolls above that degree are
+                    set to that degree.</p>
+
+                <h3>Vulnerability</h3>
+
+                <p>A Vulnerability modifier can be either Moderate or Major, and it means all rolls below that degree
+                    are set to that degree.</p>
+
+
             </div>
+        </div>
     </figure>
 
     </div>

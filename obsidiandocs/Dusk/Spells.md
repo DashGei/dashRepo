@@ -60,6 +60,8 @@ When you choose to Quick Cast, you take **1 Action** to cast a spell against one
 
 # Spell Formulas
 
+**Amp** *Force* 
+
 **Banish** _INS_ Targets must use their movement to leave the area.
 
 **Bane** _INS_ Targets subtract 1d4 from Saves and Strikes for the duration.
@@ -74,21 +76,13 @@ When you choose to Quick Cast, you take **1 Action** to cast a spell against one
 
 **Cloak** Targets are Invisible for the duration or until they Strike or Cast.
 
-**Command** _PRE_ On their turn, targets must either move in a direction or Strike a creature of your choice once.
-
-**Charm** _Numb_ _PRE_ Targets are Charmed for the duration.
-
 **Clairvoyance** You can see everything a target sees.
 
-**Cloak** Targets are Invisible for the duration or until they Strike or Cast.
-
-**Command** _PRE_ On their turn, targets must perform a non-combative action of your choice.
+**Command** _PRE_ On their turn, targets must perform one non-combative action of your choice.
 
 **Crush** _Blunt MIG_ Targets are prone and flying targets fall to the ground.
 
-**Dark** _Necrotic_ The area is filled with Darkness.
-
-**Door** _MIG_ Two small linked portals appear in the area. A creature who occupies the space of one portal appears next to the other, and a projectile continues from one portal to the next in the same direction it was when entering.
+**Door** _MIG_ Two 10cm diameter portals appear in the area. A projectile continues from one portal to the next in the same direction it was when entering.
 
 **Dream** _INS_ Targets fall unconscious until pushed or damaged.
 
@@ -97,8 +91,6 @@ When you choose to Quick Cast, you take **1 Action** to cast a spell against one
 **Entangle** _Blunt_ Targets are Grappled.
 
 **Fear** _Stress_ _INS_ Targets are Frightened for the duration.
-
-**Faux** Medium, dead, Mortal targets are raised as Zombies under your control.
 
 **Freeze** _Cold_ Targets have a -5 to speed.
 
@@ -112,13 +104,13 @@ When you choose to Quick Cast, you take **1 Action** to cast a spell against one
 
 **Invigorate** Targets are healed for 1 Stamina for every 1 Strain you spend to do so.
 
+**Levitate** _MIG_ Targets rise to the ceiling of the area, or by 1m.
+
 **Melt** _Acid_ Targets take one damage die when taking other Physical damage.
 
 **Mist** _Cold_ The area is Obscured.
 
-**Levitate** _MIG_ Targets rise to the ceiling of the area, or by 1m.
-
-**Plague** _Toxic_ Breathing targets are Poisoned for the duration.
+**Plague** _Toxic_ Targets are Poisoned for the duration.
 
 **Quiet** _Numb_ Targets make no sound.
 
@@ -138,9 +130,13 @@ When you choose to Quick Cast, you take **1 Action** to cast a spell against one
 
 **Spine** _Pierce_ A creature moving across targeted ground takes one damage die for every 1m moved.
 
-**Static** *Numb* Targets cannot focus.
+**Static** *Numb* Targets break focus on Minor Mental or Moderate Physical damage.
 
 **Tell** Targets telepathically receive a 25 word message composed by you, and may reply.
+
+**Torment** *Pain* Damage is limitless for this Spell.
+
+**Umbra** _Necrotic_ The area is filled with Darkness.
 
 **Ward** Targets reduce Major damage to Moderate damage.
 

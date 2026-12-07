@@ -6,7 +6,7 @@ To have the benefits of your current Stance, you must spend 2 Strain when you st
 
 *And if thy opponent hath the gall to strike at this time, set his sword to the side and let him mind your own!*
 
-**Parry** {R*} When Struck with a Strike dealing Physical damage, you can make a strike with their weapon as the target. If your strike deals more damage then theirs, their strike becomes a miss.
+**Parry** {R*} When Struck with a Strike dealing Physical damage, you can make a strike with their weapon as the target. If your strike deals more damage then theirs, their strike becomes a Miss.
 
 **Flourish** Once per round when you strike an enemy you either deal an additional 1d4 damage, or subtract 1d4 from their next strike, your choice.
 

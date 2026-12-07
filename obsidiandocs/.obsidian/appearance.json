@@ -1,5 +1,6 @@
 {
   "cssTheme": "ITS Theme",
   "theme": "moonstone",
-  "showRibbon": true
+  "showRibbon": true,
+  "accentColor": "#454d3d"
 }

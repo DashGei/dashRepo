@@ -30,7 +30,7 @@ Weal and Woe cancel each other one-for-one. They never stack, and nothing can ri
 
 When a creature takes an action interacting with the world, and the result of that action is unsure, the GM will call for a Check.
 
-When a creature makes a Check, they roll **1d20**, and then add a relevant ability modifier along with an **Experience Die** if applicable.
+When a creature makes a Check, they roll **1d12**, and then add a relevant ability modifier along with an **Experience Die** if applicable.
 Before making a Check, a player may also describe one way in which they are using the world around them to aid their roll, adding 1d4 to the total.
 
 There are two types of Checks, **Binary**, and **Graded**
@@ -58,7 +58,7 @@ When a creature makes a Check, they may add an **Experience Die (1d4)** if both 
 
 ## Saving Throws
 
-The defender rolls **1d20 + relevant stat** against the DT, which is determined by the attacker's Physical or Mental modifier.
+The defender rolls **1d12 + relevant stat** against the DT, which is determined by the attacker's Physical or Mental modifier.
 
 The DT of an effect is either determined by the GM, or the attacker's relevant ability score. Almost every saving throw is Binary, so depending on your roll you will either succeed or fail.
 
@@ -82,7 +82,7 @@ Apply damage to the appropriate pool. Physical damage goes **Stamina → Flesh 
 
 ### Opposed Checks
 
-When two creatures oppose each other, both roll **1d20 + bonuses**. The higher total wins. If creatures tie then creatures roll again.
+When two creatures oppose each other, both roll **1d12 + bonuses**. The higher total wins. If creatures tie then creatures roll again.
 
 ## Test Modifiers
 
@@ -94,16 +94,6 @@ When rolling with Weal you increase the tests outcome by one step to a maximum o
 
 When rolling with Woe you decrease the tests outcome by one step to a minimum of Miss
 
-### Critical
-
-When rolling Critical, the maximum result for the Threshold test is 2x the original. This changes the effect of the roll as well.
-
-| Roll          | Ability Check | Damage Roll  |
-| ------------- | ------------- | ------------ |
-| Total < DT    |               | 4 HP         |
-| Total ≥ DT    |               | 5 HP         |
-| Total ≥ 2× DT |               | 6 HP         |
-| Total ≥ 3× DT |               | Instant Kill |
 ### Gate
 
 A Gate modifier can either be Moderate or Major, and it means you must roll at least that high to have an effect.
