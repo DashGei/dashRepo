@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dusk/Archetypes/New/2 Rough Cut/The Vigilante.md",
+                "file": "Dusk/Layout.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Vigilante"
+              "title": "Layout"
             }
           }
         ]
@@ -202,6 +202,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -217,8 +218,8 @@
   },
   "active": "e7b648776975eef2",
   "lastOpenFiles": [
-    "Dusk/Spatial Elements/Lighting.md",
     "Dusk/Archetypes/New/2 Rough Cut/The Vigilante.md",
+    "Dusk/Spatial Elements/Lighting.md",
     "atlas-vtt/collections/Default/scenes/halltest.atlasmap",
     "atlas-vtt/collections/Default/tokens/token-1796686252959-j54dpd.json",
     "atlas-vtt/assets/thumbnails/Eurus_and_Whelk_Token__2__1796686252952_q6388e-b8bfe0cc.webp",

@@ -202,17 +202,43 @@ span.tt-cont {
 }
 
 
+html {
+    min-height: 100%;
+}
+
 body {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
 
     background: url("images/starfall.gif") fixed;
     background-attachment: fixed;
     background-size: 125%;
     animation: scroll 80s linear infinite;
+
     line-height: 22px;
     font-family: Bookerly, Draconis;
     font-size: 20px;
     color: #eaebe2;
     cursor: url("images/cursorpassive.png"), auto;
+}
+
+body::after {
+    content: "";
+    position: absolute;
+bottom: -20px;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background-image: url("images/dusk3.png");
+background-size: 100% auto;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+
+    z-index: -1;
+    pointer-events: none;
 }
 
 @keyframes scroll
