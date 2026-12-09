@@ -138,7 +138,7 @@ When a creature makes a Check, they may add an **Experience Die (1d4)** if both 
 
 When a creature takes an action interacting with the world, and the result of that action is unsure, the Sage will call for a Check.
 
-When a creature makes a Check, they roll **1d12**, and then add a relevant ability modifier as well as Experience.
+When a creature makes a Check, they roll **1d12**, and then add a relevant Trait as well as Experience.
 Before making a Check, a player may also describe one way in which they are using the world around them to aid their roll, adding 1d4 to the total.
 
 There are two types of Checks, **Binary**, and **Graded**
@@ -161,11 +161,11 @@ Typical DTs:
 
 ## Saving Throws
 
-The defender rolls **1d12 + relevant stat** against the DT, which is determined by the attacker's Physical or Mental modifier.
+The defender rolls **1d12 + relevant stat** against the DT, which is determined by the attacker's Physical or Mental Trait.
 
-The DT of an effect is either determined by the Sage, or the attacker's relevant ability score. Almost every saving throw is Binary, so depending on your roll you will either succeed or fail.
+The DT of an effect is either determined by the Sage, or the attacker's relevant Trait. Almost every saving throw is Binary, so depending on your roll you will either succeed or fail.
 
- **1d12 + relevant Ability Modifier**
+ **1d12 + relevant Trait**
 
 | Degree       | Outcome |
 | ------------ | ------- |
@@ -229,11 +229,11 @@ A Save is generally rolled by the defender.
 
 The defender rolls:
 
-> **1d12 + relevant Ability Modifier
+> **1d12 + relevant Trait
 
 against a DT determined by the effect.
 
-The DT is generally the attacker's relevant Ability Modifier.
+The DT is generally the attacker's relevant Trait.
 
 Most Saves are Binary:
 
@@ -322,7 +322,7 @@ Reactions are a major source of tactical interaction and allow creatures to resp
 
 ---
 
-# Ability scores
+# Traits
 
 ### Might (MIG)
 
@@ -461,7 +461,7 @@ Current physical damage types include:
 | Force    |
 # 14. Mental Health
 
-Mental Defense (MD) is the creature's Mental Modifier (highest mental ability score)
+Mental Defense (MD) is the creature's Mental Trait (highest mental Trait)
 
 Mental health represents:
 
@@ -711,7 +711,7 @@ A character may serve as the Cook if they have:
 
 The Cook makes:
 
-> **DT 7 Threshold Test using their Mental modifier**
+> **DT 7 Threshold Test using their Mental Trait**
 
 The result adds a die to the Rest Pool:
 
@@ -733,7 +733,7 @@ A character may serve as the Director if they have proficiency in:
 
 The Director also makes:
 
-> **DT 7 Threshold Test using their Mental modifier**
+> **DT 7 Threshold Test using their Mental Trait**
 
 The result adds:
 
@@ -853,7 +853,7 @@ Some deliveries affect an individual creature or object, while others affect an 
 
 A creature is affected by an area spell when the spell takes effect, when it enters the area, or when it starts its turn there. The spell's formula determines what happens when a creature is affected.
 
-When a spell has an associated Ability Modifier, any creature who does not wish to undergo the effects of the spell makes a Save against the caster's Mental Modifier. On a success the creature is unaffected by the spell, but still takes the damage. 
+When a spell has an associated Trait, any creature who does not wish to undergo the effects of the spell makes a Save against the caster's Mental Trait. On a success the creature is unaffected by the spell, but still takes the damage. 
 
 ## Duration and Focus
 
@@ -1133,7 +1133,7 @@ Current conceptual prerequisites include:
 
 - [Level]
     
-- [Ability]
+- [Trait]
     
 - [Stance: X]
     
@@ -1360,7 +1360,7 @@ Avoid:
     
 - huge attack bonuses;
     
-- dozens of permanent numerical modifiers;
+- dozens of permanent numerical Traits;
     
 - abilities that invalidate ordinary threats;
     

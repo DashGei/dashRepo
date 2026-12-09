@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dusk/Equipment/Weapons and Armor.md",
+                "file": "Dusk/Party Systems/Rest.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Weapons and Armor"
+              "title": "Rest"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -230,7 +231,7 @@
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "e7b648776975eef2",
+  "active": "0a64e73e2149abe6",
   "lastOpenFiles": [
     "SRD.md",
     "Dusk/Equipment/Weapons and Armor.md",
