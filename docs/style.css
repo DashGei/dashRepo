@@ -202,12 +202,20 @@ span.tt-cont {
 }
 
 
+html {
+    min-height: 100%;
+}
+
 body {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
 
     background: url("images/starfall.gif") fixed;
     background-attachment: fixed;
     background-size: 125%;
     animation: scroll 80s linear infinite;
+
     line-height: 22px;
     font-family: Bookerly, Draconis;
     font-size: 20px;
@@ -215,7 +223,23 @@ body {
     cursor: url("images/cursorpassive.png"), auto;
 }
 
+body::after {
+    content: "";
+    position: absolute;
+bottom: -20px;
+    left: 0;
 
+    width: 100%;
+    height: 300vh;
+
+    background-image: url("images/dusk3.png");
+background-size: 200% auto;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+
+    z-index: -1;
+    pointer-events: none;
+}
 
 @keyframes scroll
 { 
@@ -352,7 +376,7 @@ a {
 
 
 
-.styled-table {
+.st {
     border-collapse: collapse;
     font: Bookerly;
     width: 100%;
@@ -368,23 +392,23 @@ a {
 
 }
 
-.table-scroll {
+.ts {
     overflow-x: auto;
     break-inside: avoid;
     box-shadow: 0 5px 10px #030f16;
 }
 
-.styled-table tbody tr:nth-child(odd) {
+.st tbody tr:nth-child(odd) {
     background-color: #072231
 ;
 }
 
-.styled-table td,
-.styled-table th {
+.st td,
+.st th {
     padding: 12px 15px;
 }
 
-.styled-table tr.active-row {
+.st tr.active-row {
     background-color: #114360;
 }
 
