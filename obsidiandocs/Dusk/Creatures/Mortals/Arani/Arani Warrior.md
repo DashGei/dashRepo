@@ -10,9 +10,9 @@
 
 #### Actions
 
-- **(A) Strike** 3m 🗡 Strike 3d6+1 Slash.
+- **(A) Strike** 3m 🗡 Strike 3d6 Slash.
 `dice: 3d6+1`
-- **(AA) Horrific Strike** 3m 🗡 Strike 4d12+1 Slash +2d8 Stress.
+- **(AA) Horrific Strike** 3m 🗡 Strike 4d12 Slash + 2d8 Stress.
 `dice: 3d12+1`
 - **(R) Open Mind** When a creature it can see takes Major Mental damage, it can Strike them as a Reaction.
 

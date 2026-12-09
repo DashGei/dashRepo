@@ -114,11 +114,11 @@ You are not bound by the arcane laws which other must abide by. Choose either Ve
 
 ## Affliction: 9
 
-When you are Empowered, you have resistance to one damage type of your choosing, and your speed increases by 2m. The damage type must be the same as a spell Formula you know.
+When you are Empowered, you have Resistance to one damage type of your choosing, and your speed increases by 2m. The damage type must be the same as a Spell Formula you know.
 
 ## Unleashed: 11
 
-When you lose Focus on a spell because of damage, all targets take 3d6 of the spell's damage type. 
+When you lose Focus on a Spell because of damage, all Spell targets of your choice take 3d6 of the Spell's damage type. 
 
 ## Secrets Revealed: 15
 
@@ -134,7 +134,7 @@ Choose 4 Spell Formulas which you do not know, when you start your turn roll a d
 
 Once per rest, when you reach 0 Vitality or Mental Health you can choose to release a devastating wave of energy.
 
-When one of the above conditions is met, you can designate any creatures of your choice within 30m. The targets take 3d12 damage, the type must be the same as a spell Formula you know.
+When one of the above conditions is met, you can designate any creatures of your choice within 30m. The targets take 3d12 damage, the damage type must be the same as a spell Formula you know.
 
 ## Control: 20
 

@@ -50,7 +50,7 @@ A Vigilante begins with 3 Vitality, 1 Flesh, 8 Stamina, and 9 Mental Health
 As a Vigilante, you have Training in a few areas according to the list below: 
 
 **Armor:** Light armor, medium armor, shields
-**Weapons:** Simple weapons, martial weapons
+**Weapons:** Simple weapons, daggers, flails, hand crossbows, pistols, sabers, shortswords, whips
 
 ## Perks
 
@@ -58,7 +58,7 @@ Perks grant talents, techniques, and specialized capabilities that customize you
 
 At 1st level, choose one Minor Perk for which you meet the prerequisites.
 
-## Stance: 1
+## Stance
 
 At level one, you gain access to a Stance of your choosing. While active, you have all features of that Stance. At later levels you will gain new Stances which you may swap between on a Minor Rest. Losing the old features and gaining the new until you choose to swap back to that Stance.
 
@@ -67,7 +67,7 @@ A perk with a Stance prerequisite is active only while its associated Stance is 
 ## Combo: 1
 
 A Vigilante can chain rapid strikes together, maintaining momentum until their rhythm falters.
-
+4d6
 As an Action, Strike a creature and initiate a Combo by declaring that you are going to roll any number of d6 dice between 1 and 4. The Strike deals damage equal to the dice rolled + your Physical Modifier. 
 
 If any of the dice show a 1 the Strike is treated as if it rolled Miss, regardless of the enemy's PD.

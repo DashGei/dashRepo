@@ -48,7 +48,7 @@ A Rogue begins with 3 Vitality, 1 Flesh, 8 Stamina, and 9 Mental Health
 As a Rogue, you have Training in a few areas according to the list below: 
 
 **Armor:** Light armor
-**Weapons:** Simple weapons, daggers, hand crossbows, light crossbows, pistols, sabers, shortswords
+**Weapons:** Simple weapons, daggers, hand crossbows, pistols, sabers, shortswords
 
 ## Perks
 

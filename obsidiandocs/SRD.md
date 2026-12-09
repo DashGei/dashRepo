@@ -132,11 +132,11 @@ A creature's Experiences represent the knowledge, skills, and understanding they
 
 Whenever a creature makes a Check, and both the player and Sage agree that on of their Experiences is relevant to the situation at hand and would provide an advantage.
 
-When a creature makes a Check, they may add an **Experience Die (1d4)** if both the player and GM agree that one of their Experiences is relevant to the situation and provides a meaningful advantage.
+When a creature makes a Check, they may add an **Experience Die (1d4)** if both the player and Sage agree that one of their Experiences is relevant to the situation and provides a meaningful advantage.
 
 # Checks
 
-When a creature takes an action interacting with the world, and the result of that action is unsure, the GM will call for a Check.
+When a creature takes an action interacting with the world, and the result of that action is unsure, the Sage will call for a Check.
 
 When a creature makes a Check, they roll **1d12**, and then add a relevant ability modifier as well as Experience.
 Before making a Check, a player may also describe one way in which they are using the world around them to aid their roll, adding 1d4 to the total.
@@ -163,7 +163,7 @@ Typical DTs:
 
 The defender rolls **1d12 + relevant stat** against the DT, which is determined by the attacker's Physical or Mental modifier.
 
-The DT of an effect is either determined by the GM, or the attacker's relevant ability score. Almost every saving throw is Binary, so depending on your roll you will either succeed or fail.
+The DT of an effect is either determined by the Sage, or the attacker's relevant ability score. Almost every saving throw is Binary, so depending on your roll you will either succeed or fail.
 
  **1d12 + relevant Ability Modifier**
 
@@ -290,7 +290,7 @@ At the beginning of a session, players are divided into:
 
 A simple assignment method is going clockwise around the table. If there is an odd number of players, the middle player goes into Group B.
 
-The GM divides enemies into:
+The Sage divides enemies into:
 
 - Monster Group A
     
@@ -314,8 +314,7 @@ The intention is that **groups function as tactical units** and players can coor
 A creature normally begins its turn with:
 
 - **2 Actions**
-    
-- **1 Reaction**
+    - **1 Reaction**
 
 The Action economy is intended to be simple and compact.
 
@@ -394,19 +393,15 @@ These represent qualitatively different kinds of harm.
 Stamina represents:
 
 - dodging;
-    
+
 - parrying;
-    
-- rolling;
-    
-- twisting away;
-    
+
 - minor scrapes;
-    
+
 - exhausting effort;
-    
+
 - threats that do not become lasting injuries.
-    
+
 
 A creature who:
 
@@ -433,15 +428,11 @@ Frontline-oriented characters may have additional Flesh.
 Vitality represents serious bodily injury:
 
 - deep cuts;
-    
-- broken bones;
-    
-- punctured organs;
-    
+
 - internal bleeding;
-    
+
 - other significant wounds.
-    
+
 
 For every point of Vitality a creature is missing:
 
@@ -487,7 +478,7 @@ Mental health represents:
 - emotional deterioration;
     
 - supernatural mental pressure.
-    
+
 
 ## Mental States
 
@@ -500,7 +491,7 @@ The current concept uses four broad states:
 - Distressed
     
 - Miserable
-    
+
 
 These states correspond to increasing penalties to Mental Saves and Checks.
 
@@ -559,7 +550,7 @@ At 4 marks, a creature dies. Once per turn when they take damage, they receive a
 
 A creature can be stabilized by:
 
-> **2 Actions + successful DT 5 Medicine Check**
+> **2 Actions + successful DT 5 Check**
 
 A stabilized creature no longer dies after the normal countdown.
 
@@ -574,7 +565,7 @@ A blocked Vitality point cannot naturally recover until the blockage is removed.
 
 A blocked wound can be treated by:
 
-> successful DT 3 Medicine Check using Healer's Tools.
+> successful DT 3 Check using Healer's Tools.
 
 Treating the wound inflicts **1d12 Pain damage**.
 
@@ -1601,7 +1592,7 @@ When generating a new Dusk rule, perk, spell, monster, class feature, or subsyst
     
 # 43. Rules Language and Formatting Standards
 
-All new and revised Dusk content should follow the language and formatting conventions described here. The purpose is to make rules easy to read, consistent across the game, and precise enough that players and GMs can understand how an ability works without having to infer its intended behavior.
+All new and revised Dusk content should follow the language and formatting conventions described here. The purpose is to make rules easy to read, consistent across the game, and precise enough that players and Sages can understand how an ability works without having to infer its intended behavior.
 
 These conventions are intended to standardize the presentation of rules, not to make every rule sound identical. Dusk should retain a conversational writing style wherever possible. Mechanics should be explained in natural language, with lists and structured fields used when they make a rule easier to reference or resolve.
 
@@ -1693,6 +1684,6 @@ The ultimate goal is for a reader to understand not only what an ability allows 
 
 When writing I like to stay out of bulleted lists, and instead keep a more conversationalist attitude to rule writing.
 
-Ultimately this game draws from a smattering of media, many of the elements in this RPG have a purpose, especially those such as divine favor and the rest system. Like many other RPGs this one aims to represent the players in a fantastical world, and the main way they interact with that world is through killing. While undeniably this system has a focus on combat, the mechanics all should want to instill a sense of life within the players and GM. While the LLM which created this document did fine explaining the mechanics, it is up to you to decide where they all fit into this thematic approach.
+Ultimately this game draws from a smattering of media, many of the elements in this RPG have a purpose, especially those such as divine favor and the rest system. Like many other RPGs this one aims to represent the players in a fantastical world, and the main way they interact with that world is through killing. While undeniably this system has a focus on combat, the mechanics all should want to instill a sense of life within the players and Sage. While the LLM which created this document did fine explaining the mechanics, it is up to you to decide where they all fit into this thematic approach.
 
 Everyone should feel the mortality of the moment in this game, this includes the fear, the companionship, the zealotry, the pain, the hope, and the will to come out on top for those around you. For this reason I am defining this game's genre as "Mortal Fantasy"

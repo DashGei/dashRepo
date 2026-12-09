@@ -87,11 +87,11 @@ Each Region may have one designated **Regional Peril**: a particularly dangerous
 
 At the end of each Travel Test, the GM checks whether the Regional Peril occurs by rolling 1d12.
 
-|Travel Pace|Regional Peril Occurs On|
-|---|---|
-|**Hasty**|1|
-|**Steady**|1|
-|**Deliberate**|1–3|
+| Travel Pace    | Regional Peril Occurs On |
+| -------------- | ------------------------ |
+| **Hasty**      | 1                        |
+| **Steady**     | 1                        |
+| **Deliberate** | 1                        |
 
 The Regional Peril is checked only until it occurs. Once encountered, it is removed from further Regional Peril checks for that Region.
 
