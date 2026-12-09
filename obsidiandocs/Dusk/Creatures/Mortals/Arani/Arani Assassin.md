@@ -29,3 +29,7 @@ Shortbow
 Drow Light Armor
 
 SP `dice: 2d10-1d10` GP `dice: 1d4-1d12`
+
+2d10-1d10
+
+1d4-1d12
