@@ -22,21 +22,34 @@
             }
           },
           {
+            "id": "035fef43596001ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dusk/Party Systems/Travel 2.0.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Travel 2.0"
+            }
+          },
+          {
             "id": "0a64e73e2149abe6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dusk/Party Systems/Rest.md",
+                "file": "Dusk/Party Systems/Travel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rest"
+              "title": "Travel"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -231,18 +244,24 @@
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "0a64e73e2149abe6",
+  "active": "e7b648776975eef2",
   "lastOpenFiles": [
+    "Dusk/Dice.md",
+    "Dusk/Moves.md",
     "SRD.md",
-    "Dusk/Equipment/Weapons and Armor.md",
+    "DIGI.md",
+    "Dusk/Initiative.md",
     "Dusk/Layout.md",
+    "Dusk/Party Systems/Travel 2.0.md",
+    "Dusk/Party Systems/Travel.md",
+    "Dusk/Party Systems/Divine Favor.md",
+    "Dusk/Party Systems/Favor 2.0.md",
+    "Dusk/Party Systems/Rest.md",
+    "Dusk/Equipment/Weapons and Armor.md",
     "Dusk/network.md",
     "Dusk/Spells.md",
     "Dusk/Resolution.md",
-    "Dusk/Party Systems/Rest.md",
-    "Dusk/Moves.md",
     "Equipment.md",
-    "DIGI.md",
     "Dusk/Archetypes/New/2 Rough Cut/The Rogue.md",
     "Dusk/Archetypes/New/2 Rough Cut/The Sovereign.md",
     "Dusk/Archetypes/New/2 Rough Cut/The Wizard.md",
@@ -253,12 +272,6 @@
     "Dusk/Archetypes/New/2 Rough Cut/The Champion.md",
     "Dusk/Creatures/Mortals/Arani/Arani Assassin.md",
     "Dusk/Creatures/Mortals/Arani/Arani Elite.md",
-    "Dusk/Creatures/Mortals/Arani/Arani Scout.md",
-    "Dusk/Creatures/Mortals/Arani/Arani Warrior.md",
-    "Dusk/Party Systems/Travel.md",
-    "Dusk/Perks.md",
-    "Dusk/stats.md",
-    "Dusk/Standard Monster Actions.md",
     "atlas-vtt/collections/Default/scenes/halltest.atlasmap",
     "atlas-vtt/collections/Default/tokens/token-1796686252959-j54dpd.json",
     "atlas-vtt/assets/thumbnails/Eurus_and_Whelk_Token__2__1796686252952_q6388e-b8bfe0cc.webp",
