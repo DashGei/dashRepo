@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dusk/Spatial Elements/Terrain Stuff.md",
-                "mode": "preview",
+                "file": "Dusk/Spatial Elements/Lighting.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Terrain Stuff"
+              "title": "Lighting"
             }
           }
         ]
@@ -218,6 +218,12 @@
   },
   "active": "e7b648776975eef2",
   "lastOpenFiles": [
+    "Dusk/Spatial Elements/Traps.md",
+    "Dusk/Spatial Elements/Terrain Stuff.md",
+    "Dusk/Spatial Elements/Movement.md",
+    "Dusk/Spatial Elements/Stealth.md",
+    "Dusk/Spatial Elements/Lighting.md",
+    "Dusk/Spells.md",
     "Dusk/Layout.md",
     "Dusk/Health system.md",
     "Dusk/Creatures/Mortals/Arani/Arani Assassin.md",
@@ -225,7 +231,6 @@
     "Dusk/Party Systems/Travel 2.0.md",
     "Dusk/Party Systems/Favor 2.0.md",
     "Dusk/Archetypes/New/2 Rough Cut/The Vigilante.md",
-    "Dusk/Spatial Elements/Lighting.md",
     "atlas-vtt/collections/Default/scenes/halltest.atlasmap",
     "atlas-vtt/collections/Default/tokens/token-1796686252959-j54dpd.json",
     "atlas-vtt/assets/thumbnails/Eurus_and_Whelk_Token__2__1796686252952_q6388e-b8bfe0cc.webp",
@@ -250,7 +255,6 @@
     "Dusk/stats.md",
     "Dusk/Standard Monster Actions.md",
     "Dusk/Stances.md",
-    "Dusk/Spells.md",
     "Dusk/Resolution.md",
     "Dusk/Perks.md",
     "Dusk/network.md",
@@ -258,10 +262,6 @@
     "Dusk/Archetypes/New/2 Rough Cut/The Champion.md",
     "Dusk/Archetypes/New/2 Rough Cut/The Ranger.md",
     "Dusk/Archetypes/New/2 Rough Cut/The Rogue.md",
-    "Dusk/Archetypes/New/2 Rough Cut/The Sovereign.md",
-    "Dusk/Archetypes/New/2 Rough Cut/The Hexblood.md",
-    "Dusk/Archetypes/New/2 Rough Cut/The Conduit.md",
-    "Dusk/Archetypes/New/2 Rough Cut/The Faithful.md",
     "atlas-vtt/collections/Default/scenes/scene-1796662569930-6r8gnt.json",
     "atlas-vtt/collections/Default/maps/map-1796662563738-q0zxkj.json"
   ]

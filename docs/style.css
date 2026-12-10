@@ -18,7 +18,7 @@
     content: "";
     position: absolute;
     left: -1px;
-    right: -300px;
+    right: -30px;
     bottom: 2px;
     height: 3px;
 
@@ -46,7 +46,7 @@
     content: "";
     position: absolute;
     left: -1px;
-    right: -300px;
+    right: -30px;
     bottom: 2px;
     height: 2px;
 
@@ -74,7 +74,7 @@
     content: "";
     position: absolute;
     left: -1px;
-    right: -300px;
+    right: -30px;
     bottom: 2px;
     height: 1px;
 
@@ -105,19 +105,21 @@ h1 {
 }
 
 h2 {
-    background-image: linear-gradient(to right, #baae58, #a2974e, #baae63);
+    background-image: linear-gradient(to right, #9dbb7d,#6b93b3);
     background-clip: text;
-    line-height: 40px;
+    line-height: 30px;
     font-size: 30px;
     letter-spacing: 1px;
     font-family: Draconis;
     color: transparent;
+    
+
 }
 
 h3 {
     background-image: linear-gradient(to right, #7aa2eb, #5984d3, #84affe);
     background-clip: text;
-    line-height: 40px;
+    line-height: 25px;
     font-size: 25px;
     letter-spacing: 1px;
     font-family: Draconis;
@@ -127,7 +129,7 @@ h3 {
 h4 {
     background-image: linear-gradient(to right, #7aebc9, #59d373, #84fed9);
     background-clip: text;
-    line-height: 40px;
+    line-height: 22px;
     font-size: 22px;
     letter-spacing: 1px;
     font-family: Draconis;
@@ -220,6 +222,7 @@ body {
     line-height: 22px;
     font-family: Bookerly, Draconis;
     font-size: 20px;
+text-align: justify;
     color: #eaebe2;
     cursor: url("images/cursorpassive.png"), auto;
 }
@@ -375,14 +378,14 @@ a {
 }
 
 .tb {
-    background-color: #1e364987;
+    background-color: #33577487;
     float: right;
-    max-width: 500px;
-        min-width: 150px;
+    max-width: 450px;
     padding: 7px;
     margin: 0 0 12px 16px;
     border-radius: 5px;
-    box-shadow: 0 3px 8px #030f16
+    box-shadow: 0 3px 8px #030f16;
+    text-align: start;
 }
 
 .st {
@@ -438,4 +441,9 @@ button {
     align-items: center;
     flex-direction: column;
     box-shadow: 0 5px 10px #036e47
+}
+
+.pb{
+  break-inside: avoid;
+  }
 }
