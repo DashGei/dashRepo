@@ -404,6 +404,7 @@ a {
 .ts {
     overflow-x: auto;
     break-inside: avoid;
+    max-width: 100%;
     box-shadow: 0 5px 10px #030f16;
 }
 
