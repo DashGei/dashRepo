@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dusk/Spatial Elements/Lighting.md",
+                "file": "Dusk/Archetypes/New/2 Rough Cut/The Champion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lighting"
+              "title": "The Champion"
             }
           }
         ]
@@ -218,13 +218,13 @@
   },
   "active": "e7b648776975eef2",
   "lastOpenFiles": [
+    "Dusk/Layout.md",
+    "Dusk/Spatial Elements/Lighting.md",
     "Dusk/Spatial Elements/Traps.md",
     "Dusk/Spatial Elements/Terrain Stuff.md",
     "Dusk/Spatial Elements/Movement.md",
     "Dusk/Spatial Elements/Stealth.md",
-    "Dusk/Spatial Elements/Lighting.md",
     "Dusk/Spells.md",
-    "Dusk/Layout.md",
     "Dusk/Health system.md",
     "Dusk/Creatures/Mortals/Arani/Arani Assassin.md",
     "Dusk/Dice.md",

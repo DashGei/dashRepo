@@ -6,7 +6,7 @@ Iconic Champions:
 - Finn -Adventure Time
 - Taigen -Blue Eye Samurai
 
-| Level | Boon                |     | Features               |
+| Level | Boon                | Te  | Features               |
 | ----- | ------------------- | --- | ---------------------- |
 | 1     | Stances, Minor Perk | d6  | Technique              |
 | 2     | Moderate Perk       | d6  | Power Through          |
