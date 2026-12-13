@@ -515,80 +515,227 @@ head {
     cursor: url("images/cursoractive.png"), auto;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-.catalogue {
-  max-width: 1000px;
-  margin: auto;
-   
+note {
+    font-size: 15px;
+    color: #aab1b9;
 }
 
-.catalogue input,
-.catalogue select {
-  padding: 12px;
-  border: 1px solid rgba(246, 204, 90, 0.333);
-  border-radius: 6px;
-  background: var(--input-background, #051c28);
-  color: inherit;
-      cursor: url("images/cursoractive.png"), auto;
+ctdt {
+    font-style: italic;
+    font-size: 15px;
+    color: #aab1b9;
 }
 
-.catalogue input {
-  width: 100%;
-  box-sizing: border-box;
-  margin-bottom: 12px;
-    
+.hide {
+    display: none;
+}
+
+
+
+select {
+    cursor: url("images/cursoractive.png"), auto;
+    font-family: Bookerly, Draconis;
+}
+
+
+
+
+/* ==========================================
+   CATALOGUE LAYOUT
+   ========================================== */
+
+#compendium {
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   SEARCH AND CONTROLS
+   ========================================== */
+
+.catalogue-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+#catalogueSearch {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.75rem;
+    padding: 12px;
+    border: 0px #e2ce84;
+
+    background: var(--input-background, #051c28);
+    color: inherit;
+    cursor: url("images/cursoractive.png"), auto;
 }
 
 .catalogue-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    cursor: url("images/cursoractive.png"), auto;
+}
+
+.catalogue-filters select {
+    padding: 0.5rem;
+    min-width: 140px;
+    flex: 1;
+    padding: 12px;
+    border: 1px #e2ce84;
+    border-radius: 6px;
+    background: var(--input-background, #051c28);
+    color: inherit;
+    cursor: url("images/cursoractive.png"), auto;
+}
+
+#clearFilters {
+    align-self: flex-start;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    padding: 12px;
+    border: 1px #e2ce84;
+    border-radius: 6px;
+    background: var(--input-background, #051c28);
+    color: inherit;
+    cursor: url("images/cursoractive.png"), auto;
+}
+
+
+/* ==========================================
+   REQUIREMENT FILTERS
+   ========================================== */
+
+.requirement-filters {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+}
+
+#requirementFilters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    font-size: 15px;
+    color: #999ba2;
+}
+
+#requirementFilters label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    cursor: url("images/cursoractive.png"), auto;
+}
+
+#requirementFilters input {
+    padding: 12px;
+    border: 1px #e2ce84;
+    border-radius: 6px;
+    background: var(--input-background, #051c28);
+    color: inherit;
+    cursor: url("images/cursoractive.png"), auto;
+}
+
+
+/* ==========================================
+   RESULT COUNT
+   ========================================== */
+
+#resultCount {
+    margin-bottom: 1rem;
+    font-size: 15px;
+    color: #999ba2;
+}
+
+
+/* ==========================================
+   CATALOGUE ENTRIES
+   ========================================== */
+
+#catalogueEntries {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+            minmax(250px, 1fr));
+    gap: 1rem;
 }
 
 .catalogue-entry {
-  padding: 16px 0;
-  border-bottom: 1px solid #8885;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+    min-width: 0;
 }
 
+.catalogue-entry h2,
 .catalogue-entry h3 {
-  margin: 0 0 6px;
-}
-
-.catalogue-entry a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.catalogue-entry a:hover {
-  text-decoration: underline;
+    margin: 0;
 }
 
 .catalogue-entry p {
-  margin-bottom: 0;
+    margin: 0;
 }
 
-.catalogue-entry small {
-  opacity: 0.7;
+.catalogue-entry[hidden] {
+    display: none;
 }
+
+
+/* ==========================================
+   REQUIREMENT TAGS
+   ========================================== */
+
+.requirements {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    font-size: 15px;
+    color: #999ba2;
+}
+
+.requirements span {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    font-size: 15px;
+    color: #999ba2;
+}
+
+
+/* ==========================================
+   EMPTY STATE
+   ========================================== */
+
+#noResults {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+#noResults[hidden] {
+    display: none;
+}
+
+
+/* ==========================================
+   RESPONSIVE LAYOUT
+   ========================================== */
 
 @media (max-width: 600px) {
-  .catalogue-filters {
-    flex-direction: column;
-  }
 
-  .catalogue-filters select {
-    width: 100%;
-  }
+    .catalogue-filters {
+        flex-direction: column;
+    }
+
+    .catalogue-filters select {
+        width: 100%;
+
+    }
+
+    #catalogueEntries {
+        grid-template-columns: 1fr;
+    }
+
 }

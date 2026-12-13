@@ -2,13 +2,32 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 
 <head>
-    <title>VII.
-        Spells, Stances, &amp; Perks</title>
+    <title>Content Compendium</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" type="text/css" href="style.css" />
     <link rel="icon" type="image/x-icon" href="images/scenic-d20.webp" />
+    <script src="catalogue.js" defer></script>
+    <script src="script.js" defer="defer"></script>
 </head>
+<div class="quick-nav">
+    <button class="quick-nav-toggle" id="quickNavToggle" aria-expanded="false" aria-controls="quickNavPanel"
+        aria-label="Open quick navigation">
+        <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav class="quick-nav-panel" id="quickNavPanel" aria-label="Quick navigation" hidden>
+        <div class="text-frame">
+            <div class="content">
+                <a href="index.html">Table of Contents</a>
+                <a href="/compendium/stances">Stances Compendium</a>
+                <a href="/compendium/magic">Magic Compendium</a>
+                <a href="/compendium/perks">Perks Compendium</a>
+                <a href="/rules">Rules Reference</a>
+            </div>
+        </div>
+    </nav>
+</div>
 
 <body>
     <figure>
@@ -59,473 +78,774 @@
     <figure>
         <div class="text-frame">
             <div class="content">
-                <h5>Chapter VII.
-                    Spells, Stances, &amp; Perks</h5>
+                <section id="compendium">
+                    <note>Key:  ↺ Reaction  ◈Action Count  ♾Passive  ◇Free Action</note>
+                    <p></p>
+                    <!-- SEARCH -->
+                    <div class="catalogue-controls">
 
+                        <input type="search" id="catalogueSearch" placeholder="Search spells, stances, and perks...">
 
-                <h1>Spellcasting</h1>
+                        <!-- FILTERS -->
+                        <div class="catalogue-filters">
 
-                <p>Magic allows you to shape the world through spells, each formed from a <strong>Formula</strong> and a
-                    <strong>Delivery</strong>. The formula determines what the spell does, while the delivery determines
-                    which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's
-                    damage or enhance its area.
-                </p>
+                            <select id="typeFilter">
+                                <option value="">Content Type</option>
+                                <option value="spell">Spells</option>
+                                <option value="perk">Perks</option>
+                                <option value="ritual">Rituals</option>
+                                <option value="stance">Stances</option>
 
-                <h3>Casting a Spell</h3>
+                            </select>
 
-                <p>Casting a spell takes <strong>2 Actions</strong>, wherein you may spend up to 2 Strain on the damage
-                    and up to 3 Strain on delivery.</p>
+                            <select id="classFilter">
+                                <option value="">All Classes</option>
+                            </select>
 
-                <p>For each Strain you devote to damage, all targets of the spell take <strong>2 dice</strong> of the
-                    spell's damage. The size of these dice depend on what class your character is.</p>
+                            <select id="degreeFilter">
+                                <option value="">All Degrees</option>
+                            </select>
 
-                <div class="ts">
-                    <table class="st">
-                        <thead>
-                            <tr>
-                                <th>Class</th>
-                                <th>d6</th>
-                                <th>d6</th>
-                                <th>d6</th>
-                                <th>d6</th>
-                                <th>d4</th>
-                                <th>d4</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Die</td>
-                                <td>Conduit</td>
-                                <td>Druid</td>
-                                <td>Faithful</td>
-                                <td>Wizard</td>
-                                <td>Paladin</td>
-                                <td>Spellblade</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+                            <select id="sortFilter">
+                                <option value="az">Name: A–Z</option>
+                                <option value="za">Name: Z–A</option>
+                            </select>
 
-                <p>Spending Strain on the spell's delivery affects the area of the spell. Each delivery has an initial
-                    Strain cost, and then an additional cost if you choose to enhance it.</p>
-                <div class="ts">
-                    <table class="st">
-                        <thead>
-                            <tr>
-                                <th>Delivery</th>
-                                <th>Cost</th>
-                                <th>Increase</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Aura</td>
-                                <td>1</td>
-                                <td>+2 per 1m radius</td>
-                            </tr>
-                            <tr>
-                                <td>Cone</td>
-                                <td>1</td>
-                                <td>+1 per additional 1m length</td>
-                            </tr>
-                            <tr>
-                                <td>Imbue</td>
-                                <td>1</td>
-                                <td></td>
-                            </tr>
-                            <tr>
-                                <td>Line</td>
-                                <td>1</td>
-                                <td>+1 per 3m length</td>
-                            </tr>
-                            <tr>
-                                <td>Bolt</td>
-                                <td>0</td>
-                                <td>+1 per additional target</td>
-                            </tr>
-                            <tr>
-                                <td>Sphere</td>
-                                <td>1</td>
-                                <td>+ 1 per 1m radius</td>
-                            </tr>
-                            <tr>
-                                <td>Touch</td>
-                                <td>0</td>
-                                <td>+1 per additional target</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="tb">
-                    <div class="content">
-                        <p>Base areas for each delivery:</p>
-                        <ul>
-                            <li><strong>Aura</strong> - A 2m-radius area centered on you. You can choose to be
-                                unaffected.</li>
-                            <li><strong>Cone</strong> - A 3-meter cone extending in front of you.</li>
-                            <li><strong>Imbue</strong> - Targets a weapon within 12m. A creature struck with the weapon
-                                becomes
-                                targeted by the spell, but the damage dice are one size smaller.</li>
-                            <li><strong>Line</strong> - A 1m-wide, 4m-long, 2m-tall area extending from you.</li>
-                            <li><strong>Bolt</strong> - Strike a creature within 12m who is the target.</li>
-                            <li><strong>Sphere</strong> - A 2m-radius sphere centered on a point you can see.</li>
-                            <li><strong>Touch</strong> - Targets yourself or a creature you can touch within 1m.</li>
-                        </ul>
+                        </div>
+
+                        <!-- REQUIREMENT FILTERS -->
+                        <fieldset class="requirement-filters">
+                            <legend>Requirements</legend>
+                            <div id="requirementFilters"></div>
+                        </fieldset>
+
+                        <button type="button" id="clearFilters">
+                            Clear Filters
+                        </button>
+
                     </div>
-                </div>
 
-                <h3>Areas and Targets</h3>
+                    <!-- RESULT COUNT -->
+                    <p id="resultCount" aria-live="polite"></p>
 
-                <p>Some deliveries affect an individual creature or object, while others affect an area. An area
-                    delivery affects everything within its area. A spell's area must originate from a point you can see
-                    within 12 meters, unless the Delivery specifies that it originates from you.</p>
+                    <!-- ENTRIES -->
+                    <div id="catalogueEntries">
+                        <!--=======================================================================
+                        ===========================================================================
+                        ========================================================================-->
 
-                <p>A creature is affected by an area spell when the spell takes effect, once per turn when it enters the
-                    area, or when
-                    it starts its turn there. The spell's formula determines what happens when a creature is affected.
-                </p>
+                        <article class="hide" class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="">
+                            <h2>name</h2>
+                            <ctdt></ctdt>
 
-                <p>When a spell has an associated Trait, any creature who does not wish to undergo the
-                    effects of the spell makes a Save against the caster's Mental Trait. On a success the creature is
-                    unaffected by the spell, but still takes the damage.&#x20;</p>
-                <hr />
-                <h3>Duration and Focus</h3>
+                            <p>
+                                effect
+                            </p>
 
-                <p>A spell normally lasts until the start of your next turn. At that point, you may spend 1 Strain to
-                    maintain Focus, extending the spell's duration by one additional turn. You may continue maintaining
-                    Focus on subsequent turns in the same way, or at any point while focusing you can choose to stop
-                    instantly.</p>
+                        </article>
 
-                <p>Taking Major damage or Moderate Mental damage breaks your Focus, immediately ending any spell whose
-                    duration depends on it. Regardless, losing Focus causes the spell's effects to immediately
-                    disappear.</p>
 
-                <h3>Quick Casting</h3>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="debuff instinct">
+                            <h2>Banish</h2>
+                            <ctdt>INS</ctdt>
 
-                <p>Sometimes a spell caster may not want to spend Strain, or may want to take another Action on their
-                    turn, quick casting allows a spell caster to do both.</p>
+                            <p>
+                                Targets must use their movement to leave the area if possible.
+                            </p>
 
-                <p>When you choose to Quick Cast, you take <strong>1 Action</strong> to cast a spell against one
-                    creature with the Bolt or Touch delivery. The target takes two damage dice from the spell. The
-                    spell's effect only lasts until the start of your next turn.</p>
-                    <h1>Stances</h1>
-                <p>Stances are powerful positions one can take in battle in order to enable powerful moves both on your
-                    turn and off your turn.</p>
-                <p>To have the benefits of a Stance, you must spend 2 Strain when you start your turn, you
-                    then have the effects of the Stance until the start of your next turn. No more than
-                    one stance may be active at a time. (excluding Champions)</p>
+                        </article>
 
+
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="debuff instinct">
+                            <h2>Bane</h2>
+                            <ctdt>INS</ctdt>
+
+                            <p>
+                                Targets subtract 1d4 from Saves and Strikes for the duration.
+                            </p>
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="spell" data-classes="" data-keywords="buff">
+                            <h2>Bless</h2>
+                            <ctdt></ctdt>
+
+                            <p>
+                                Targets add 1d4 to Saves and Strikes for the duration.
+                            </p>
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="light glow radiant damage">
+                            <h2>Bright</h2>
+                            <ctdt>Radiant</ctdt>
+
+                            <p>
+                                Targets shed light for 6m.
+                            </p>
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="spell" data-classes="" data-keywords="force damage">
+                            <h2>cantrip</h2>
+                            <ctdt>Force</ctdt>
+
+                            <p>
+                                Targets have Woe when rolling damage for spells.
+                            </p>
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="debuff presence damage numb">
+                            <h2>Charm</h2>
+                            <ctdt>PRE Numb</ctdt>
+
+                            <p>
+                                Targets are Charmed for the duration.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="invisibility buff">
+                            <h2>Cloak</h2>
+                            <ctdt></ctdt>
+
+                            <p>
+                                Targets are Invisible for the duration or until they Strike or Cast.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes="" data-keywords="buff">
+                            <h2>Clairvoyance</h2>
+                            <ctdt></ctdt>
+
+                            <p>
+                                You can see everything a target sees.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="debuff presence">
+                            <h2>Command</h2>
+                            <ctdt>PRE</ctdt>
+
+                            <p>
+                                On their turn, targets must perform one non-combative action of your choice.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="blunt damage might">
+                            <h2>Crush</h2>
+                            <ctdt>MIG Blunt</ctdt>
+
+                            <p>
+                                Targets are prone and flying targets fall to the ground.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes="" data-keywords="portal might">
+                            <h2>Door</h2>
+                            <ctdt>MIG</ctdt>
+
+                            <p>
+                                Two 20cm diameter portals appear in the area. A projectile continues from one portal to
+                                the next in the same direction it was when entering.
+                            </p>
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="spell" data-classes="" data-keywords="sleep debuff">
+                            <h2>Dream</h2>
+                            <ctdt>INS</ctdt>
+
+                            <p>
+                                Targets fall unconscious until pushed or damaged.
+                            </p>
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="counter defense">
+                            <h2>Dispel</h2>
+                            <ctdt></ctdt>
+
+                            <p>
+                                A magic effects are targets and dispelled.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="blunt damage might">
+                            <h2>Entangle</h2>
+                            <ctdt>MIG Blunt</ctdt>
+
+                            <p>
+                                Targets are Grappled.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="frighten scare stress damage debuff instinct">
+                            <h2>Fear</h2>
+                            <ctdt>INS Stress</ctdt>
+
+                            <p>
+                                Targets are Frightened for the duration.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes="" data-keywords="damage cold">
+                            <h2>Freeze</h2>
+                            <ctdt>Cold</ctdt>
+
+                            <p>
+                                Targets have a -5 to speed.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="damage debuff buff slash">
+                            <h2>Gale</h2>
+                            <ctdt>Slash</ctdt>
+
+                            <p>
+                                Choose a direction. The area is difficult terrain when moving against that direction,
+                                and creatures spend no movement when moving with it.
+                            </p>
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="damage fire burn">
+                            <h2>Hellfire</h2>
+                            <ctdt>Burn</ctdt>
+
+                            <p>
+                                Targets cannot regain hit points.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="illusion acumen">
+                            <h2>Image</h2>
+                            <ctdt>ACU</ctdt>
+
+                            <p>
+                                Any visual effect of your choice is created in the area.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="burn damage fire">
+                            <h2>Immolate</h2>
+                            <ctdt>Burn</ctdt>
+
+                            <p>
+                                Targets are Burning CD4.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="heal buff stamina">
+                            <h2>Invigorate</h2>
+                            <ctdt></ctdt>
+
+                            <p>
+                                Targets are healed for 1 Stamina for every 1 Strain you spend to do so. (Maximum 4)
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="might telekenesis">
+                            <h2>Levitate</h2>
+                            <ctdt>MIG</ctdt>
+
+                            <p>
+                                Targets rise to the ceiling of the area, or by 1m.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="acid debuff damage">
+                            <h2>Melt</h2>
+                            <ctdt>Acid</ctdt>
+
+                            <p>
+                                Targets take one damage die when taking other Physical damage.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes="" data-keywords="damage cold">
+                            <h2>Mist</h2>
+                            <ctdt>Cold</ctdt>
+
+                            <p>
+                                The area reduces a Creature's Perception by 1 step with fog.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="poison damage toxic might debuff">
+                            <h2>Plague</h2>
+                            <ctdt>MIG Toxic</ctdt>
+
+                            <p>
+                                Targets are Poisoned for the duration.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="numb damage silence">
+                            <h2>Quiet</h2>
+                            <ctdt>Numb</ctdt>
+
+                            <p>
+                                Targets make no sound.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="radiant damage deafen holydebuff">
+                            <h2>Reckoning</h2>
+                            <ctdt>Radiant</ctdt>
+
+                            <p>
+                                Targets are Deaf.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="poison toxic damage debuff">
+                            <h2>Rot</h2>
+                            <ctdt>Toxic</ctdt>
+
+                            <p>
+                                Once per turn targets take 2 damage dice when taking the Attack or Cast action.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="sight vison buff">
+                            <h2>See</h2>
+                            <ctdt></ctdt>
+
+                            <p>
+                                Creatures seeing into the area have Veilsight and Darkvision.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="debuff shock lightning volt damage">
+                            <h2>Seize</h2>
+                            <ctdt>Volt</ctdt>
+
+                            <p>
+                                Targets have Woe on FIN and MIG Saves.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="shock lightning volt damage">
+                            <h2>Shock</h2>
+                            <ctdt>Volt</ctdt>
+
+                            <p>
+                                Targets within 1m of other targets take two damage dice.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="damage finesse acid grease">
+                            <h2>Slick</h2>
+                            <ctdt>FIN Acid</ctdt>
+
+                            <p>
+                                Creatures gripping targets drop them.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="slow finesse debuff">
+                            <h2>Slow</h2>
+                            <ctdt>FIN</ctdt>
+
+                            <p>
+                                Targets have Slow for the duration.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="damage pierce">
+                            <h2>Spine</h2>
+                            <ctdt>Pierce</ctdt>
+
+                            <p>
+                                A creature moving across targeted ground takes one damage die for every 1m moved.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="numb damage mental psychic">
+                            <h2>Static</h2>
+                            <ctdt>Numb</ctdt>
+
+                            <p>
+                                Targets break focus on Minor Mental or Moderate Physical damage.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="communicate message telepathy">
+                            <h2>Tell</h2>
+                            <ctdt></ctdt>
+
+                            <p>
+                                Targets telepathically receive a 25 word message composed by you, and may reply.
+                            </p>
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="spell" data-classes="" data-keywords="pain damage">
+                            <h2>Torment</h2>
+                            <ctdt>Pain</ctdt>
+
+                            <p>
+                                Damage is Limitless for this Spell.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="necrotic darkness damage">
+                            <h2>Umbra</h2>
+                            <ctdt>Necrotic</ctdt>
+
+                            <p>
+                                The area reduces a Creature's Perception by 3 steps with darkness.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="buff shield guard tank defense ">
+                            <h2>Ward</h2>
+                            <ctdt></ctdt>
+
+                            <p>
+                                reduce Major damage to Moderate damage.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="might blunt damage push prone">
+                            <h2>Wave</h2>
+                            <ctdt>MIG Blunt</ctdt>
+
+                            <p>
+                                Targets are Pushed 2m away from the origin and fall Prone.
+                            </p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="spell" data-classes=""
+                            data-keywords="damage necrotic">
+                            <h2>Wraith</h2>
+                            <ctdt>Necrotic</ctdt>
+
+                            <p>
+                                Targets must move 2m away from where they started their turn or take 2 damage dice at
+                                the end of their turn.
+
+                            </p>
+
+                        </article>
+
+
+                        <article class="hide" class="catalogue-entry" data-type="stance" data-classes=""
+                            data-keywords="">
+                            <h2></h2>
+                            <ctdt></ctdt>
+                            <p><strong></strong>
+                                [↺] [◈] [♾] [◇]
+                            </p>
+                            <p><strong></strong></p>
+
+
+                        </article>
+
+                        <article class="catalogue-entry" data-type="stance" data-classes=""
+                            data-keywords="reaction damage defense">
+                            <h2>Duelist</h2>
+                            <ctdt>And if thy opponent hath the gall to strike at this time, set his sword to the side
+                                and let him mind your own!</ctdt>
+                            <p><strong>Parry [↺]</strong>
+                                When Struck with a Strike dealing Physical damage, you can make a strike with their
+                                weapon as the target. If your strike deals more damage then theirs, their strike becomes
+                                a Miss.
+                            </p>
+                            <p><strong>Flourish</strong> Once per round when you strike an enemy you either deal an
+                                additional 1d4 damage, or subtract 1d4 from their next strike, your choice.</p>
+                        </article>
+
+                        <article class="catalogue-entry" data-type="stance" data-classes=""
+                            data-keywords="defense reaction">
+                            <h2>Guardian</h2>
+                            <ctdt>It can be seen that the Diamond Teeth have a fairly ingenious training regiment, and
+                                the putting down of riots has never been so elegant. -Excerpt from banned Ko'ar Tai
+                                newsletter.</ctdt>
+                            <p><strong>Hold</strong>
+                                When you take the Defend action, another creature of your choice within 2 meters of you
+                                also gains the benefits.
+                            </p>
+                            <p><strong>Rebuke [↺]</strong> When a creature makes a strike against a target other than
+                                you, you can use your reaction to make a melee strike against the attacking creature.
+                            </p>
+
+
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes=""
+                            data-keywords="defense damage reaction">
+                            <h2>Overlord</h2>
+                            <ctdt>This High Elven practice is generally attributed to shortbow, but the same general
+                                principles can be used in polearm techniques. -Orvin Gulmed "Learnings From Other Lands"
+                            </ctdt>
+                            <p><strong>Suppress [↺]</strong>
+                                When a creature you can see strikes another creature, you can use your reaction to
+                                Strike the attacker with a 1d8 penalty. This strike also reduces the attacker's Strike
+                                by the roll on the d8.
+                            </p>
+                            <p><strong>Pin</strong> When any of your Strikes do at least Minor damage, the target’s speed
+                                is reduced by 2m until the end of its next turn.</p>
+
+
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes=""
+                            data-keywords="defense reaction">
+                            <h2>Sentinel</h2>
+                            <ctdt>Hale Yalrice m’a dit hier qu’il avait lui-même fait ses armes avec la lance du peuple
+                                du Milieu. Avec quelle sagesse je me suis retrouvé sur le cul ! -Ewohl de Nerelith
+                            </ctdt>
+                            <p><strong>Low Guard [↺]</strong>
+                                When a creature moves into your melee reach you can make a strike against them as a
+                                reaction.
+                            </p>
+                            <p><strong>Trip</strong> Once per round when you strike an enemy you can force them to make a
+                                Phys DT Might save or fall prone.</p>
+
+
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes="" data-keywords="offense">
+                            <h2>Brawling</h2>
+                            <ctdt>If you ever find yourself within the bounds of 9th Street Meadery and in need of a
+                                good tale, ask the shorter bartender about "The Pickle Incident."</ctdt>
+                            <p><strong>Quick Grapple</strong>
+                                When you roll Major on a Strike, the target is Grappled if it can be.
+                            </p>
+                            <p><strong>Bad Situation</strong> You deal an additional 1d4 damage when striking a creature
+                                with the Grappled or Prone conditions.</p>
+
+
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes=""
+                            data-keywords="offensive mental">
+                            <h2>Dread</h2>
+                            <ctdt>And by Sol, if you ever find yourself facing down an Arani, do not go out on their
+                                terms.</ctdt>
+                            <p><strong>Sadism</strong>
+                                Your Strikes also inflict 1d6 Stress damage.
+                            </p>
+                            <p><strong>Open Mind [↺]</strong> When a creature you can see takes Major Mental damage, you
+                                can Strike them as a Reaction.</p>
+
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes="" data-keywords="offense">
+                            <h2>Marksman</h2>
+                            <ctdt>"Well surely she couldn't." -Last words of Samuel Haart. Killed at 350m. Flight arrow.
+                            </ctdt>
+                            <p><strong>Sweet Spot [↺]</strong>
+                                When a creature ends their turn within 6-8m from you, you can Strike that creature as a
+                                Reaction.
+                                When you finish a Minor rest you can change the range of the sweet spot to any 3m range
+                                between 2-30m.
+                            </p>
+                            <p><strong>Precision Strikes</strong> When you roll Miss or Minor on a Strike, add 1d6 to the
+                                roll's total.</p>
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes="" data-keywords="offense">
+                            <h2>Warrior</h2>
+                            <ctdt>A martial pose devised by Orcs in order to cut down and defend oneself from hordes of
+                                undead —Works just as well against Goblins, Imps, and other rabble. -Orvin Gulmed
+                                "Learnings From Other Lands"</ctdt>
+                            <p><strong>Sweep Strike</strong>
+                                Once per turn when you Strike an enemy, you can also Strike an adjacent enemy within
+                                range.
+                            </p>
+                            <p><strong>No One Leaves [↺]</strong>When a creature that you can see leaves your weapon
+                                reach, you can Reaction Strike that creature before they leave.</p>
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes="" data-keywords="">
+                            <h2>Flanker</h2>
+                            <ctdt>After her execution and subsequent sentencing, Merly "Psycho" Thol's residence was
+                                found to be home to roughly 80 gold's worth of controlled substances, and two dozen ears
+                                of various origin.</ctdt>
+                            <p><strong>Scooch</strong>
+                                You expend no speed when moving adjacent to a creature
+                            </p>
+                            <p><strong>Opportunist [↺]</strong> When a creature adjacent to you is struck by a friendly,
+                                you can strike that creature as a Reaction.</p>
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes="" data-keywords="mobility">
+                            <h2>Mixed</h2>
+                            <ctdt>The term "Ranger" originally refers to a company of partisans during the Annexation of
+                                Rênge who made frequent exploit of this fighting style.</ctdt>
+                            <p><strong>Fluidity</strong>
+                                Making a Ranged strike adds 1d6 to your next Melee strike, making a Melee strike adds
+                                1d6 to your next Ranged strike. d6 are lost on turn start.
+                            </p>
+                            <p><strong>Skirt Shot [↺]</strong> When you take the Dash action, you can Strike with Woe.
+                            </p>
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes="mobility" data-keywords="">
+                            <h2>Pursuit</h2>
+                            <ctdt></ctdt>
+                            <p><strong>Charge [↺]</strong>
+                                Whenever you take damage from a source outside of your melee reach, you can use your
+                                reaction to move 6m towards the attacker. If you end in 2m of the attacker, they must
+                                succeed a Phys DT MIG save. If they fail they fall prone or are pushed 2m away from
+                                you, your choice.
+                            </p>
+                            <p><strong>Follow Through</strong> Whenever you push a creature it takes Push damage as d10
+                                and you gain
+                                speed equal to half push
+                                distance.</p>
+                        </article>
+                        <article class="catalogue-entry" data-type="stance" data-classes="mobility" data-keywords="">
+                            <h2>Skirmisher</h2>
+                            <ctdt>On þǣm Wealda man sceal giefan mōd tō his codd and tō his swēoran, þȳ lǣs hīe bēon
+                                forceorfene fram yfelum oþþe dēorlicum mægenum -Janet Books "If you are to leave the
+                                hearth, a recording of my cousin's great journeys."</ctdt>
+                            <p><strong>Scuttle [↺]</strong>
+                                When a creature within 2m of you moves, you can move 4m as a reaction.
+                            </p>
+                            <p><strong>Hit and Run</strong> When you start your turn with no enemy creatures within 2m
+                                you have Weal on your next Strike before the end of your turn.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            <article class="catalogue-entry" data-type="perk" data-classes="Rogue" data-degree="minor"
+                                data-keywords="movement mobility">
+                                <h2>Example Perk</h2>
+
+                                <p>
+                                    This perk provides an additional movement benefit.
+                                </p>
+
+                                <div class="requirements">
+
+                                    <span data-requirement-key="trait:fin" data-requirement-type="trait">
+                                        FIN 3
+                                    </span>║<span data-requirement-key="perk:quick-reflexes"
+                                        data-requirement-type="perk">
+                                        Quick Reflexes
+                                    </span>
+
+                                </div>
+
+                            </article>
+
+                            <article class="hide " class="catalogue-entry" data-type="stance" data-classes=""
+                                data-keywords="combat defense movement">
+                                <h2>Example Stance</h2>
+
+                                <p>
+                                    This stance provides benefits while fighting defensively.
+                                </p>
+
+                            </article>
+
+
+                            <article class="hide" class="catalogue-entry" data-type="perk" data-classes="Rogue"
+                                data-degree="minor" data-keywords="movement mobility">
+                                <h2>Example Perk</h2>
+
+                                <p>
+                                    This perk provides an additional movement benefit.
+                                </p>
+
+                                <div class="requirements">
+
+                                    <span data-requirement-key="trait:fin" data-requirement-type="trait">
+                                        FIN 3
+                                    </span>║<span data-requirement-key="perk:quick-reflexes"
+                                        data-requirement-type="perk">
+                                        Quick Reflexes
+                                    </span>
+
+                                </div>
+
+                            </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            <!--=======================================================================
+                        ===========================================================================
+                        ========================================================================-->
+                    </div>
+
+                    <!-- EMPTY STATE -->
+                    <p id="noResults" hidden>
+                        No entries found. Try changing your search or filters.
+                    </p>
+
+                </section>
             </div>
         </div>
     </figure>
-    <figure>
-        <div class="text-frame">
-            <div class="content">
-                
 
-                <h3>Defense</h3>
-
-                <h4>Duelist</h4>
-
-                <p><em>And if thy opponent hath the gall to strike at this time, set his sword to the side and let him
-                        mind your own!</em></p>
-
-                <p><strong>Parry</strong> {R*} When Struck with a Strike dealing Physical damage, you can make a strike
-                    with their weapon as the target. If your strike deals more damage then theirs, their strike becomes
-                    a Miss.</p>
-
-                <p><strong>Flourish</strong> Once per round when you strike an enemy you either deal an additional 1d4
-                    damage, or subtract 1d4 from their next strike, your choice.</p>
-
-                <h4>Guardian</h4>
-
-                <p><em>It can be seen that the Diamond Teeth have a fairly ingenious training regiment, and the putting
-                        down of riots has never been so elegant. -Excerpt from banned Ko'ar Tai newsletter.</em></p>
-
-                <p><strong>Hold</strong> When you take the Defend action, another creature of your choice within 2
-                    meters of you also gains the benefits.</p>
-
-                <p><strong>Rebuke</strong> {R*} When a creature makes a strike against a target other than you, you can
-                    use your reaction to make a melee strike against the attacking creature.</p>
-
-                <h4>Overlord</h4>
-
-                <p><em>This High Elven practice is generally attributed to shortbow, but the same general principles can
-                        be used in polearm techniques. -Orvin Gulmed "Learnings From Other Lands"</em></p>
-
-                <p><strong>Suppress</strong> {R*} When a creature you can see strikes another creature, you can use your
-                    reaction to Strike the attacker with a 1d8 penalty. This strike also reduces the attacker's Strike
-                    by the roll on the d8.</p>
-
-                <p><strong>Pin</strong> When any of your Strikes do at least Minor damage, the target’s speed is reduced
-                    by 2m until the end of its next turn.</p>
-
-                <h4>Sentinel</h4>
-
-                <p><em>Hale Yalrice m’a dit hier qu’il avait lui-même fait ses armes avec la lance du peuple du Milieu.
-                        Avec quelle sagesse je me suis retrouvé sur le cul ! -Ewohl ne Shaelen</em></p>
-
-                <p><strong>Low Guard</strong> {R*} When a creature moves into your melee reach you can make a strike
-                    against them as a reaction.</p>
-
-                <p><strong>Trip</strong> Once per round when you strike an enemy you can force them to make a Phys DT
-                    Might save or fall prone.</p>
-
-                <h3>Offense</h3>
-
-                <h4>Brawling</h4>
-
-                <p><em>If you ever find yourself within the bounds of 9th Street Meadery and in need of a good tale, ask
-                        the shorter bartender about "The Pickle Incident."</em></p>
-
-                <p><strong>Quick Grapple</strong> When you roll Major on a Strike, the target is grappled if it can be.
-                </p>
-
-                <p><strong>Bad Situation</strong> You deal an additional 1d4 damage when striking a creature with the
-                    Grappled or Prone conditions.</p>
-
-                <h4>Dread</h4>
-
-                <p><em>And by Sol, if you ever find yourself facing down an Arani, do not go out on their terms.</em>
-                </p>
-
-                <p><strong>Sadism</strong> Your Strikes inflict 1d8 Stress damage.</p>
-
-                <p><strong>Open Mind</strong> {R*} When a creature you can see takes Major Mental damage, you can Strike
-                    them as a Reaction.</p>
-
-                <h4>Marksman</h4>
-
-                <p><em>"Well surely she couldn't." -Last words of Samuel Haart. Killed at 250m. Flight arrow.</em></p>
-
-                <p><strong>Sweet Spot</strong> {R*} When a creature ends their turn within 5-10m from you, you can Strike
-                    that creature as a Reaction.<br>
-                    &#x20;When you finish a Minor rest you can change the range of the sweet spot to any 5m range
-                    between 2-30m.</p>
-
-                <p><strong>Precision Strikes</strong> When you roll Miss or Minor on a Strike, add 1d6 to the roll's
-                    total.</p>
-
-                <h4>Warrior</h4>
-
-                <p><em>A martial pose devised by Orcs in order to cut down and defend oneself from hordes of undead
-                        —Works just as well against Goblins, Imps, and other rabble. -Orvin Gulmed "Learnings From Other
-                        Lands"</em></p>
-
-                <p><strong>Sweep Strike</strong> Once per turn when you Strike an enemy, you can also Strike an adjacent
-                    enemy within range.</p>
-
-                <p><strong>No One Leaves</strong> {R*} When a creature that you can see leaves your weapon reach, you
-                    can Reaction Strike that creature before they leave.</p>
-
-                <h3>Mobility</h3>
-
-                <h4>Flanker</h4>
-
-                <p><em>After her execution and subsequent sentencing, Merly "Psycho" Thol's residence was found to be
-                        home to roughly 80 gold's worth of controlled substances, and two dozen ears of various
-                        origin.</em></p>
-
-                <p><strong>Scooch</strong> You expend no speed when moving adjacent to a creature</p>
-
-                <p><strong>Opportunist</strong> {R*} When a creature adjacent to you is struck by a friendly, you can
-                    strike that creature as a Reaction.</p>
-
-                <h4>Mixed</h4>
-
-                <p><em>The term "Ranger" originally refers to a company of partisans during the Annexation of Rênge who
-                        made frequent exploit of this fighting style.</em></p>
-
-                <p><strong>Fluidity</strong> Making a Ranged strike adds 1d6 to your next Melee strike, making a Melee
-                    strike adds 1d6 to your next Ranged strike. d6 are lost on turn start.</p>
-
-                <p><strong>Skirt Shot</strong> When you take the Dash action, you can Strike with Woe .</p>
-
-                <h4>Pursuit</h4>
-
-                <p><em>And their Hooves did patter, and their Armor did shine! Blessed are those who take to the front
-                        and make themselves known!</em></p>
-
-                <p><strong>Charge</strong> {R*} Whenever you take damage from a source outside of your melee reach, you
-                    can use your reaction to move 6m towards the attacker. If you end in 2m of the attacker, they must
-                    succeed a Phys DT Might save. If they fail they fall prone or are pushed 2m away from you, your
-                    choice.</p>
-
-                <p><strong>Follow Through</strong> Whenever you push a creature it takes Push damage as d10 and you gain
-                    speed equal to half push
-                    distance.</p>
-
-                <h4>Skirmisher</h4>
-
-                <p><em>On þǣm Wealda man sceal giefan mōd tō his codd and tō his swēoran, þȳ lǣs hīe bēon forceorfene
-                        fram yfelum oþþe dēorlicum mægenum -Janet Books "If you are to leave the hearth, a recording of
-                        my cousin's great journeys."</em></p>
-
-                <p><strong>Scuttle</strong> {R*} When a creature within 2m of you moves, you can move 4m as a reaction.
-                </p>
-
-                <p><strong>Hit and Run</strong> When you start your turn with no enemy creatures within 2m you have Weal
-                    on your next Strike before the end of your turn.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                <h2>How Are Spells Cast?</h2>
-
-                <p>How a mortal (or other being) casts their spells depends on their spellcasting Trait, also called a
-                    Mental Trait, along with their spellcasting class.</p>
-
-                <p><strong>Druids and those who manipulate natural forces</strong> cast their spells through their
-                    connection with the Primordial Titans of the world and the continuation of their symbiotic
-                    relationship.</p>
-
-                <p><strong>Clerics and other divine casters</strong> cast their spells by calling upon powerful beings
-                    from other planes and borrowing a fraction of their magical ability.</p>
-
-                <p><strong>Wizards and other studious mages</strong> cast spells by mentally reciting intricate
-                    heuristics, each becoming more complex as the spells grow in power.</p>
-
-                <p><strong>Warlocks</strong> gain their power from an outside source similar to Clerics and Druids, but
-                    theirs is typically more transactional or unintentional. A Warlock may draw upon an ancestral
-                    bloodline to cast spells of raw magic, invoke a pact made with a Devil, or reluctantly recite spells
-                    from a tome they are cursed never to be rid of.</p>
-
-                <hr>
-
-                <p>In every case, a caster must draw upon some aspect of their mind that enhances their magic, called a
-                    Mental Trait.</p>
-
-                <h3>Intelligence</h3>
-
-                <p>Intelligence casting revolves around a studious Bard, Cleric, or Wizard's ability to perform the
-                    mental processes required to replicate complex spells, rituals, or art forms.</p>
-
-                <p>Intelligence casters can often point to passages in journals they have written that detail the
-                    precise methods they use to cast their spells. These techniques are usually incomprehensible to
-                    other mortals.</p>
-
-                <h3>Wisdom</h3>
-
-                <p>Wisdom casting involves a mortal's innate connection to the Weave or to a higher being, allowing them
-                    to channel that power into spells. While often difficult to explain, a skilled Wisdom caster is
-                    deeply attuned to the source of their magic.</p>
-
-                <h3>Charisma</h3>
-
-                <p>Creatures with exceptional force of personality cause the Weave itself to bend around them. A skilled
-                    Charisma caster commands, persuades, or coaxes the Weave into forming the spells they desire.</p>
-
-                <hr>
-
-                <h2>The Weave</h2>
-
-                <p>The Weave is an imperceptible fabric which for the most part lies in its own dimension that lays upon
-                    our own. Arcane spellcasters like Wizards, Bards, and many Warlocks, can be seen tugging the strands
-                    of the Weave through the air as they form their spells.
-                </p>
-
-                <hr>
-
-                <h2>Spellcasters in the World</h2>
-
-                <p>While the Planescape is a magical one, the typical person on Gaia may only interact with real magic
-                    once or twice a year. Roughly 1% of mortals have magical capabilities, and most villages will have
-                    an elder cleric or shaman who is roughly equivalent to a level 3 or 4 spellcaster. The following
-                    points explain the rough amount of time it takes for a person of average intelligence, faith, or
-                    force of personality to learn spells of different levels. </p>
-
-                <p><strong>Cantrips:</strong> The average person can learn to cast most Cantrips after about 5 years of
-                    study.</p>
-
-                <p><strong>1st-Level Spells:</strong> The average person can learn to cast most Level 1 Spells after
-                    about 5 more years of study</p>
-
-                <p><strong>2nd-Level Spells:</strong> The average person can learn to cast most Level 2 Spells after
-                    about 5 more years of study</p>
-
-                <p><strong>3rd-Level Spells:</strong> The average person can learn to cast most Level 3 Spells after
-                    about 10 more years of study</p>
-
-                <p><strong>4th-Level Spells:</strong> The average person can learn to cast most Level 4 Spells after
-                    about 10 more years of study</p>
-
-                <p><strong>5th-Level Spells:</strong> The average person can learn to cast most Level 5 Spells after
-                    about 10 more years of study. For even the most disciplined casters, this is the often highest point
-                    of magical study.</p>
-
-                <p><strong>6th-9th Level Spells:</strong> Spells of these levels are entirely unobtainable for the vast
-                    majority of the population, there are only 4 mortals capable of casting spells at the 9th level.</p>
-            </div>
-    </figure>
-
-    </div>
 </body>
 
 </html>

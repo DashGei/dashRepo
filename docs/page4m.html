@@ -6,8 +6,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" type="text/css" href="style.css" />
+
     <link rel="icon" type="image/x-icon" href="images/scenic-d20.webp" />
+    <script src="script.js" defer="defer"></script>
 </head>
+<div class="quick-nav">
+    <button class="quick-nav-toggle" id="quickNavToggle" aria-expanded="false" aria-controls="quickNavPanel"
+        aria-label="Open quick navigation">
+        <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav class="quick-nav-panel" id="quickNavPanel" aria-label="Quick navigation" hidden>
+        <div class="text-frame">
+            <div class="content">
+                <a href="index.html">Table of Contents</a>
+                <a href="page7m.html">Content Compendium</a>
+                <a href="page10m.html">Glossary</a>
+            </div>
+        </div>
+    </nav>
+</div>
 
 <body>
     <figure>
@@ -38,8 +56,7 @@
                                 <td><a href="page6m.html">Chapter VI. Races &amp; Classes</a></td>
                             </tr>
                             <tr>
-                                <td><a href="page7m.html">Chapter VII.
-                                        Spells, Stances, &amp; Perks</a></td>
+                                <td><a href="page7m.html">Chapter VII. Content Compendium</a></td>
                             </tr>
                             <tr>
                                 <td><a href="page8m.html">Chapter VIII. Equipment</a></td>
@@ -382,8 +399,8 @@
                 <p>You can only strike out to your weapon's range. Many weapons have ranges such as 40/80, targeting a
                     creature beyond the 40m range puts Woe on the Strike.</p>
 
-
             </div>
+        </div>
     </figure>
 
     <figure>
@@ -506,7 +523,7 @@
                     lasting injury.</p>
 
                 <p>A creature cannot use Stamina against threats it is unaware of or entirely unable to defend against.
-                    Such damage is applied directly to Vitality.</p>
+                    Such damage is applied directly to Flesh and Vitality.</p>
 
                 <p>A creature regains <strong>1 Stamina per minute</strong> outside of combat.
                 </p>
@@ -518,8 +535,8 @@
 
                 <h4>Vitality</h4>
 
-                <p>Vitality represents serious bodily harm, such as deep cuts, broken bones, punctured organs, and
-                    internal bleeding.</p>
+                <p>Vitality represents serious bodily harm, such as deep cuts, broken bones, and
+                    internal bleeding.
                 </p>
 
                 <p>For every missing Vitality, a creature suffers <strong>-1 Speed and -1 to all rolls</strong>.</p>
@@ -592,8 +609,9 @@
 
                 <h4>Pain</h4>
 
-                <p>Whenever a creature loses Vitality to damage, it also takes <strong>1d12 Pain damage for each
-                        Vitality lost</strong>.</p>
+                <p>Whenever a creature loses Flesh or Vitality to damage, it also takes <strong>1d12 Pain damage for
+                        each
+                        Flesh or Vitality lost</strong>.</p>
 
 
                 <h4>Blocked Wounds</h4>
@@ -646,6 +664,170 @@
 
                 </table>
             </div>
+        </div>
+    </figure>
+
+    <figure id="spellstance">
+        <div class="text-frame">
+            <div class="content">
+                <p>For a list of all Stances, Formula spells, Rituals, and Perks, see <a href="page7m.html">Chapter VII.
+                        Content Compendium</a></p>
+
+                <h1>Stances</h1>
+                <p>Stances are powerful positions one can take in battle in order to enable powerful moves both on your
+                    turn and off your turn.</p>
+                <p>To have the benefits of a Stance, you must spend 2 Strain when you start your turn, you
+                    then have the effects of the Stance until the start of your next turn. No more than
+                    one stance may be active at a time. (excluding Champions)</p>
+
+
+                <h1>Spellcasting</h1>
+
+                <p>Magic allows you to shape the world through spells, each formed from a <strong>Formula</strong> and a
+                    <strong>Delivery</strong>. The formula determines what the spell does, while the delivery determines
+                    which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's
+                    damage or enhance its area.
+                </p>
+
+                <h3>Casting a Spell</h3>
+
+                <p>Casting a spell takes <strong>2 Actions</strong>, wherein you may spend up to 2 Strain on the damage
+                    and up to 3 Strain on delivery.</p>
+
+                <p>For each Strain you devote to damage, all targets of the spell take <strong>2 dice</strong> of the
+                    spell's damage. The size of these dice depend on what class your character is.</p>
+
+                <div class="ts">
+                    <table class="st">
+                        <thead>
+                            <tr>
+                                <th>Class</th>
+                                <th>d6</th>
+                                <th>d6</th>
+                                <th>d6</th>
+                                <th>d6</th>
+                                <th>d4</th>
+                                <th>d4</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Die</td>
+                                <td>Conduit</td>
+                                <td>Druid</td>
+                                <td>Faithful</td>
+                                <td>Wizard</td>
+                                <td>Paladin</td>
+                                <td>Spellblade</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>Spending Strain on the spell's delivery affects the area of the spell. Each delivery has an initial
+                    Strain cost, and then an additional cost if you choose to enhance it.</p>
+                <div class="ts">
+                    <table class="st">
+                        <thead>
+                            <tr>
+                                <th>Delivery</th>
+                                <th>Cost</th>
+                                <th>Increase</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Aura</td>
+                                <td>1</td>
+                                <td>+2 per 1m radius</td>
+                            </tr>
+                            <tr>
+                                <td>Cone</td>
+                                <td>1</td>
+                                <td>+1 per additional 1m length</td>
+                            </tr>
+                            <tr>
+                                <td>Imbue</td>
+                                <td>1</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>Line</td>
+                                <td>1</td>
+                                <td>+1 per 3m length</td>
+                            </tr>
+                            <tr>
+                                <td>Bolt</td>
+                                <td>0</td>
+                                <td>+1 per additional target</td>
+                            </tr>
+                            <tr>
+                                <td>Sphere</td>
+                                <td>1</td>
+                                <td>+ 1 per 1m radius</td>
+                            </tr>
+                            <tr>
+                                <td>Touch</td>
+                                <td>0</td>
+                                <td>+1 per additional target</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="tb">
+                    <div class="content">
+                        <p>Base areas for each delivery:</p>
+                        <ul>
+                            <li><strong>Aura</strong> - A 2m-radius area centered on you. You can choose to be
+                                unaffected.</li>
+                            <li><strong>Cone</strong> - A 3-meter cone extending in front of you.</li>
+                            <li><strong>Imbue</strong> - Targets a weapon within 12m. A creature struck with the weapon
+                                becomes
+                                targeted by the spell, but the damage dice are one size smaller.</li>
+                            <li><strong>Line</strong> - A 1m-wide, 4m-long, 2m-tall area extending from you.</li>
+                            <li><strong>Bolt</strong> - Strike a creature within 12m who is the target.</li>
+                            <li><strong>Sphere</strong> - A 2m-radius sphere centered on a point you can see.</li>
+                            <li><strong>Touch</strong> - Targets yourself or a creature you can touch within 1m.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Areas and Targets</h3>
+
+                <p>Some deliveries affect an individual creature or object, while others affect an area. An area
+                    delivery affects everything within its area. A spell's area must originate from a point you can see
+                    within 12 meters, unless the Delivery specifies that it originates from you.</p>
+
+                <p>A creature is affected by an area spell when the spell takes effect, once per turn when it enters the
+                    area, or when
+                    it starts its turn there. The spell's formula determines what happens when a creature is affected.
+                </p>
+
+                <p>When a spell has an associated Trait, any creature who does not wish to undergo the
+                    effects of the spell makes a Save against the caster's Mental Trait. On a success the creature is
+                    unaffected by the spell, but still takes the damage.&#x20;</p>
+                <hr />
+                <h3>Duration and Focus</h3>
+
+                <p>A spell lasts until the start of your next turn. At that point, you may spend 1 Strain to
+                    maintain Focus, extending the spell's duration by one additional turn. You can maintain
+                    Focus on future turns, or at any point while focusing you can stop Focus
+                    instantly. When Focusing, the Spell's damage die is decreased by one step.</p>
+
+                <p>Taking Major damage or Moderate Mental damage breaks your Focus, immediately ending any spell whose
+                    duration depends on it. </p>
+
+                <h3>Quick Casting</h3>
+
+                <p>Sometimes a spell caster may not want to spend Strain, or may want to take another Action on their
+                    turn, quick casting allows a spell caster to do both.</p>
+
+                <p>When you choose to Quick Cast, you take <strong>1 Action</strong> to cast a spell against one
+                    creature with the Bolt or Touch delivery. The target takes two damage dice from the spell. The
+                    spell's effect only lasts until your next turn.</p>
+
+            </div>
+
         </div>
         </div>
     </figure>

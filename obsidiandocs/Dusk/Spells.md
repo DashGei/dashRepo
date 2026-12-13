@@ -92,7 +92,7 @@ When you choose to Quick Cast, you take **1 Action** to cast a spell against one
 
 **Gale** _Slash_ Choose a direction. The area is difficult terrain when moving against that direction, and creatures spend no movement when moving with it.
 
-**Hellfire** _Burn_ _MIG_ Targets cannot regain hit points.
+**Hellfire** _Burn_ Targets cannot regain hit points.
 
 **Image** _ACU_ Any visual effect of your choice is created in the area.
 
