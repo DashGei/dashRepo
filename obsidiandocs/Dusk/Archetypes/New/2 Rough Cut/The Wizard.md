@@ -4,32 +4,32 @@ Unlike other spellcasters a Warlock's relationship with their powers is tenuous.
 
 Iconic Wizards:
 
-- 
+- Charles Dexter Ward -Lovecraft
 - Merlin -Arthurian Legend
 - Roy Mustang -Full Metal Alchemist
 
-| Level | Boon               | Features             |
-| ----- | ------------------ | -------------------- |
-| 1     | Spells, Minor Perk | Spellbook            |
-| 2     | Moderate Perk      | Signature Spell      |
-| 3     | Major Perk         |                      |
-| 4     | 2 New Spells       |                      |
-| 5     | 2 Minor Perks      | Transcribe           |
-| 6     | +1 Stamina         | Comprehend the Weird |
-| 7     | Major Perk         |                      |
-| 8     | 2 New Spells       |                      |
-| 9     | Moderate Perk      | Arcane Analysis      |
-| 10    | +1 Flesh           | Signature Mastery    |
-| 11    | 2 Minor Perks      | Double Major         |
-| 12    | 2 New Spells       |                      |
-| 13    | Major Perk         |                      |
-| 14    | +1 Stamina         | Magical Mechanation  |
-| 15    | 2 Minor Perks      | Formula Copy         |
-| 16    | 2 New Spells       |                      |
-| 17    | Moderate Perk      | Spell Swap           |
-| 18    | +1 Stamina         | Arcane Analysis II   |
-| 19    | Major Perk         |                      |
-| 20    | 2 New Spells       | Fabric Shredding     |
+| Level | Boon                 | Features             |
+| ----- | -------------------- | -------------------- |
+| 1     | 4 Spells, Minor Perk | Spellbook            |
+| 2     | Moderate Perk        | Signature Spell      |
+| 3     | Major Perk           |                      |
+| 4     | 2 Spells             |                      |
+| 5     | 2 Minor Perks        | Transcribe           |
+| 6     | +1 Base PD           | Comprehend the Weird |
+| 7     | Major Perk           |                      |
+| 8     | 2 Spells             |                      |
+| 9     | Moderate Perk        | Arcane Analysis      |
+| 10    | 2 Minor Perks        | Signature Mastery    |
+| 11    | + 1 Base PD          | Double Major         |
+| 12    | 2 Spells             |                      |
+| 13    | Major Perk           |                      |
+| 14    | 2 Minor Perks        | Magical Mechanation  |
+| 15    | Moderate perk        | Formula Copy         |
+| 16    | +1 Base PD           | Spell Swap           |
+| 17    | Spell                |                      |
+| 18    | Minor Perk           | Arcane Analysis II   |
+| 19    | Major Perk           |                      |
+| 20    | 2 Spells             | Fabric Shredding     |
 ## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** to determine your Physical Modifier. Then use **Acumen** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Warlock features refers to your Physical Modifier or Mental Modifier.
@@ -134,7 +134,7 @@ You can ignore any material component with a listed cost by spending 1 Strain pe
 
 When using the Transcribe Downtime Move, you can choose to transcribe Spell Formulae from spell scrolls and other's spell books.
 
-## Spell Swap: 17
+## Spell Swap: 16
 
 You gain the Spell Swap Downtime Move.
 

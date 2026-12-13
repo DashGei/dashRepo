@@ -11,26 +11,26 @@ Iconic Champions:
 | 1     | Minor Perk              | d4        | Aura of Zeal       |
 | 2     | Moderate Perk, 2 Spells | d4        | Spellcasting       |
 | 3     | Major Perk              | d4        |                    |
-| 4     | New Spell               | d4        |                    |
+| 4     | Spell                   | d4        |                    |
 | 5     | 2 Minor Perks           | d4        | Resilient Zeal     |
-| 6     | +1 Stamina              | d4        | Aura of Protection |
+| 6     | +1 Base PD              | d4        | Aura of Protection |
 | 7     | Major Perk              | d6        |                    |
-| 8     | New Spell               | d6        |                    |
+| 8     | Spell                   | d6        |                    |
 | 9     | Moderate Perk           | d6        | Abjure Foes        |
-| 10    | +1 Flesh                | d6        | Aura of Courage    |
-| 11    | 2 Minor Perks           | d6        | Consecrated Ground |
-| 12    | New Spell               | d6        |                    |
+| 10    | 2 Minor Perks           | d6        | Aura of Courage    |
+| 11    | + 1 Base PD             | d6        | Consecrated Ground |
+| 12    | Spell                   | d6        |                    |
 | 13    | Major Perk              | d6        |                    |
-| 14    | +1 Stamina              | d6        | Seek The Profane   |
-| 15    | 2 Minor Perks           | d8        | Zeal Overflow      |
-| 16    | New Spell               | d8        |                    |
-| 17    | Moderate Perk           | d8        | Bulwark            |
-| 18    | +1 Stamina              | d8        | Aura Expansion     |
+| 14    | 2 Minor Perks           | d6        | Seek The Profane   |
+| 15    | Moderate perk           | d8        | Zeal Overflow      |
+| 16    | +1 Base PD              | d8        | Bulwark            |
+| 17    | Spell                   | d8        |                    |
+| 18    | Minor Perk              | d8        | Aura Expansion     |
 | 19    | Major Perk              | d8        |                    |
-| 20    | New Spell               | d8        | Holy Diver         |
+| 20    | Spell                   | d8        | Holy Diver         |
 ## Physical and Mental Modifiers: 0
 
-Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Paladin features refers to your Physical Modifier or Mental Modifier.
+Choose **Might** or **Finesse** for your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Paladin features refers to your Physical Modifier or Mental Modifier.
 
 ## Health: 0
 
@@ -72,13 +72,14 @@ At the start of each of your turns, you gain one Zeal Die for each hostile creat
 
 ## Spellcasting: 2
 
-At 1st level, you know 3 Formulae. You learn new Spell Formulae at levels 4, 8, 12, 16, and 20.
+At 2nd level, you know 3 Formulae. You learn new Spell Formulae at levels 4, 8, 12, 16, and 20. Your Spell damage die is a d4.
 
-The details of how spellcasting functions is located in page __ Spellcasting.
+The details of how spellcasting functions is located in Chapter VII. Spells, Stances, & Perks.
 
 ### Formulae
 
 Magic allows you to shape the world through spells, each formed from a **Formula** and a **Delivery**. The formula determines what the spell does, while the delivery determines which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's damage or enhance its area.
+
 ## Resilient Zeal: 5
 
 Your conviction hardens as you protect others. When an ally within your aura takes damage **from a hostile**, you gain one Zeal Die. This can happen only **once per turn**.
@@ -109,7 +110,7 @@ By spending **2 Strain** as an Action, you can detect celestials, fiends, and un
 
 When you would gain a Zeal Die and are already at your maximum, your aura increases in size by **1m** until the start of your next turn.
 
-## Bulwark: 17
+## Bulwark: 16
 
 At the start of your turn, you gain one Zeal Die for each friendly creature within your aura. Your maximum number of Zeal Dice increases by 2.
 

@@ -48,7 +48,7 @@ To have the benefits of your current Stance, you must spend 2 Strain when you st
 
 *And by Sol, if you ever find yourself facing down an Arani, do not go out on their terms.*
 
-**Sadism** Your Strikes also inflict 1d10 Stress damage.
+**Sadism** Your Strikes also inflict 1d6 Stress damage.
 
 **Open Mind** {R*} When a creature you can see takes Major Mental damage, you can Strike them as a Reaction.
 

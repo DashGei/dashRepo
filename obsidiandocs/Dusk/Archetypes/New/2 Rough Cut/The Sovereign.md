@@ -22,9 +22,9 @@
 | 19    | Major Perk         | d12       |                            |
 | 20    | Stance             | d12       | Advanced Leadership II     |
 
-## Physical and Mental Modifiers
+## Physical and Mental Traits
 
-Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Sovereign features refers to your Physical Modifier or Mental Modifier.
+Choose **Might** or **Finesse** for your Physical Trait. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Trait. Use the corresponding Trait whenever one of your Sovereign features refers to your Physical Trait or Mental Trait.
 
 ## Health
 
@@ -52,9 +52,9 @@ At 1st level, choose one Minor Perk for which you meet the prerequisites.
 
 ## Stance: 1
 
-At 1st level, choose a Stance. While it is active, you gain all features of that Stance. At later levels, you gain additional Stances and may switch between them when you finish a Minor Rest. You lose the features of your previous Stance and gain the features of the new one until you switch again.
+At level one, you gain access to a Stance of your choosing. When you start your turn you can activate a Stance by spending 2 Strain, and the benefits of that stance are active until you start your next turn. You may only have one Stance active at a time.
 
-A Perk with a Stance prerequisite is active only while its associated Stance is active.
+A perk with a Stance prerequisite is active only while its associated Stance is active.
 
 ## Orders: 1
 

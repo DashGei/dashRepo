@@ -105,14 +105,14 @@ h1 {
 }
 
 h2 {
-    background-image: linear-gradient(to right, #9dbb7d,#6b93b3);
+    background-image: linear-gradient(to right, #9dbb7d, #6b93b3);
     background-clip: text;
     line-height: 30px;
     font-size: 30px;
     letter-spacing: 1px;
     font-family: Draconis;
     color: transparent;
-    
+
 
 }
 
@@ -222,7 +222,7 @@ body {
     line-height: 22px;
     font-family: Bookerly, Draconis;
     font-size: 20px;
-text-align: justify;
+    text-align: justify;
     color: #eaebe2;
     cursor: url("images/cursorpassive.png"), auto;
 }
@@ -428,22 +428,167 @@ button {
     cursor: url("images/cursoractive.png"), auto;
 }
 
-.footer {
-    position: fixed;
-    background-color: #c7eddf;
-    display: inline-flex;
-    border: #339575;
-    border-style: solid;
-    border-width: 5px;
-    padding: 50px;
-    border-radius: 10px;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    box-shadow: 0 5px 10px #036e47
+.pb {
+    break-inside: avoid;
 }
 
-.pb{
-  break-inside: avoid;
+head {
+    cursor: url("images/cursorpassive.png"), auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.quick-nav {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1000;
+
+}
+
+.quick-nav-toggle {
+    width: 54px;
+    height: 54px;
+    border: none;
+    border-radius: 50%;
+    background-image: linear-gradient(to top right, #c1b876, #cbbc5a, #a09552);
+    font-size: 22px;
+    cursor: url("images/cursoractive.png"), auto;
+
+
+}
+
+.quick-nav-panel {
+    position: absolute;
+    right: 0;
+    bottom: 66px;
+    width: 240px;
+    padding: 18px;
+
+}
+
+.quick-nav-panel[hidden] {
+    display: none;
+
+}
+
+.quick-nav-panel h3 {
+    margin: 0 0 12px;
+}
+
+.quick-nav-panel a {
+    display: block;
+    padding: 10px;
+    font-size: 15px;
+
+    color: inherit;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.quick-nav-panel a:hover,
+.quick-nav-panel a:focus-visible {
+    background: #444;
+    cursor: url("images/cursoractive.png"), auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.catalogue {
+  max-width: 1000px;
+  margin: auto;
+   
+}
+
+.catalogue input,
+.catalogue select {
+  padding: 12px;
+  border: 1px solid rgba(246, 204, 90, 0.333);
+  border-radius: 6px;
+  background: var(--input-background, #051c28);
+  color: inherit;
+      cursor: url("images/cursoractive.png"), auto;
+}
+
+.catalogue input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+    
+}
+
+.catalogue-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.catalogue-entry {
+  padding: 16px 0;
+  border-bottom: 1px solid #8885;
+}
+
+.catalogue-entry h3 {
+  margin: 0 0 6px;
+}
+
+.catalogue-entry a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.catalogue-entry a:hover {
+  text-decoration: underline;
+}
+
+.catalogue-entry p {
+  margin-bottom: 0;
+}
+
+.catalogue-entry small {
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .catalogue-filters {
+    flex-direction: column;
+  }
+
+  .catalogue-filters select {
+    width: 100%;
   }
 }

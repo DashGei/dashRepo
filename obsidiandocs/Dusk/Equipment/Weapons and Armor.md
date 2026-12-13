@@ -15,8 +15,8 @@
 | Buckler                  | 1d4 (B)     | -                              | Mo     | 1 Gp   | 1           |
 | _Simple Ranged Weapons_  |             |                                |        |        |             |
 | Dart                     | 1d4 (P)     | Finesse, Thrown                | Mo.    | 5 CP   | 8/32        |
-| Light Crossbow           | 1d8 (P)     | Finesse, Two-Handed, Hunker    | Ma.    | 25 GP  | 20/40       |
-| Shortbow                 | 1d8 (P)     | Finesse, Two-Handed            | Ma.    | 25 GP  | 16/64       |
+| Light Crossbow           | 1d8 (P)     | Finesse, Two-Handed, Hunker    | Ma.    | 25 GP  | 25/50       |
+| Shortbow                 | 1d8 (P)     | Finesse, Two-Handed            | Ma.    | 25 GP  | 15/150      |
 | Sling                    | 1d4 (B)     | -                              | Mi.    | 1 SP   | 6/24        |
 | Musket                   | 2d10 (P)    | Matchlock, Two-Handed          | Ma.    | 200 GP | 30/60       |
 | _Martial Melee Weapons_  |             |                                |        |        |             |
@@ -39,9 +39,9 @@
 | Whip                     | 1d6 (S)     | Finesse                        | Ma.    | 2 GP   | 3           |
 | _Martial Ranged Weapons_ |             |                                |        |        |             |
 | Blowgun                  | 1d4 (P)     | Finesse                        | Mo.    | 10 GP  | 8/24        |
-| Hand Crossbow            | 1d6 (P)     | Finesse, Light, Hunker         | Mo.    | 75 GP  | 8/16        |
-| Crossbow                 | 1d12 (P)    | Heavy, Two-Handed, Hunker      | Ma.    | 50 GP  | 40/80       |
-| Longbow                  | 1d12 (P)    | Heavy, Two-Handed              | Ma.    | 50 GP  | 30/120      |
+| Hand Crossbow            | 1d6 (P)     | Finesse, Light, Hunker         | Mo.    | 75 GP  | 12/24       |
+| Crossbow                 | 1d12 (P)    | Heavy, Two-Handed, Hunker      | Ma.    | 50 GP  | 50/100      |
+| Longbow                  | 1d12 (P)    | Heavy, Two-Handed              | Ma.    | 50 GP  | 30/300      |
 | Pistol                   | 2d8 (P)     | Ammunition, Finesse, Matchlock | Mo.    | 80 GP  | 10/20       |
 
 

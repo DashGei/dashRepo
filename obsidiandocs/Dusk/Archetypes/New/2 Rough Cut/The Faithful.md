@@ -8,30 +8,29 @@ Iconic Faithful:
 - Gandalf -Lord of the Rings
 - The Pythia -Real life
 
-## Class Progression
 
-| Level | Boon                         | Features            |
-| ----- | ---------------------------- | ------------------- |
-| 1     | 3 Spell Formulas, Minor Perk | Words of Creation   |
-| 2     | Moderate Perk                | Pastoral Rites      |
-| 3     | Major Perk                   |                     |
-| 4     | New Spell                    |                     |
-| 5     | 2 Minor Perks                | Prayers             |
-| 6     | +1 Stamina                   | Swift Proclamation  |
-| 7     | Major Perk                   |                     |
-| 8     | New Spell                    |                     |
-| 9     | Moderate Perk                | Deep Connection     |
-| 10    | +1 Flesh                     | Divine Intervention |
-| 11    | 2 Minor Perks                | Shepherd            |
-| 12    | New Spell                    |                     |
-| 13    | Major Perk                   |                     |
-| 14    | +1 Stamina                   | Utmost Devotion     |
-| 15    | 2 Minor Perks                | Sermon              |
-| 16    | New Spell                    |                     |
-| 17    | Moderate Perk                | Empowered Words     |
-| 18    | +1 Stamina                   | Act of Apostle      |
-| 19    | Major Perk                   |                     |
-| 20    | New Spell                    | Divine Declaration  |
+| Level | Boon                 | Features            |
+| ----- | -------------------- | ------------------- |
+| 1     | 3 Spells, Minor Perk | Words of Creation   |
+| 2     | Moderate Perk        | Pastoral Rites      |
+| 3     | Major Perk           |                     |
+| 4     | Spell                |                     |
+| 5     | 2 Minor Perks        | Prayers             |
+| 6     | +1 Base PD           | Swift Proclamation  |
+| 7     | Major Perk           |                     |
+| 8     | Spell                |                     |
+| 9     | Moderate Perk        | Deep Connection     |
+| 10    | 2 Minor Perks        | Divine Intervention |
+| 11    | + 1 Base PD          | Shepherd            |
+| 12    | Spell                |                     |
+| 13    | Major Perk           |                     |
+| 14    | 2 Minor Perks        | Utmost Devotion     |
+| 15    | Moderate perk        | Sermon              |
+| 16    | +1 Base PD           |                     |
+| 17    | Spell                | Empowered Words     |
+| 18    | Minor Perk           | Act of Apostle      |
+| 19    | Major Perk           |                     |
+| 20    | Spell                | Divine Declaration  |
 ## Physical and Mental Modifiers
 
 Choose **Might** or **Agility** to determine your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** to determine your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Faithful features refers to your Physical Modifier or Mental Modifier.

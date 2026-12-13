@@ -2,18 +2,38 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 
 <head>
-    <title>Page 5</title>
+    <title>V. Creating a Character</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" type="text/css" href="style.css" />
+
     <link rel="icon" type="image/x-icon" href="images/scenic-d20.webp" />
+    <script src="script.js" defer="defer"></script>
 </head>
+<div class="quick-nav">
+    <button class="quick-nav-toggle" id="quickNavToggle" aria-expanded="false" aria-controls="quickNavPanel"
+        aria-label="Open quick navigation">
+        <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav class="quick-nav-panel" id="quickNavPanel" aria-label="Quick navigation" hidden>
+        <div class="text-frame">
+            <div class="content">
+                <a href="index.html">Table of Contents</a>
+                <a href="/compendium/stances">Stances Compendium</a>
+                <a href="/compendium/magic">Magic Compendium</a>
+                <a href="/compendium/perks">Perks Compendium</a>
+                <a href="/rules">Rules Reference</a>
+            </div>
+        </div>
+    </nav>
+</div>
 
 <body>
     <figure>
         <div class="text-frame">
             <div class="content-nocol">
-                <div class="table-scroll">
+                <div class="ts">
                     <table class="st">
                         <nav class="centered">
                             <tr>
@@ -93,7 +113,7 @@
                     pursue a
                     personal goal? Are they looking for a person or artifact?</p>
 
-                <p>Your character's personality is also important at this step, what led to them behaving
+                <p id="background">Your character's personality is important at this step, what led to them behaving
                     they way they
                     do? Why do they react to the world in their own unique way? Think about the answers to
                     some of the
@@ -113,14 +133,237 @@
 
                     <li>What keeps you going when things get tough?</li>
                 </ul>
+                <div class="tb">
+                    <div class="content">
+                        <h4>Example Experiences</h4>
+                        <p>Brawny — Skeptical — Hunter — Valedictorian — Mechanic — Charming — Survivor — Passionate —
+                            Disgraced Royal — Naturalist</p>
+                    </div>
+                </div>
 
 
-                <p>Based on your background, choose two Experiences for your character. You get to use these
+                <p>Based on your background, choose two Experiences for your character. An Experience can be anything
+                    from a distinctive quality to a previous profession, or even a mantra — it just has to be a concise
+                    descriptor of one of your character's facets.</p>
+
+                <p>Keep in mind the 5 Traits when creating Experiences, they should be applicable to one or two
+                    Traits.</p>
+
+                <p>You get to use these
                     Experiences and add a d6 to Checks you make as mentioned in Chapter II.</p>
 
+                <hr />
+                <div class="pb" id="class">
+                    <h2>Choose a Class</h2>
+
+                    <p>This system contains fourteen classes. Look at the Mental and Physical Traits to see what class
+                        best fits your character.</p>
 
 
+                    <div class="ts">
+                        <table class="st">
+                            <thead>
+                                <tr>
+                                    <th>Support</th>
+                                    <th>Power Source</th>
+                                    <th>Intro Difficulty</th>
+                                    <th>Physical Trait</th>
+                                    <th>Mental Trait</th>
+                                </tr>
+                            </thead>
+                            <tr>
+                                <td><a href="busker.html">Busker</a></td>
+                                <td>Mystic</td>
+                                <td>★ ★ ★</td>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
 
+                            <tr>
+                                <td><a href="druid.html">Druid</a></td>
+                                <td>Sorcerous</td>
+                                <td>★ ★ ★ ★ ★</td>
+                                <td>Any</td>
+                                <td>ACU, INS</td>
+                            </tr>
+                            <tr>
+                                <td><a href="cleric.html">Faithful</a></td>
+                                <td>Sorcerous</td>
+                                <th>★ ★ ★</th>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
+                            <tr>
+                                <td><a href="warlord.html">Sovreign</a></td>
+                                <td>Martial</td>
+                                <td>★ ★ ★</td>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
+
+
+                            <thead>
+                                <tr>
+                                    <th>Defender</th>
+                                    <th>Power Source</th>
+                                    <th>Intro Difficulty</th>
+                                </tr>
+                            </thead>
+                            <tr>
+                                <td><a href="barbarian.html">Berserker</a></td>
+                                <td>Martial</td>
+                                <td>★</td>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
+
+                            <tr>
+                                <td><a href="hexblood.html">Hexblood</a></td>
+                                <td>Martial</td>
+                                <td>★ ★</td>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
+                            <tr>
+                                <td><a href="paladin.html">Paladin</a></td>
+                                <td>Mystic</td>
+                                <td>★ ★ ★</td>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
+
+
+                            <thead>
+                                <tr>
+                                    <th>Striker</th>
+                                    <th>Power Source</th>
+                                    <th>Intro Difficulty</th>
+                                </tr>
+                            </thead>
+                            <tr>
+                                <td><a href="fighter.html">Champion</a></td>
+                                <td>Martial</td>
+                                <td>★</td>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
+                            <tr>
+                                <td><a href="ranger.html">Ranger</a></td>
+                                <td>Martial</td>
+                                <td>★ ★</td>
+                                <td>Any</td>
+                                <td>INS</td>
+                            </tr>
+                            <tr>
+                                <td><a href="rogue.html">Rogue</a></td>
+                                <td>Martial</td>
+                                <td>★</td>
+                                <td>FIN</td>
+                                <td>Any</td>
+                            </tr>
+
+                            <tr>
+                                <td><a href="vigilante.html">Vigilante</a></td>
+                                <td>Martial </td>
+                                <td>★ ★</td>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
+
+                            <thead>
+                                <tr>
+                                    <th>Specialist</th>
+                                    <th>Power Source</th>
+                                    <th>Intro Difficulty</th>
+                                </tr>
+                            </thead>
+                            <tr>
+                                <td><a href="warlock.html">Conduit</a></td>
+                                <td>Sorcerous</td>
+                                <td>★ ★ ★</td>
+                                <td>Any</td>
+                                <td>Any</td>
+                            </tr>
+                            <tr>
+                                <td><a href="spellblade.html">Spellblade</a></td>
+                                <td>Mystic</td>
+                                <td>★ ★ ★ ★</td>
+                                <td>Any</td>
+                                <td>ACU, INS</td>
+                            </tr>
+                            <tr>
+                                <td><a href="wizard.html">Wizard</a></td>
+                                <td>Sorcerous</td>
+                                <td>★ ★ ★</td>
+                                <td>Any</td>
+                                <td>ACU</td>
+                            </tr>
+
+
+                        </table>
+                    </div>
+                </div>
+
+                <h2 id="traits">Traits</h2>
+                <div class="tb">
+                    <div class="content">
+                        <p>Here is an example of a completed Trait spread using all 12 purchasing points. It is
+                            generally recommended to have at least one score of 5.</p>
+
+                        <div class="ts">
+                            <table class="st">
+
+                                <tr>
+                                    <td>Might</td>
+                                    <td>5</td>
+                                </tr>
+                                <tr>
+                                    <td>Finesse</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <td>Acumen</td>
+                                    <td>4</td>
+                                </tr>
+                                <tr>
+                                    <td>Instinct</td>
+                                    <td>2</td>
+                                </tr>
+                                <tr>
+                                    <td>Presence</td>
+                                    <td>2</td>
+                                </tr>
+                                <tr>
+                                </tr>
+
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <p>Traits represent your character's capabilities and failings.</p>
+
+                <p>To determine your character's Traits, purchase one value for each of your five abilities
+                    using the table below. You have 12 purchasing points to spend.</p>
+
+
+                <p>Pay attention to the Physical and Mental Traits used by your chosen class, as these are
+                    typically
+                    the scores you want to prioritize. Usually one will be a 5 and the other a 3 or 4.</p>
+                <hr />
+                <h2 id="race">Race</h2>
+
+                <p>After determining your background and experiences, choose a race for your character. Each race
+                    grants
+                    unique features and helps define your character's appearance.</p>
+
+                <p>When selecting a race, consider choosing one that reinforces your character's personality and
+                    story.
+                    For example, a larger-than-life Paladin devoted to Sol might be enhanced by being an Orc, while
+                    a
+                    practical naturalist may feel especially grounded as a Moor Elf or Human, leading to more
+                    meaningful
+                    interactions with the world. the list of races can be found <a href="races.html">Here</a></p>
                 <div class="tb">
                     <div class="content">
                         <details class="heading2">
@@ -230,221 +473,15 @@
                     </div>
 
                 </div>
-                <p>Choose one language. All mortals already know common as declared by divinity.</p>
+                <p>Choose a number of languages equal to your Acumen Trait (minimum of 1). All mortals already know
+                    common as declared by divinity.</p>
 
-                <p>When you learn a language you only know how to speak and understand it, unless you choose Music
+                <p>When you learn a language you only know how to speak and understand it, unless you
+                    choose Music
                     or
                     Math in which case you can read and write.</p>
-
                 <hr />
-                <div class="pb">
-                    <h2>Choose a Class</h2>
-
-                    <p>This system contains fourteen classes. Look at the Mental and Physical Traits to see what class best fits your character.</p>
-
-
-                    <div class="ts">
-                        <table class="st">
-                            <thead>
-                                <tr>
-                                    <th>Support</th>
-                                    <th>Power Source</th>
-                                    <th>Intro Difficulty</th>
-                                    <th>Physical Trait</th>
-                                    <th>Mental Trait</th>
-                                </tr>
-                            </thead>
-                            <tr>
-                                <td><a href="busker.html">Busker</a></td>
-                                <td>Mystic</td>
-                                <td>★ ★ ★</td>
-                                <td>MIG</td>
-                                <td>Any</td>
-                            </tr>
-
-                            <tr>
-                                <td><a href="druid.html">Druid</a></td>
-                                <td>Sorcerous</td>
-                                <td>★ ★ ★ ★ ★</td>
-                                <td>Any</td>
-                                <td>ACU, INS</td>
-                            </tr>
-                            <tr>
-                                <td><a href="cleric.html">Faithful</a></td>
-                                <td>Sorcerous</td>
-                                <th>★ ★ ★</th>
-                                <td>Any</td>
-                                <td>Any</td>
-                            </tr>
-                            <tr>
-                                <td><a href="warlord.html">Sovreign</a></td>
-                                <td>Martial</td>
-                                <td>★ ★ ★</td>
-                                <td>Any</td>
-                                <td>Any</td>
-                            </tr>
-
-
-                            <thead>
-                                <tr>
-                                    <th>Defender</th>
-                                    <th>Power Source</th>
-                                    <th>Intro Difficulty</th>
-                                </tr>
-                            </thead>
-                            <tr>
-                                <td><a href="paladin.html">Paladin</a></td>
-                                <td>Mystic</td>
-                                <td>★ ★ ★</td>
-                                <td>MIG</td>
-                                <td>INS, PRE</td>
-                            </tr>
-                            <tr>
-                                <td><a href="hexblood.html">Hexblood</a></td>
-                                <td>Martial</td>
-                                <td>★ ★</td>
-                                <td>Any</td>
-                                <td>Any</td>
-                            </tr>
-                            <tr>
-                                <td><a href="barbarian.html">Berserker</a></td>
-                                <td>Martial</td>
-                                <td>★</td>
-                                <td>MIG</td>
-                                <td>Any</td>
-                            </tr>
-
-                            <thead>
-                                <tr>
-                                    <th>Striker</th>
-                                    <th>Power Source</th>
-                                    <th>Intro Difficulty</th>
-                                </tr>
-                            </thead>
-                            <tr>
-                                <td><a href="ranger.html">Ranger</a></td>
-                                <td>Martial</td>
-                                <td>★ ★</td>
-                                <td>Any</td>
-                                <td>INS</td>
-                            </tr>
-                            <tr>
-                                <td><a href="rogue.html">Rogue</a></td>
-                                <td>Martial</td>
-                                <td>★ ★</td>
-                                <td>FIN</td>
-                                <td>Any</td>
-                            </tr>
-                            <tr>
-                                <td><a href="fighter.html">Champion</a></td>
-                                <td>Martial</td>
-                                <td>★</td>
-                                <td>Any</td>
-                                <td>Any</td>
-                            </tr>
-                            <tr>
-                                <td><a href="vigilante.html">Vigilante</a></td>
-                                <td>Martial </td>
-                                <td>★ ★</td>
-                                <td>Any</td>
-                                <td>Any</td>
-                            </tr>
-
-                            <thead>
-                                <tr>
-                                    <th>Specialist</th>
-                                    <th>Power Source</th>
-                                    <th>Intro Difficulty</th>
-                                </tr>
-                            </thead>
-                            <tr>
-                                <td><a href="spellblade.html">Spellblade</a></td>
-                                <td>Mystic</td>
-                                <td>★ ★ ★ ★</td>
-                                <td>Any</td>
-                                <td>ACU, INS</td>
-                            </tr>
-                            <tr>
-                                <td><a href="wizard.html">Wizard</a></td>
-                                <td>Sorcerous</td>
-                                <td>★ ★ ★</td>
-                                <td>Any</td>
-                                <td>ACU</td>
-                            </tr>
-                            <tr>
-                                <td><a href="warlock.html">Conduit</a></td>
-                                <td>Sorcerous</td>
-                                <td>★ ★ ★</td>
-                                <td>Any</td>
-                                <td>Any</td>
-                            </tr>
-
-                        </table>
-                    </div>
-                </div>
-
-                <h2>Ability Scores</h2>
-                <div class="tb">
-                    <div class="content">
-                        <p>Here is an example of a completed Trait spread using all 12 purchasing points. It is
-                            generally recommended to have at least one score of 5.</p>
-
-                        <div class="ts">
-                            <table class="st">
-
-                                <tr>
-                                    <td>Might</td>
-                                    <td>5</td>
-                                </tr>
-                                <tr>
-                                    <td>Finesse</td>
-                                    <td>0</td>
-                                </tr>
-                                <tr>
-                                    <td>Acumen</td>
-                                    <td>4</td>
-                                </tr>
-                                <tr>
-                                    <td>Instinct</td>
-                                    <td>2</td>
-                                </tr>
-                                <tr>
-                                    <td>Presence</td>
-                                    <td>2</td>
-                                </tr>
-                                <tr>
-                                </tr>
-
-                            </table>
-                        </div>
-                    </div>
-                </div>
-
-                <p>Traits represent your character's capabilities and failings.</p>
-
-                <p>To determine your character's Traits, purchase one value for each of your five abilities
-                    using the table below. You have 12 purchasing points to spend.</p>
-
-
-                <p>Pay attention to the Physical and Mental Traits used by your chosen class, as these are
-                    typically
-                    the scores you want to prioritize. Usually one will be a 5 and the other a 3 or 4.</p>
-
-                <h2>Race</h2>
-
-                <p>After determining your background and experiences, choose a race for your character. Each race
-                    grants
-                    unique features and helps define your character's appearance.</p>
-
-                <p>When selecting a race, consider choosing one that reinforces your character's personality and
-                    story.
-                    For example, a larger-than-life Paladin devoted to Sol might be enhanced by being an Orc, while
-                    a
-                    practical naturalist may feel especially grounded as a Moor Elf or Human, leading to more
-                    meaningful
-                    interactions with the world. the list of races can be found <a href="races.html">Here</a></p>
-
-                <h2>Build Your Character!</h2>
+                <h2 id="build">Build Your Character!</h2>
 
                 <p>You now have everything you need to begin building your character. Grab a character sheet and
                     follow

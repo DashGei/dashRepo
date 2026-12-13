@@ -72,10 +72,12 @@ Perks are the minute aspects and abilities that make up a mortal's social and co
 
 {P}**Quiet Meditations** You regain 1 Mental HP when taking a rest if you choose to spend a Downtime Action to meditate.
 
-{P}**Ritual Master** You use half the Enchanter's chalk when conducting rituals.
-
 {F}**Ricochet** Strike a creature. This Strike ignores cover as long as there is one surface to bounce off. You use the total distance traveled to and between bounced surfaces when determining range.
 Taking this perk more than once adds one additional bounce.
+
+{P} [Repeatable] **Ritualist** You learn 2 Rituals.
+
+(ACU:3){P} **Scholarly** You know how to read all the languages you know.
 
 {P}**Surgical Practice** During a rest, you make a DT 3 Medicine Check to restore one Vitality, or remove a blocked Vitality and only cause 1d4 Pain damage.
 
@@ -126,6 +128,8 @@ The effect ends early if you attack another creature or move **12m** away from t
 This reveals only the general tendency of the outcome, not how events will unfold or what specific consequences will occur. You can use this perk once per Moderate Rest.
 
 {R}**Reflexive Strike** When you take a reaction that doesn't deal damage, you can make a Strike as part of that reaction.
+
+{P}**Ritual Master** You use half the Enchanter's chalk when conducting rituals and learn 2 Rituals.
 
 (PRE:3){A}**Smooth Talker** Spend 2 Strain and target one creature who can hear or see you, that creature must succeed a Mental DT PRE Save or be Charmed by you for 10 minutes or until you or an ally attacks the creature.
 

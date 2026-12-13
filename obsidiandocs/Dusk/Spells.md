@@ -1,7 +1,5 @@
 # Spellcasting
 
-15  Strain 2 actions
-
 Magic allows you to shape the world through spells, each formed from a **Formula** and a **Delivery**. The formula determines what the spell does, while the delivery determines which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's damage or enhance its area.
 
 ## Casting a Spell
@@ -60,9 +58,7 @@ When you choose to Quick Cast, you take **1 Action** to cast a spell against one
 
 # Spell Formulas
 
-**Amp** *Force* 
-
-**Banish** _INS_ Targets must use their movement to leave the area.
+**Banish** _INS_ Targets must use their movement to leave the area if possible.
 
 **Bane** _INS_ Targets subtract 1d4 from Saves and Strikes for the duration.
 
@@ -116,7 +112,7 @@ When you choose to Quick Cast, you take **1 Action** to cast a spell against one
 
 **Reckoning** _Radiant_ Targets are Deaf.
 
-**Rot** *Toxic* Targets take 2 damage dice when taking the Attack or Cast action.
+**Rot** *Toxic* Once per turn targets take 2 damage dice when taking the Attack or Cast action.
 
 **See** Creatures seeing into the area have Blindsight.
 

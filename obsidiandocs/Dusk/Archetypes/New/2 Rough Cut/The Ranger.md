@@ -11,7 +11,7 @@ Determined, prepared, and practical, a Ranger is the guardian against the untold
 
 Many Rangers wander the world, drifting from community to community
 
-Rangers are hunters, scouts, guides, and wardens. They know how to find what others cannot, survive where others cannot, and bring down prey that would be difficult to face directly.
+Rangers are hunters, scouts, guides, and wardens. They know how to find what others cannot, survive where others could never, and are defined by their unmatched ability to track and break quarries.
 
 A Ranger does not need to be a woodsman, archer, or spellcaster. A Ranger is defined by the hunt: identifying a quarry, learning its weaknesses, controlling the circumstances of the encounter, and exploiting the moment when it falters.
 
@@ -44,7 +44,7 @@ A Ranger does not need to be a woodsman, archer, or spellcaster. A Ranger is def
 |    20 | Stance             | d12           | Lord of the Land     |
 ## Physical and Mental Modifiers
 
-Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen** or **Instinct** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Ranger features refers to your Physical Modifier or Mental Modifier.
+Choose **Might** or **Finesse** for your Physical Modifier. Then choose **Acumen** or **Instinct** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Ranger features refers to your Physical Modifier or Mental Modifier.
 
 ## Health
 
@@ -73,7 +73,7 @@ At 1st level, choose one Minor Perk for which you meet the prerequisites.
 
 ## Stance
 
-At level one, you gain access to a Stance of your choosing. When you start your turn you can activate a Stance by spending 2 Strain, and the benefits of that stance are active until you start your next turn. You may only have one 
+At level one, you gain access to a Stance of your choosing. When you start your turn you can activate a Stance by spending 2 Strain, and the benefits of that stance are active until you start your next turn. You may only have one Stance active at a time.
 
 A perk with a Stance prerequisite is active only while its associated Stance is active.
 

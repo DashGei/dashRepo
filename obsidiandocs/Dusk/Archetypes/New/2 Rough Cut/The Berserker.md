@@ -23,7 +23,7 @@
 | 20    | Stance             | d10        | Indomitable Might   |
 ## Physical and Mental Modifiers
 
-Choose **Might** or **Agility** for your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Champion features refers to your Physical Modifier or Mental Modifier.
+Choose **Might** or **Finesse** for your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** as your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Champion features refers to your Physical Modifier or Mental Modifier.
 
 ## Base Statistics
 

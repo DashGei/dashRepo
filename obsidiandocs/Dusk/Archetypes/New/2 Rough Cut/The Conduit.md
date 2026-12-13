@@ -13,26 +13,26 @@ Iconic Conduits:
 | 1     | 3 Spells, Minor Perk | Power Unbound      |
 | 2     | Moderate Perk        | Mind as Kindling   |
 | 3     | Major Perk           |                    |
-| 4     | New Spell            |                    |
+| 4     | Spell                |                    |
 | 5     | 2 Minor Perks        | Instability        |
-| 6     | +1 Stamina           | Aberrant Casting   |
+| 6     | +1 Base PD           | Aberrant Casting   |
 | 7     | Major Perk           |                    |
-| 8     | New Spell            |                    |
+| 8     | Spell                |                    |
 | 9     | Moderate Perk        | Affliction         |
-| 10    | +1 Flesh             | Instability Option |
-| 11    | 2 Minor Perks        | Unleashed          |
-| 12    | New Spell            |                    |
+| 10    | 2 Minor Perks        | Instability Option |
+| 11    | + 1 Base PD          | Unleashed          |
+| 12    | Spell                |                    |
 | 13    | Major Perk           |                    |
-| 14    | +1 Stamina           | Instability Option |
-| 15    | 2 Minor Perks        | Secrets Revealed   |
-| 16    | New Spell            |                    |
-| 17    | Moderate Perk        | Apotheosis         |
-| 18    | +1 Stamina           | Instability Option |
+| 14    | 2 Minor Perks        | Instability Option |
+| 15    | Moderate perk        | Secrets Revealed   |
+| 16    | +1 Base PD           | Apotheosis         |
+| 17    | Spell                |                    |
+| 18    | Minor Perk           | Instability Option |
 | 19    | Major Perk           |                    |
-| 20    | New Spell            | Control            |
+| 20    | Spell                | Control            |
 ## Physical and Mental Modifiers
 
-Choose **Might** or **Agility** to determine your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** to determine your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Conduit features refers to your Physical Modifier or Mental Modifier.
+Choose **Might** or **Finesse** to determine your Physical Modifier. Then choose **Acumen**, **Instinct**, or **Presence** to determine your Mental Modifier. Use the corresponding Ability Modifier whenever one of your Conduit features refers to your Physical Modifier or Mental Modifier.
 
 ## Health
 
@@ -52,11 +52,19 @@ As a Conduit, you have Training in a few areas according to the list below:
 **Armor:** None
 **Weapons:** Simple weapons
 
+## Perks
+
+Perks grant talents, techniques, and specialized capabilities that customize your character. Each Perk has a degree which is either Minor, Moderate, or Major, and may have tags or prerequisites that determine who can choose it and how it works.
+
+At 1st level, choose one Minor Perk for which you meet the prerequisites.
+
 ## Spellcasting
 
-At 1st level, you know 4 Formulae, and 1 Ritual Spell. You learn new Spell Formulae at levels 4, 8, 12, 16, and 20, along with one new Ritual Spell every other level, the next being level 3.
+At 1st level, you know 3 Formulae. You learn new Spell Formulae at levels 4, 8, 12, 16, and 20. You also know 1 Ritual Spell, you can learn more by taking the Ritualist Minor Perk.
 
-The details of how spellcasting functions is located in page __ Spellcasting.
+Your Spell damage die is a d6.
+
+The details of how spellcasting functions is located in Chapter VII. Spells, Stances, & Perks.
 
 ### Formulae
 
@@ -65,12 +73,6 @@ Magic allows you to shape the world through spells, each formed from a **Formula
 ### Rituals
 
 Rituals are distinct magical workings, each with its own Casting Time, Components, and effects. Unlike Formulae, each Ritual has its own set of procedures and materials required when casting the spell.
-
-## Perks
-
-Perks grant talents, techniques, and specialized capabilities that customize your character. Each Perk has a degree which is either Minor, Moderate, or Major, and may have tags or prerequisites that determine who can choose it and how it works.
-
-At 1st level, choose one Minor Perk for which you meet the prerequisites.
 
 ## Power Unbound: 1
 
@@ -130,7 +132,7 @@ Choose 4 Spell Formulas which you do not know, when you start your turn roll a d
 | 2    | -     |
 | 3    | -     |
 | 4    | -     |
-## Apotheosis: 17
+## Apotheosis: 16
 
 Once per rest, when you reach 0 Vitality or Mental Health you can choose to release a devastating wave of energy.
 
