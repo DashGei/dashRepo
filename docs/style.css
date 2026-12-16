@@ -436,7 +436,9 @@ head {
     cursor: url("images/cursorpassive.png"), auto;
 }
 
-
+.noj {
+    text-align:start;
+}
 
 
 
@@ -670,6 +672,7 @@ select {
     gap: 0.75rem;
     padding: 1rem;
     min-width: 0;
+    break-inside: avoid;
 }
 
 .catalogue-entry h2,
@@ -738,4 +741,91 @@ select {
         grid-template-columns: 1fr;
     }
 
+}
+
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+
+.cardt {
+    color: #ffffff;
+    font-family: Bookerly, Draconis;
+    font-weight: 50px;
+    color: transparent;
+    cursor: url("images/cursoractive.png"), auto;
+    text-decoration: none;
+}
+
+
+
+.card {
+    background-color: #0c3a52ef;
+    padding-top: 10px;
+    padding: 10px;
+    width: 275px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px #030f16;
+    break-inside: avoid;
+    transition: transform 0.3s ease;
+}
+
+.ma {
+    background-color: #303021ef;
+    padding-top: 10px;
+    padding: 10px;
+    width: 275px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px #030f16;
+    break-inside: avoid;
+    transition: transform 0.3s ease;
+}
+
+.my {
+    background-color: #233e4def;
+    padding-top: 10px;
+    padding: 10px;
+    width: 275px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px #030f16;
+    break-inside: avoid;
+    transition: transform 0.3s ease;
+}
+
+.so {
+    background-color: #34283cef;
+    padding-top: 10px;
+    padding: 10px;
+    width: 275px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px #030f16;
+    break-inside: avoid;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.ma:hover {
+    transform: scale(1.05);
+}
+
+.so:hover {
+    transform: scale(1.05);
+}
+
+.my:hover {
+    transform: scale(1.05);
 }
