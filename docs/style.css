@@ -386,6 +386,7 @@ a {
     border-radius: 5px;
     box-shadow: 0 3px 8px #030f16;
     text-align: start;
+        break-inside: avoid;
 }
 
 .st {
