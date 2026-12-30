@@ -7,8 +7,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" type="text/css" href="style.css" />
     <link rel="icon" type="image/x-icon" href="images/scenic-d20.webp" />
+    <script src="catalogue.js" defer></script>
+    <script src="script.js" defer="defer"></script>
 </head>
-
 <div class="quick-nav">
     <button class="quick-nav-toggle" id="quickNavToggle" aria-expanded="false" aria-controls="quickNavPanel"
         aria-label="Open quick navigation">
@@ -77,9 +78,52 @@
                 <h5>Chapter VIII, Equipment</h5>
 
                 <h1>Inventory</h1>
-                <p>The amount of equipment</p>
+                <p>A character can fit 16 Minor items, 5 Moderate items, and 3 Major items on their person. This
+                    excludes their hands, and any items who's weight/size impact is Carry.</p>
+                <div class="tb">
+                    <div class="content">
+                        <div class="ts">
+                            <table class="st">
+                                <thead>
+                                    <tr>
+                                        <th>Ma.</th>
+                                        <th>Ma.</th>
+                                        <th>Ma.</th>
+                                        <th>Mo.</th>
+                                        <th>Mo.</th>
+                                        <th>Mo.</th>
+                                        <th>Mo.</th>
+                                        <th>Mo.</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
 
+                                    </tr>
+                                    <tr>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
+                                        <td>Mi.</td>
 
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
                 <h2>Coins</h2>
 
                 <p>Characters often find coins on their adventures and can spend those coins in shops, inns, and other
@@ -91,12 +135,12 @@
 
                 <h3>Coin Values</h3>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <thead>
                             <tr>
                                 <th>Coin</th>
-                                <th>Value in GP</th>
+                                <th>Value ing</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -105,7 +149,7 @@
                                 <td>1/100</td>
                             </tr>
                             <tr>
-                                <td>Silver Piece (SP)</td>
+                                <td>Silver Piece (s)</td>
                                 <td>1/10</td>
                             </tr>
                             <tr>
@@ -125,31 +169,56 @@
                 </div>
 
                 <hr>
+                <h2 id="weapons">Weapon And Armor Training</h2>
 
-                <h2>Weapons</h2>
+                <p>If you aren't Trained in a weapon you have Woe on all Strikes. Without training in a piece of armor
+                    you are always Impared.</p>
+                <h1>Weapons</h1>
+                <div class="tb">
+                    <div class="content">
+                        <h4>Properties</h4>
+                        <p><strong>Finesse:</strong> When Striking with a Finesse weapon you can use Finesse instead of
+                            Instinct or Might.</p>
+                        <p><strong>Heavy:</strong> You have Woe on Strikes if your Might is 2 or less.</p>
+
+                        <p><strong>Thrown:</strong> If a weapon has the Thrown property, you can make a Ranged Strike
+                            with the weapon.</p>
+
+                        <p><strong>Two-Handed:</strong> A Two-Handed weapon requires two hands when Striking.</p>
+
+                        <p><strong>Hunker:</strong> Firing a Hunker weapon doesn't suffer Woe from being Prone.
+                        </p>
+
+
+                        <p><strong>Versatile:</strong> When held with two hands, Strike damage is increased to the
+                            amount shown by the Versatile
+                            property.</p>
+
+                    </div>
+                </div>
 
                 <p>The Weapons table in this section shows the game’s main weapons. The table lists the cost and weight
                     of each weapon, as well as the following details:</p>
 
-                <p><strong>Category.</strong> Every weapon falls into a category: Simple or Martial. Weapon
-                    proficiencies are usually tied to one of these categories. For example, you might have proficiency
-                    with Simple weapons.</p>
+                <p><strong>Complexity.</strong> Depending on your character's features, they may be Trained with Simple
+                    weapons or Martial weapons, they may also be Trained in indivvdual weapons, or none at all.</p>
 
-                <p><strong>Melee or Ranged.</strong> A weapon is classified as either Melee or Ranged. A Melee weapon is
-                    used to attack a target within 5 feet, whereas a Ranged weapon is used to attack at a greater
-                    distance.</p>
+                <p><strong>Damage.</strong> The amount of damage a Strike deals. It also lists a letter for damage type,
+                    (Blunt, Pierce, Slash) you choose what damage type is dealt.</p>
+                <p><strong>Weight.</strong> The weapon's weight impact. Holding two weapons of Moderate weight or less
+                    lets you Strike as a Free Action once per
+                    turn.</p>
+                <p><strong>Range.</strong> How many meters away a target can be. If a weapon has two ranges listed, the
+                    second number is the long range, where Strikes have Woe. Thrown weapons have their Ranged distance
+                    in parentheses</p>
+                <p><strong>Properties.</strong> Any properties a weapon has are listed in the Properties column.</p>​
+                <hr>
 
-                <p><strong>Damage.</strong> The table lists the amount of damage a weapon deals when an attacker hits
-                    with it as well as the type of that damage.</p>
-
-                <p><strong>Properties.</strong> Any properties a weapon has are listed in the Properties column. Each
-                    property is defined in the “Properties” section.</p>
-
-                <details class="heading2">
-                    <summary><strong>Weapons</strong></summary>
-                    <div class="table-scroll">
-                        <div class="table-scroll">
-                            <table class="styled-table">
+                <details class="heading1">
+                    <summary>⪻List of Weaponry⪼</summary>
+                    <div class="st">
+                        <div class="ts">
+                            <table class="tt">
                                 <thead>
                                     <tr>
                                         <th>Name</th>
@@ -157,754 +226,991 @@
                                         <th>Properties</th>
                                         <th>Weight</th>
                                         <th>Cost</th>
+                                        <th>Range</th>
                                     </tr>
                                 </thead>
                                 <tbody>
-                                    <tr>
-                                        <td colspan="5"><em>Simple Melee Weapons</em></td>
+                                    <tr class="category">
+                                        <th colspan="6"><em>Simple Melee Weapons</em></th>
                                     </tr>
                                     <tr>
                                         <td>Club</td>
-                                        <td>1d4</td>
+                                        <td>1d6 (B)</td>
                                         <td>Light</td>
-                                        <td>2 lb.</td>
-                                        <td>1 SP</td>
+                                        <td>Mo.</td>
+                                        <td>1s</td>
+                                        <td>1</td>
                                     </tr>
                                     <tr>
-                                        <td>Dagger</td>
-                                        <td>1d4</td>
-                                        <td>Finesse, Light, Thrown (Range 20/60)</td>
-                                        <td>1 lb.</td>
-                                        <td>2 GP</td>
+                                        <td>Knife</td>
+                                        <td>1d6 (P, S)</td>
+                                        <td>Finesse, Light, Thrown</td>
+                                        <td>Mo.</td>
+                                        <td>2g</td>
+                                        <td>1 (4/16)</td>
                                     </tr>
                                     <tr>
                                         <td>Greatclub</td>
-                                        <td>1d8</td>
+                                        <td>1d12 (B)</td>
                                         <td>Two-Handed</td>
-                                        <td>10 lb.</td>
-                                        <td>2 SP</td>
+                                        <td>Ma.</td>
+                                        <td>2s</td>
+                                        <td>2<br></td>
                                     </tr>
                                     <tr>
                                         <td>Handaxe</td>
-                                        <td>1d6</td>
-                                        <td>Light, Thrown (Range 20/60)</td>
-                                        <td>2 lb.</td>
-                                        <td>5 GP</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Javelin</td>
-                                        <td>1d6</td>
-                                        <td>Thrown (Range 30/120)</td>
-                                        <td>2 lb.</td>
-                                        <td>5 SP</td>
+                                        <td>1d8 (S)</td>
+                                        <td>Light, Thrown</td>
+                                        <td>Mo.</td>
+                                        <td>5g</td>
+                                        <td>1<br>(3/12)</td>
                                     </tr>
                                     <tr>
                                         <td>Light Hammer</td>
-                                        <td>1d4</td>
-                                        <td>Light, Thrown (Range 20/60)</td>
-                                        <td>2 lb.</td>
-                                        <td>2 GP</td>
+                                        <td>1d8 (B)</td>
+                                        <td>Light, Thrown</td>
+                                        <td>Mo.</td>
+                                        <td>2g</td>
+                                        <td>1<br>(3/12)</td>
                                     </tr>
                                     <tr>
                                         <td>Mace</td>
-                                        <td>1d6</td>
+                                        <td>2d4 (B)</td>
                                         <td>-</td>
-                                        <td>4 lb.</td>
-                                        <td>5 GP</td>
+                                        <td>Ma.</td>
+                                        <td>5g</td>
+                                        <td>1</td>
                                     </tr>
                                     <tr>
                                         <td>Quarterstaff</td>
-                                        <td>1d6</td>
+                                        <td>1d6 (B)</td>
                                         <td>Versatile (1d10)</td>
-                                        <td>4 lb.</td>
-                                        <td>2 SP</td>
+                                        <td>Ma.</td>
+                                        <td>2s</td>
+                                        <td>2</td>
                                     </tr>
                                     <tr>
-                                        <td>Sickle</td>
-                                        <td>1d4</td>
-                                        <td>Light</td>
-                                        <td>2 lb.</td>
-                                        <td>1 GP</td>
+                                        <td>Short Spear</td>
+                                        <td>1d6 (P)</td>
+                                        <td>Thrown, Versatile (1d8)</td>
+                                        <td>Ma.</td>
+                                        <td>1g</td>
+                                        <td>2 (8/32)</td>
                                     </tr>
                                     <tr>
                                         <td>Spear</td>
-                                        <td>1d6</td>
-                                        <td>Thrown (Range 20/60), Versatile (1d8)</td>
-                                        <td>3 lb.</td>
-                                        <td>1 GP</td>
+                                        <td>1d10 (P)</td>
+                                        <td>Two-Handed</td>
+                                        <td>Ma.</td>
+                                        <td>2g</td>
+                                        <td>3</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Unarmed</td>
+                                        <td>1d2 (B)</td>
+                                        <td>-</td>
+                                        <td>-</td>
+                                        <td>-</td>
+                                        <td>1</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Buckler</td>
+                                        <td>1d4 (B)</td>
+                                        <td>-</td>
+                                        <td>Mo</td>
+                                        <td>1g</td>
+                                        <td>1</td>
                                     </tr>
 
-                                    <tr>
-                                        <td colspan="5"><em>Simple Ranged Weapons</em></td>
+                                    <tr class="category">
+                                        <th colspan="6"><em>Simple Ranged Weapons</em></th>
                                     </tr>
                                     <tr>
                                         <td>Dart</td>
-                                        <td>1d4</td>
-                                        <td>Finesse, Thrown (Range 20/60)</td>
-                                        <td>1/4 lb.</td>
-                                        <td>5 CP</td>
+                                        <td>1d4 (P)</td>
+                                        <td>Finesse, Thrown</td>
+                                        <td>Mo.</td>
+                                        <td>5c</td>
+                                        <td>8/32</td>
                                     </tr>
                                     <tr>
                                         <td>Light Crossbow</td>
-                                        <td>1d8</td>
-                                        <td>Ammunition (Range 80/320; Bolt), Two-Handed, Hunker</td>
-                                        <td>5 lb.</td>
-                                        <td>25 GP</td>
+                                        <td>1d8 (P)</td>
+                                        <td>Finesse, Two-Handed, Hunker</td>
+                                        <td>Ma.</td>
+                                        <td>25g</td>
+                                        <td>25/50</td>
                                     </tr>
                                     <tr>
                                         <td>Shortbow</td>
-                                        <td>1d6</td>
-                                        <td>Ammunition (Range 80/320; Arrow), Two-Handed</td>
-                                        <td>2 lb.</td>
-                                        <td>25 GP</td>
+                                        <td>1d8 (P)</td>
+                                        <td>Finesse, Two-Handed</td>
+                                        <td>Ma.</td>
+                                        <td>25g</td>
+                                        <td>15/150</td>
                                     </tr>
                                     <tr>
                                         <td>Sling</td>
-                                        <td>1d4</td>
-                                        <td>Ammunition (Range 30/120; Bullet)</td>
+                                        <td>1d4 (B)</td>
                                         <td>-</td>
-                                        <td>1 SP</td>
+                                        <td>Mi.</td>
+                                        <td>1s</td>
+                                        <td>6/24</td>
                                     </tr>
                                     <tr>
                                         <td>Musket</td>
-                                        <td>3d6</td>
-                                        <td>Ammunition (Range 120/250; Shot), Matchlock, Two-Handed</td>
-                                        <td>10 lb.</td>
-                                        <td>200 GP</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Pistol</td>
-                                        <td>3d4</td>
-                                        <td>Ammunition (Range 30/90; Shot), Matchlock</td>
-                                        <td>3 lb.</td>
-                                        <td>80 GP</td>
+                                        <td>2d10 (P)</td>
+                                        <td>Matchlock, Two-Handed</td>
+                                        <td>Ma.</td>
+                                        <td>200g</td>
+                                        <td>30/60</td>
                                     </tr>
 
-                                    <tr>
-                                        <td colspan="5"><em>Martial Melee Weapons</em></td>
+                                    <tr class="category">
+                                        <th colspan="6"><em>Martial Melee Weapons</em></th>
                                     </tr>
                                     <tr>
                                         <td>Battleaxe</td>
-                                        <td>1d8</td>
-                                        <td>Versatile (1d12)</td>
-                                        <td>4 lb.</td>
-                                        <td>10 GP</td>
+                                        <td>1d10 (S)</td>
+                                        <td>Versatile (2d6)</td>
+                                        <td>Ma.</td>
+                                        <td>10g</td>
+                                        <td>2</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Dagger</td>
+                                        <td>2d4 (P,S)</td>
+                                        <td>Finesse, Light, Thrown</td>
+                                        <td>Mo.</td>
+                                        <td>4g</td>
+                                        <td>1 (4/16)</td>
                                     </tr>
                                     <tr>
                                         <td>Flail</td>
-                                        <td>1d8</td>
+                                        <td>1d10 (B)</td>
                                         <td>-</td>
-                                        <td>2 lb.</td>
-                                        <td>10 GP</td>
+                                        <td>Ma.</td>
+                                        <td>10g</td>
+                                        <td>3</td>
                                     </tr>
                                     <tr>
                                         <td>Glaive</td>
-                                        <td>1d10</td>
-                                        <td>Heavy, Reach, Two-Handed</td>
-                                        <td>6 lb.</td>
-                                        <td>20 GP</td>
+                                        <td>1d12 (S)</td>
+                                        <td>Heavy, Two-Handed</td>
+                                        <td>Ma.</td>
+                                        <td>20g</td>
+                                        <td>3</td>
                                     </tr>
                                     <tr>
                                         <td>Greataxe</td>
-                                        <td>2d6</td>
+                                        <td>2d8 (S)</td>
                                         <td>Heavy, Two-Handed</td>
-                                        <td>7 lb.</td>
-                                        <td>30 GP</td>
+                                        <td>Ma.</td>
+                                        <td>30g</td>
+                                        <td>2</td>
                                     </tr>
                                     <tr>
                                         <td>Greatsword</td>
-                                        <td>2d6</td>
+                                        <td>2d8 (S, P)</td>
                                         <td>Heavy, Two-Handed</td>
-                                        <td>6 lb.</td>
-                                        <td>50 GP</td>
+                                        <td>Ma.</td>
+                                        <td>50g</td>
+                                        <td>2</td>
                                     </tr>
                                     <tr>
                                         <td>Halberd</td>
-                                        <td>1d10</td>
-                                        <td>Heavy, Reach, Two-Handed</td>
-                                        <td>6 lb.</td>
-                                        <td>20 GP</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Lance</td>
-                                        <td>1d10</td>
-                                        <td>Heavy, Reach, Two-Handed (unless mounted)</td>
-                                        <td>6 lb.</td>
-                                        <td>10 GP</td>
+                                        <td>1d12 (S, P)</td>
+                                        <td>Heavy, Two-Handed</td>
+                                        <td>Ma.</td>
+                                        <td>20g</td>
+                                        <td>3</td>
                                     </tr>
                                     <tr>
                                         <td>Longsword</td>
-                                        <td>1d8</td>
-                                        <td>Versatile (1d12)</td>
-                                        <td>3 lb.</td>
-                                        <td>15 GP</td>
+                                        <td>1d10 (S, P)</td>
+                                        <td>Versatile (2d6)</td>
+                                        <td>Ma.</td>
+                                        <td>15g</td>
+                                        <td>2</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Lucerne</td>
+                                        <td>1d12 (B, P)</td>
+                                        <td>Heavy, Two-Handed</td>
+                                        <td>Ma.</td>
+                                        <td>20g</td>
+                                        <td>3</td>
                                     </tr>
                                     <tr>
                                         <td>Maul</td>
-                                        <td>2d6</td>
+                                        <td>2d8 (B)</td>
                                         <td>Heavy, Two-Handed</td>
-                                        <td>10 lb.</td>
-                                        <td>10 GP</td>
+                                        <td>Ma.</td>
+                                        <td>10g</td>
+                                        <td>2</td>
                                     </tr>
                                     <tr>
                                         <td>Morningstar</td>
-                                        <td>1d8</td>
+                                        <td>1d12 (B, P)</td>
                                         <td>-</td>
-                                        <td>4 lb.</td>
-                                        <td>15 GP</td>
+                                        <td>Ma.</td>
+                                        <td>15g</td>
+                                        <td>2</td>
                                     </tr>
                                     <tr>
                                         <td>Pike</td>
-                                        <td>1d10</td>
-                                        <td>Heavy, Reach, Two-Handed</td>
-                                        <td>18 lb.</td>
-                                        <td>5 GP</td>
+                                        <td>2d8 (P)</td>
+                                        <td>Heavy, Two-Handed</td>
+                                        <td>Ca.</td>
+                                        <td>5g</td>
+                                        <td>4/1*</td>
                                     </tr>
                                     <tr>
-                                        <td>Rapier</td>
-                                        <td>1d8</td>
+                                        <td>Sabre</td>
+                                        <td>1d10 (P, S)</td>
                                         <td>Finesse</td>
-                                        <td>2 lb.</td>
-                                        <td>25 GP</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Scimitar</td>
-                                        <td>1d6</td>
-                                        <td>Finesse, Light</td>
-                                        <td>3 lb.</td>
-                                        <td>25 GP</td>
+                                        <td>Ma.</td>
+                                        <td>25g</td>
+                                        <td>2</td>
                                     </tr>
                                     <tr>
                                         <td>Shortsword</td>
-                                        <td>1d6</td>
-                                        <td>Finesse, Light</td>
-                                        <td>2 lb.</td>
-                                        <td>10 GP</td>
+                                        <td>1d12 (P, S)</td>
+                                        <td>Finesse</td>
+                                        <td>Mo.</td>
+                                        <td>10g</td>
+                                        <td>1</td>
                                     </tr>
                                     <tr>
                                         <td>Trident</td>
-                                        <td>1d8</td>
-                                        <td>Thrown (Range 20/60), Versatile (1d12)</td>
-                                        <td>4 lb.</td>
-                                        <td>5 GP</td>
+                                        <td>1d10 (P)</td>
+                                        <td>Thrown, Versatile (1d12)</td>
+                                        <td>Ma.</td>
+                                        <td>15g</td>
+                                        <td>2 (4/16)</td>
                                     </tr>
                                     <tr>
                                         <td>Warhammer</td>
-                                        <td>1d8</td>
-                                        <td>Versatile (1d12)</td>
-                                        <td>5 lb.</td>
-                                        <td>15 GP</td>
-                                    </tr>
-                                    <tr>
-                                        <td>War Pick</td>
-                                        <td>1d8</td>
-                                        <td>Versatile (1d12)</td>
-                                        <td>2 lb.</td>
-                                        <td>5 GP</td>
+                                        <td>1d10 (B)</td>
+                                        <td>Versatile (2d6)</td>
+                                        <td>Ma.</td>
+                                        <td>15g</td>
+                                        <td>2</td>
                                     </tr>
                                     <tr>
                                         <td>Whip</td>
-                                        <td>1d4</td>
-                                        <td>Finesse, Reach</td>
-                                        <td>3 lb.</td>
-                                        <td>2 GP</td>
+                                        <td>1d6 (S)</td>
+                                        <td>Finesse</td>
+                                        <td>Ma.</td>
+                                        <td>2g</td>
+                                        <td>3</td>
                                     </tr>
 
-                                    <tr>
-                                        <td colspan="5"><em>Martial Ranged Weapons</em></td>
+                                    <tr class="category">
+                                        <th colspan="6"><em>Martial Ranged Weapons</em></th>
                                     </tr>
                                     <tr>
                                         <td>Blowgun</td>
-                                        <td>1</td>
-                                        <td>Ammunition (Range 25/100; Needle)</td>
-                                        <td>1 lb.</td>
-                                        <td>10 GP</td>
+                                        <td>1d4 (P)</td>
+                                        <td>Finesse</td>
+                                        <td>Mo.</td>
+                                        <td>10g</td>
+                                        <td>8/24</td>
                                     </tr>
                                     <tr>
                                         <td>Hand Crossbow</td>
-                                        <td>1d6</td>
-                                        <td>Ammunition (Range 30/120; Bolt), Light, Hunker</td>
-                                        <td>3 lb.</td>
-                                        <td>75 GP</td>
+                                        <td>1d6 (P)</td>
+                                        <td>Finesse, Light, Hunker</td>
+                                        <td>Mo.</td>
+                                        <td>75g</td>
+                                        <td>12/24</td>
                                     </tr>
                                     <tr>
                                         <td>Crossbow</td>
-                                        <td>1d10</td>
-                                        <td>Ammunition (Range 100/400; Bolt), Heavy, Two-Handed, Hunker</td>
-                                        <td>18 lb.</td>
-                                        <td>50 GP</td>
+                                        <td>1d12 (P)</td>
+                                        <td>Heavy, Two-Handed, Hunker</td>
+                                        <td>Ma.</td>
+                                        <td>50g</td>
+                                        <td>50/100</td>
                                     </tr>
                                     <tr>
                                         <td>Longbow</td>
-                                        <td>1d8</td>
-                                        <td>Ammunition (Range 150/300; Arrow), Heavy, Two-Handed</td>
-                                        <td>2 lb.</td>
-                                        <td>50 GP</td>
+                                        <td>1d12 (P)</td>
+                                        <td>Heavy, Two-Handed</td>
+                                        <td>Ma.</td>
+                                        <td>50g</td>
+                                        <td>30/300</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Pistol</td>
+                                        <td>2d8 (P)</td>
+                                        <td>Ammunition, Finesse, Matchlock</td>
+                                        <td>Mo.</td>
+                                        <td>80g</td>
+                                        <td>10/20</td>
                                     </tr>
                                 </tbody>
+
                             </table>
                         </div>
                     </div>
                 </details>
-                <h3>Weapon Proficiency</h3>
 
-                <p>Anyone can wield a weapon, but you must have proficiency with it to add your Proficiency
-                    Bonus to an attack roll you make with it. A player character’s features can provide
-                    weapon proficiencies. A monster is proficient with any weapon in its stat block.</p>
 
-                <h3>Properties</h3>
+                <details class="heading1">
+                    <summary>⪻Support Weapons⪼</summary>
 
-                <p>Here are definitions of the properties in the Properties column of the Weapons table.</p>
+                    <p>Employed by more organized militaries around the world. Support weapons are expensive
+                        pieces of equipment which require special training to use. A creature untrained in a
+                        Support weapon is unable to use any of the features labeled with the Support weapon tag. A
+                        player can use a long rest of downtime to become trained in the weapon.</p>
 
-                <h4>Ammunition</h4>
+                    <h4>Heavy Crossbow</h4>
 
-                <p>You can use a weapon that has the Ammunition property to make a ranged attack only if you
-                    have ammunition to fire from it. The type of ammunition required is specified with the
-                    weapon’s range. Each attack expends one piece of ammunition. Drawing the ammunition is
-                    part of the attack (you need a free hand to load a one-handed weapon). After a fight,
-                    you can spend 1 minute to recover half the ammunition (round down) you used in the
-                    fight; the rest is lost.</p>
+                    <div class="ts">
+                        <table class="yt">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Cost</th>
+                                    <th>Damage</th>
+                                    <th>Weight</th>
+                                    <th>Properties</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Heavy Crossbow</td>
+                                    <td>75g</td>
+                                    <td>2d6 Physical</td>
+                                    <td>30 lbs</td>
+                                    <td>Ammunition, Heavy, Loading, Range 60/100, Two-Handed</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
 
-                <h4>Finesse</h4>
+                    <h4>Sniper Kit {Support Weapon Feature}</h4>
 
-                <p>When making an attack with a Finesse weapon, use your choice of your Strength or
-                    Dexterity modifier for the attack and damage rolls. You must use the same modifier for
-                    both rolls.</p>
+                    <p>The crossbow comes with a pre-zeroed two-lens sight along with a folding stool.</p>
 
-                <h4>Heavy</h4>
+                    <p>A creature wielding the weapon can take the Utilize action to set up the Heavy Crossbow,
+                        which becomes fixed in place until a creature removes it with the Utilize Object action.
+                    </p>
 
-                <p>You have Disadvantage on attack rolls with a Heavy weapon if it’s a Melee weapon and
-                    your Strength score isn’t at least 1 or if it’s a Ranged weapon and your Dexterity score
-                    isn’t at least 1.</p>
+                    <p>A creature wielding the Heavy Crossbow while it is set up is prone. While prone in this
+                        way, a creature has advantage on attack rolls using the Heavy Crossbow, ignores the
+                        disadvantage on attack rolls penalty from the prone condition, and the range of the
+                        weapon increases to 500/1500.</p>
 
-                <h4>Light</h4>
+                    <p>A creature taking the Help action with a creature using the set up crossbow adds their
+                        Wisdom modifier to the attack and damage rolls made with the crossbow.</p>
 
-                <p>Once per turn when you take the Attack action and miss you immediately make another
-                    attack at disadvantage against the same target without spending an action. That attack
-                    must be made with another held weapon with the Light property.</p>
+                    <h4>Support Fire Kit {Support Weapon Feature}</h4>
 
-                <h4>Range</h4>
+                    <p>The crossbow comes with a folding stool and attachable top-mounted feed.</p>
 
-                <p>A Range weapon has a range in parentheses after the Ammunition or Thrown property. The
-                    range lists two numbers. The first is the weapon’s normal range in feet, and the second
-                    is the weapon’s long range. When attacking a target beyond normal range, you have
-                    Disadvantage on the attack roll. You can’t attack a target beyond the long range.</p>
+                    <p>A creature wielding the weapon can take the Utilize action to set up the Heavy Crossbow,
+                        which becomes fixed in place until a creature removes it with the Utilize Object action.
+                        While a creature is wielding the set up crossbow, they make attack rolls at Advantage.
+                    </p>
 
-                <h4>Reach</h4>
+                    <p>A creature taking the Help action with a creature using the set up crossbow gives the
+                        crossbow wielder an additional attack immediately as a reaction, and an additional
+                        attack as a free action on their turn.</p>
 
-                <p>A Reach weapon adds 5 feet to your reach when you attack with it.</p>
+                    <h4>Blunderbuss</h4>
 
-                <h4>Thrown</h4>
+                    <div class="ts">
+                        <table class="sT">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Cost</th>
+                                    <th>Damage</th>
+                                    <th>Weight</th>
+                                    <th>Properties</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Blunderbuss</td>
+                                    <td>150g</td>
+                                    <td>1d10 Physical</td>
+                                    <td>15 lbs</td>
+                                    <td>Ammunition, Heavy, Two-Handed, Matchlock</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
 
-                <p>If a weapon has the Thrown property, you can throw the weapon to make a ranged attack,
-                    and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use
-                    the same ability modifier for the attack and damage rolls that you use for a melee
-                    attack with that weapon.</p>
+                    <h4>Handcannon {Support Weapon Feature}</h4>
 
-                <h4>Two-Handed</h4>
+                    <p>You must spend two actions on your turn to fire the blunderbuss. When you do so, each
+                        creature in a 30-foot Cone originating from you must succeed on a Phys DC Dexterity
+                        saving throw, taking 1d10 physical damage on a failure or half as much on a successful
+                        one.</p>
 
-                <p>A Two-Handed weapon requires two hands when you attack with it.</p>
-
-                <h4>Hunker</h4>
-
-                <p>A creature firing a Hunker weapon doesn't suffer Disadvantage from the prone condition.
-                </p>
-
-                <h4>Versatile</h4>
-
-                <p>A Versatile weapon can be used with one or two hands. A damage value in parentheses
-                    appears with the property. The weapon deals that damage when used with two hands to make
-                    a melee attack.</p>
-
-                <hr>
-
-                <h3>Support Weapons</h3>
-
-                <p>Employed by more organized militaries around the world. Squad weapons are expensive
-                    pieces of equipment which require special training to use. A creature untrained in a
-                    squad weapon is unable to use any of the features labeled with the squad weapon tag. A
-                    player can use a long rest of downtime to become trained in the weapon.</p>
-
-                <h4>Heavy Crossbow</h4>
-
-                <div class="table-scroll">
-                    <table class="styled-table">
-                        <thead>
-                            <tr>
-                                <th>Name</th>
-                                <th>Cost</th>
-                                <th>Damage</th>
-                                <th>Weight</th>
-                                <th>Properties</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Heavy Crossbow</td>
-                                <td>75 GP</td>
-                                <td>2d6 Physical</td>
-                                <td>30 lbs</td>
-                                <td>Ammunition, Heavy, Loading, Range 60/100, Two-Handed</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <h4>Sniper Kit {Squad Weapon Feature}</h4>
-
-                <p>The crossbow comes with a pre-zeroed two-lens sight along with a folding stool.</p>
-
-                <p>A creature wielding the weapon can take the Utilize action to set up the Heavy Crossbow,
-                    which becomes fixed in place until a creature removes it with the Utilize Object action.
-                </p>
-
-                <p>A creature wielding the Heavy Crossbow while it is set up is prone. While prone in this
-                    way, a creature has advantage on attack rolls using the Heavy Crossbow, ignores the
-                    disadvantage on attack rolls penalty from the prone condition, and the range of the
-                    weapon increases to 500/1500.</p>
-
-                <p>A creature taking the Help action with a creature using the set up crossbow adds their
-                    Wisdom modifier to the attack and damage rolls made with the crossbow.</p>
-
-                <h4>Support Fire Kit {Squad Weapon Feature}</h4>
-
-                <p>The crossbow comes with a folding stool and attachable top-mounted feed.</p>
-
-                <p>A creature wielding the weapon can take the Utilize action to set up the Heavy Crossbow,
-                    which becomes fixed in place until a creature removes it with the Utilize Object action.
-                    While a creature is wielding the set up crossbow, they make attack rolls at Advantage.
-                </p>
-
-                <p>A creature taking the Help action with a creature using the set up crossbow gives the
-                    crossbow wielder an additional attack immediately as a reaction, and an additional
-                    attack as a free action on their turn.</p>
-
-                <h4>Blunderbuss</h4>
-
-                <div class="table-scroll">
-                    <table class="styled-table">
-                        <thead>
-                            <tr>
-                                <th>Name</th>
-                                <th>Cost</th>
-                                <th>Damage</th>
-                                <th>Weight</th>
-                                <th>Properties</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Blunderbuss</td>
-                                <td>150 GP</td>
-                                <td>1d10 Physical</td>
-                                <td>15 lbs</td>
-                                <td>Ammunition, Heavy, Two-Handed, Matchlock</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <h4>Handcannon {Squad Weapon Feature}</h4>
-
-                <p>You must spend two actions on your turn to fire the blunderbuss. When you do so, each
-                    creature in a 30-foot Cone originating from you must succeed on a Phys DC Dexterity
-                    saving throw, taking 1d10 physical damage on a failure or half as much on a successful
-                    one.</p>
-
-                <p>A creature takes 1d10 extra physical damage for each size it is larger than Tiny, so a
-                    Medium creature takes 3d10 from a blunderbuss shot.</p>
+                    <p>A creature takes 1d10 extra physical damage for each size it is larger than Tiny, so a
+                        Medium creature takes 3d10 from a blunderbuss shot.</p>
 
 
                 </details>
-                <hr>
-
-                <h2>Weapon Proficiency</h2>
-
-                <p>Anyone can wield a weapon, but you must have proficiency with it to add your Proficiency Bonus to an
-                    attack roll you make with it. A player character’s features can provide weapon proficiencies. A
-                    monster is proficient with any weapon in its stat block.</p>
 
                 <hr>
+                <div class="tb">
+                    <div class="content">
+                        <h2>Dual Wielding</h2>
+                        <p>Holding two weapons of Moderate weight or less lets you Strike as a Free Action once per
+                            turn.</p>
+                    </div>
+                </div>
+                <h3>Improvised Weapons</h3>
 
-                <h2>Making a Weapon Attack</h2>
+                <p>Ordinary objects, ranged weapons being used as melee weapons, or weapons not meant to be thrown are
+                    improvised weaponry. An improvised weapon deals 1d4 of an apropriate damage type and has a range of
+                    4m when thrown.
+                </p>
 
-                <p>To make a weapon attack, choose a target within the weapon's range and make an attack roll.</p>
 
-                <p><strong>Attack Roll = d20 + Physical Modifier + Proficiency Bonus</strong></p>
-
-                <p>If the result equals or exceeds the target's Armor Class, the attack hits.</p>
-
-                <p>On a hit, roll the weapon's damage die and apply any additional modifiers or effects.</p>
-
-                <p>Unless a rule states otherwise, melee weapons use your Strength modifier and ranged weapons use your
-                    Dexterity modifier.</p>
-
-                <p>Some weapons possess the Finesse property, allowing either Strength or Dexterity to be used.</p>
 
                 <hr>
 
-                <h2>Improvised Weapons</h2>
+                <h3>Unarmed Combat</h3>
 
-                <p>An improvised weapon is an object wielded as a makeshift weapon, such as broken glass, a table leg,
-                    or a frying pan. A Simple or Martial weapon also counts as an improvised weapon if it’s wielded in a
-                    way contrary to its design; if you use a Ranged weapon to make a melee attack or throw a Melee
-                    weapon that lacks the <a
-                        href="https://www.dndbeyond.com/sources/dnd/free-rules/equipment#Thrown">Thrown</a> property,
-                    the weapon counts as an improvised weapon. An improvised weapon follows the rules below.</p>
+                <p>When Striking with your fists, legs, or other body part you are using the Unarmed weapon in the
+                    weapon list. Everyone has Training in Unarmed combat, and when doing so you choose one of the
+                    options to hit the target with.</p>
 
-                <p><strong><em>Proficiency.</em></strong> Don’t add your Proficiency Bonus to attack rolls with an
-                    improvised weapon.</p>
+                <p><strong>Damage.</strong> The target takes 1d2+MIG Blunt damage.</p>
 
-                <p><strong><em>Damage.</em></strong> On a hit, the weapon deals 1d4 damage of a type the DM thinks is
-                    appropriate for the object.</p>
+                <p><strong>Grapple.</strong> The target makes a Phys DT Might or Finesse Save
+                    (it chooses which) to avoid being Grappled. You can only Grapple if the target isn't two sizes
+                    larger than you and you have a free hand.</p>
 
-                <p><strong><em>Range.</em></strong> If you throw the weapon, it has a normal range of 20 feet and a long
-                    range of 60 feet.</p>
-
-                <p><strong><em>Weapon Equivalents.</em></strong> If an improvised weapon resembles a Simple or Martial
-                    weapon, the DM may say it functions as that weapon and uses that weapon’s rules. For example, the DM
-                    could treat a table leg as a Club.</p>
+                <p><strong>Shove.</strong> The target makes a Phys DT Might or Finesse Save
+                    (it chooses which). If it fails you can either Push it 2m or force it Prone. You can only Shove if
+                    the target isn't two sizes larger than you and you have a free hand.</p>
 
                 <hr>
 
-                <h2>Unarmed Strikes</h2>
+                <h1 id="armor">Armor</h1>
+                <div class="tb">
+                    <div class="content">
+                        <h4>Properties</h4>
 
-                <p>Instead of using a weapon to make a melee attack, you can use a punch, kick, headbutt, or similar
-                    forceful blow. In game terms, this is an Unarmed Strike - a melee attack that involves you using
-                    your body to damage, grapple, or shove a target within 5 feet of you.</p>
+                        <p><strong>Finesse:</strong> If you have 3 or more Finesse, you.
+                        </p>
+                        <p><strong>Heavy:</strong> Wearing this armor
+                            with less than 3 Might means you are Impared.
+                        </p>
 
-                <p>Whenever you use your Unarmed Strike, choose one of the following options for its effect.</p>
 
-                <p><strong><em>Damage.</em></strong> You make an attack roll against the target. Your bonus to the roll
-                    equals your Strength modifier plus your Proficiency Bonus. On a hit, the target takes Bludgeoning
-                    damage equal to 1 plus your Strength modifier.</p>
+                        <p><strong>Noisy:</strong> You have Woe on Checks to remain silent when moving.</p>
 
-                <p><strong><em>Grapple.</em></strong> The target must succeed on a Strength or Dexterity saving throw
-                    (it chooses which), or it has the Grappled condition. The DC for the saving throw and any escape
-                    attempts equals 8 plus your Strength modifier and Proficiency Bonus. This grapple is possible only
-                    if the target is no more than one size larger than you and if you have a hand free to grab it.</p>
-
-                <p><strong><em>Shove.</em></strong> The target must succeed on a Strength or Dexterity saving throw (it
-                    chooses which), or you either push it 5 feet away or cause it to have the Prone condition. The
-                    DC for the saving throw equals 8 plus your Strength modifier and Proficiency Bonus. This shove is
-                    possible only if the target is no more than one size larger than you.</p>
-
-                <hr>
-
-                <h2>Armor</h2>
-
-                <p>The Armor table lists the game’s main armor. The table includes the cost and weight of armor, as well
-                    as the following details:</p>
-
-                <p><strong>Category.</strong> Every type of armor falls into a category: Light, Medium, or Heavy. The
-                    category determines how long it takes to don or doff the armor (as shown in the table).</p>
-
-                <p><strong>Armor Class (AC).</strong> The table’s Armor Class column tells you what your base AC is when
-                    you wear a type of armor. For example, if you wear Leather Armor, your base AC is 11 plus your
-                    Dexterity modifier, whereas your AC is 16 in Chain Mail.</p>
-
-                <p><strong>Strength.</strong> If the table shows a Strength score in the Strength column for an armor
-                    type, that armor reduces the wearer’s speed by 10 feet unless the wearer has a Strength score equal
-                    to or higher than the listed score.</p>
-
-                <p><strong>Stealth.</strong> If the table shows "Disadvantage" in the Stealth column for an armor type,
-                    the wearer has Disadvantage on Dexterity (Stealth) checks.</p>
-
-                <h3>Light Armor (1 Minute to Don or Doff)</h3>
-
-                <div class="table-scroll">
-                    <table class="styled-table">
-                        <thead>
-                            <tr>
-                                <th>Armor</th>
-                                <th>Armor Class (AC)</th>
-                                <th>Strength</th>
-                                <th>Stealth</th>
-                                <th>Weight</th>
-                                <th>Cost</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Padded Armor</td>
-                                <td>11 + Dex modifier</td>
-                                <td>-</td>
-                                <td>Disadvantage</td>
-                                <td>8 lb.</td>
-                                <td>5 GP</td>
-                            </tr>
-                            <tr>
-                                <td>Leather Armor</td>
-                                <td>11 + Dex modifier</td>
-                                <td>-</td>
-                                <td>-</td>
-                                <td>10 lb.</td>
-                                <td>10 GP</td>
-                            </tr>
-                            <tr>
-                                <td>Studded Leather Armor</td>
-                                <td>12 + Dex modifier</td>
-                                <td>-</td>
-                                <td>-</td>
-                                <td>13 lb.</td>
-                                <td>45 GP</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                    </div>
                 </div>
 
-                <h3>Medium Armor (5 Minutes to Don and 1 Minute to Doff)</h3>
+                <p><strong>Defense (PD).</strong> All players start with 6 PD, wearing armor allows you to increase some
+                    of your
+                    PD. The Bonus PD each armor provides also has a degree, this means you add the bonus only to that
+                    degree of your PD.</p>
+                <p>For example if your base PD is 6, enemies normally have to roll twice your PD or 12 to inflict
+                    Moderate damage to you, if you wear a brigandine they must roll atleast a 14 to deal Moderate
+                    damage.</p>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <h3>Shields</h3>
+                <p>Wielding a shield in you hand allows you to take the Defend Move as 1 Action.</p>
+                <p>All armor has a weight impact of Major unless worn, though wearing a piece of armor</p>
+                <p>
+                <h4>Light Armor</h4>
+                <p class="hide">Light armor provides +1 to your Base PD, </p>
+                <div class="ts">
+                    <table class="tt">
                         <thead>
                             <tr>
                                 <th>Armor</th>
-                                <th>Armor Class (AC)</th>
-                                <th>Strength</th>
-                                <th>Stealth</th>
-                                <th>Weight</th>
+                                <th>Bonus PD</th>
+                                <th>Properties</th>
                                 <th>Cost</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Hide Armor</td>
-                                <td>12 + Dex modifier (max 2)</td>
+                                <td>Padded Jack</td>
+                                <td>+1 Major PD</td>
                                 <td>-</td>
+                                <td>5g</td>
+                            </tr>
+                            <tr>
+                                <td>Leather Gambeson</td>
+                                <td>+1 Moderate PD</td>
                                 <td>-</td>
-                                <td>12 lb.</td>
-                                <td>10 GP</td>
+                                <td>10g</td>
                             </tr>
                             <tr>
                                 <td>Chain Shirt</td>
-                                <td>13 + Dex modifier (max 2)</td>
-                                <td>-</td>
-                                <td>-</td>
-                                <td>20 lb.</td>
-                                <td>50 GP</td>
-                            </tr>
-                            <tr>
-                                <td>Scale Mail</td>
-                                <td>14 + Dex modifier (max 2)</td>
-                                <td>-</td>
-                                <td>Disadvantage</td>
-                                <td>45 lb.</td>
-                                <td>50 GP</td>
-                            </tr>
-                            <tr>
-                                <td>Breastplate</td>
-                                <td>14 + Dex modifier (max 2)</td>
-                                <td>-</td>
-                                <td>-</td>
-                                <td>20 lb.</td>
-                                <td>400 GP</td>
-                            </tr>
-                            <tr>
-                                <td>Half Plate Armor</td>
-                                <td>15 + Dex modifier (max 2)</td>
-                                <td>-</td>
-                                <td>Disadvantage</td>
-                                <td>40 lb.</td>
-                                <td>750 GP</td>
+                                <td>+1 Minor PD</td>
+                                <td>Noisy</td>
+                                <td>45g</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
-                <h3>Heavy Armor (10 Minutes to Don and 5 Minutes to Doff)</h3>
-
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <h4>Medium Armor</h4>
+                <p class="hide">Medium armor provides +4 to your Base PD, but you can't add more than 2 to your PD from
+                    Finesse.</p>
+                <div class="ts">
+                    <table class="tt">
                         <thead>
                             <tr>
                                 <th>Armor</th>
-                                <th>Armor Class (AC)</th>
-                                <th>Strength</th>
-                                <th>Stealth</th>
-                                <th>Weight</th>
+                                <th>Bonus PD</th>
+                                <th>Properties</th>
                                 <th>Cost</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Ring Mail</td>
-                                <td>14</td>
+                                <td>Chain Jack</td>
+                                <td>+2 Major PD</td>
+                                <td>Noisy</td>
+                                <td>45g</td>
+                            </tr>
+                            <tr>
+                                <td>Brigandine</td>
+                                <td>+2 Moderate PD</td>
                                 <td>-</td>
-                                <td>Disadvantage</td>
-                                <td>40 lb.</td>
-                                <td>30 GP</td>
+                                <td>70g</td>
                             </tr>
                             <tr>
-                                <td>Chain Mail</td>
-                                <td>16</td>
-                                <td>Str 1</td>
-                                <td>Disadvantage</td>
-                                <td>55 lb.</td>
-                                <td>75 GP</td>
-                            </tr>
-                            <tr>
-                                <td>Splint Armor</td>
-                                <td>17</td>
-                                <td>Str 2</td>
-                                <td>Disadvantage</td>
-                                <td>60 lb.</td>
-                                <td>200 GP</td>
-                            </tr>
-                            <tr>
-                                <td>Plate Armor</td>
-                                <td>18</td>
-                                <td>Str 2</td>
-                                <td>Disadvantage</td>
-                                <td>65 lb.</td>
-                                <td>1,500 GP</td>
+                                <td>Cuirass</td>
+                                <td>+2 Minor PD</td>
+                                <td>-</td>
+                                <td>100g</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
-
-                <h3>Shield</h3>
-
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <h4>Heavy Armor</h4>
+                <p class="hide">Heavy armor provides +7 to your Base PD, but you don't add your Finesse Trait. </p>
+                <div class="ts">
+                    <table class="tt">
                         <thead>
                             <tr>
                                 <th>Armor</th>
-                                <th>Armor Class (AC)</th>
-                                <th>Strength</th>
-                                <th>Stealth</th>
-                                <th>Weight</th>
+                                <th>Bonus PD</th>
+                                <th>Properties</th>
                                 <th>Cost</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Shield</td>
-                                <td>+2/+4</td>
-                                <td>-</td>
-                                <td>-</td>
-                                <td>6 lb.</td>
-                                <td>10 GP</td>
+                                <td>Full Chain</td>
+                                <td>+3 Major PD</td>
+                                <td>Heavy</td>
+                                <td>100g</td>
+                            </tr>
+                            <tr>
+                                <td>Harness</td>
+                                <td>+3 Moderate PD</td>
+                                <td>Heavy, Noisy</td>
+                                <td>500g</td>
+                            </tr>
+                            <tr>
+                                <td>Full Plate</td>
+                                <td>+3 Minor PD</td>
+                                <td>Heavy</td>
+                                <td>1,100g</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
+            </div>
+        </div>
+    </figure>
 
-                <h3>Armor Training</h3>
+    <figure id="clothes">
+        <div class="text-frame">
+            <div class="content">
+                <h4>Packs &amp; Containers</h4>
+                <div class="ts">
+                    <table class="tt">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Cost</th>
+                                <th>Weight</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h4>Adventuring</h4>
+                <div class="ts">
+                    <table class="tt">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Cost</th>
+                                <th>Weight</th>
+                            </tr>
+                        </thead>
+                        <tbody>
 
-                <p>Anyone can don armor or hold a Shield, but only those with training can use them effectively, as
-                    explained below. A character’s class and other features determine the character’s armor training. A
-                    monster has training with any armor in its stat block.</p>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h4>Consumables</h4>
+                <p>All Consumables have a weight of Minor</p>
+                <p>A Potion can be dr.</p>
+                <p>Oils</p>
+                <div class="ts">
+                    <table class="tt">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Cost</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <thead>
+                            <tr>
+                                <th colspan="6">Potions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>Healing</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>Vigor</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                        <thead>
+                            <tr>
+                                <th colspan="6">Injections</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Healing</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>Vigor</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
 
-                <h4>Light, Medium, or Heavy Armor</h4>
+                        </tbody>
+                        <thead>
+                            <tr>
+                                <th colspan="6">Oils</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
 
-                <p>If you wear Light, Medium, or Heavy armor and lack training with it, you gain one point of exhaustion
-                    when you finish a turn with both actions used.</p>
+                        </tbody>
+                    </table>
+                </div>​
+                <div class="grid">
+                    <div class="tiny">
+                        <div>
+                            <p>Potion of Vigor</p>
+                            <hr>
+                            <note>
+                                Drinking this potion restores Stamina based on its potency:
+                            </note>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>1</td>
+                                    <td>50s</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>2</td>
+                                    <td>1g</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>3</td>
+                                    <td>2g</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <strong></strong>
+                            <hr>
+                            <note>
+                                Feature One
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <strong></strong>
+                            <hr>
+                            <note>
+                                Feature One
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <strong></strong>
+                            <hr>
+                            <note>
+                                Feature One
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <strong></strong>
+                            <hr>
+                            <note>
+                                Feature One
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <strong></strong>
+                            <hr>
+                            <note>
+                                Feature One
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <strong></strong>
+                            <hr>
+                            <note>
+                                Feature One
+                            </note>
+                        </div>
+                    </div>
+                </div>
+                <h4>Hygene &amp; Clothing</h4>
+                <div class="ts">
+                    <table class="tt">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Cost</th>
+                                <th>Weight</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Casual Wear</td>
+                                <td>30s</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Formal Wear</td>
+                                <td>1g 30s</td>
+                                <td>Mo.</td>
+                            </tr>
 
-                <h4>Shield</h4>
+                            <tr>
+                                <td>Blanket</td>
+                                <td>5s</td>
+                                <td>Ma.</td>
+                            </tr>
 
-                <p>You gain the Armor Class benefit of a Shield only if you have training with it. A shield gives +2 AC
-                    against melee attacks, and a +4 to AC against ranged attacks.</p>
+                            <tr>
+                                <td>Sewing kit</td>
+                                <td>1s</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Makeup kit</td>
+                                <td>60s</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Shaving kit</td>
+                                <td>60s</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Soap</td>
+                                <td>5c</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Mirror</td>
+                                <td>50s</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Perfume</td>
+                                <td>70s</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h4 id="rec">Recreation</h4>
+                <div class="ts">
+                    <table class="tt">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Cost</th>
+                                <th>Weight</th>
+                            </tr>
+                        </thead>
+                        <tbody>
 
+                            <tr>
+                                <td>Playing cards</td>
+                                <td>5s</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Tarot cards</td>
+                                <td>5s</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Dice set</td>
+                                <td>10s</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Game set</td>
+                                <td>10s</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <thead>
+                                <tr>
+                                    <th colspan="6">Instruments</th>
+                                </tr>
+                            </thead>
+                            <tr>
+                                <td>Accordian</td>
+                                <td>7g</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Bagpipes</td>
+                                <td>4g</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Drum</td>
+                                <td>40s</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Flute</td>
+                                <td>1g</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Lute</td>
+                                <td>2g</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Lyre</td>
+                                <td>2g</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Trumpet</td>
+                                <td>60s</td>
+                                <td>Ma.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        </div>
+    </figure>
+
+    <figure id="racelist">
+        <div class="text-frame">
+            <div class="content">
                 <h2>Tools</h2>
 
                 <p>A tool helps you make specialized ability checks, craft certain items, or both. A tool’s description
@@ -936,7 +1242,7 @@
                 <p>Artisan's Tools are each focused on crafting items and pursuing a trade. Each of these tools requires
                     a separate proficiency.</p>
 
-                <h2>Alchemist's Supplies (50 GP)</h2>
+                <h2>Alchemist's Supplies (50g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Intelligence</li>
@@ -945,7 +1251,7 @@
                     <li><strong>Craft:</strong> Acid, Alchemist's Fire, Component Pouch, Oil, Paper, Perfume</li>
                 </ul>
 
-                <h2>Brewer's Supplies (20 GP)</h2>
+                <h2>Brewer's Supplies (20g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Intelligence</li>
@@ -954,7 +1260,7 @@
                     <li><strong>Craft:</strong> Antitoxin</li>
                 </ul>
 
-                <h2>Calligrapher's Supplies (10 GP)</h2>
+                <h2>Calligrapher's Supplies (10g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Dexterity</li>
@@ -964,7 +1270,7 @@
                     <li><strong>Craft:</strong> Ink, Spell Scroll</li>
                 </ul>
 
-                <h2>Carpenter's Tools (8 GP)</h2>
+                <h2>Carpenter's Tools (8g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Strength</li>
@@ -974,7 +1280,7 @@
                         Ram, Torch</li>
                 </ul>
 
-                <h2>Cartographer's Tools (15 GP)</h2>
+                <h2>Cartographer's Tools (15g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Wisdom</li>
@@ -983,7 +1289,7 @@
                     <li><strong>Craft:</strong> Map</li>
                 </ul>
 
-                <h2>Cobbler's Tools (5 GP)</h2>
+                <h2>Cobbler's Tools (5g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Dexterity</li>
@@ -993,7 +1299,7 @@
                     <li><strong>Craft:</strong> Climber's Kit</li>
                 </ul>
 
-                <h2>Cook's Utensils (1 GP)</h2>
+                <h2>Cook's Utensils (1g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Wisdom</li>
@@ -1003,7 +1309,7 @@
                     <li><strong>Craft:</strong> Rations</li>
                 </ul>
 
-                <h2>Glassblower's Tools (30 GP)</h2>
+                <h2>Glassblower's Tools (30g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Intelligence</li>
@@ -1012,7 +1318,7 @@
                     <li><strong>Craft:</strong> Glass Bottle, Magnifying Glass, Spyglass, Vial</li>
                 </ul>
 
-                <h2>Jeweler's Tools (25 GP)</h2>
+                <h2>Jeweler's Tools (25g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Intelligence</li>
@@ -1021,7 +1327,7 @@
                     <li><strong>Craft:</strong> Arcane Focus, Holy Symbol</li>
                 </ul>
 
-                <h2>Leatherworker's Tools (5 GP)</h2>
+                <h2>Leatherworker's Tools (5g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Dexterity</li>
@@ -1031,7 +1337,7 @@
                         Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin</li>
                 </ul>
 
-                <h2>Mason's Tools (10 GP)</h2>
+                <h2>Mason's Tools (10g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Strength</li>
@@ -1040,7 +1346,7 @@
                     <li><strong>Craft:</strong> Block and Tackle</li>
                 </ul>
 
-                <h2>Painter's Supplies (10 GP)</h2>
+                <h2>Painter's Supplies (10g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Wisdom</li>
@@ -1049,7 +1355,7 @@
                     <li><strong>Craft:</strong> Druidic Focus, Holy Symbol</li>
                 </ul>
 
-                <h2>Potter's Tools (10 GP)</h2>
+                <h2>Potter's Tools (10g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Intelligence</li>
@@ -1058,7 +1364,7 @@
                     <li><strong>Craft:</strong> Jug, Lamp</li>
                 </ul>
 
-                <h2>Smith's Tools (20 GP)</h2>
+                <h2>Smith's Tools (20g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Strength</li>
@@ -1069,7 +1375,7 @@
                         Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets</li>
                 </ul>
 
-                <h2>Tinker's Tools (50 GP)</h2>
+                <h2>Tinker's Tools (50g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Dexterity</li>
@@ -1080,7 +1386,7 @@
                         Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox</li>
                 </ul>
 
-                <h2>Weaver's Tools (1 GP)</h2>
+                <h2>Weaver's Tools (1g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Dexterity</li>
@@ -1090,7 +1396,7 @@
                         Sack, String, Tent, Traveler's Clothes</li>
                 </ul>
 
-                <h2>Woodcarver's Tools (1 GP)</h2>
+                <h2>Woodcarver's Tools (1g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Dexterity</li>
@@ -1104,7 +1410,7 @@
 
                 <p>These tools support adventure and other pursuits.</p>
 
-                <h2>Disguise Kit (25 GP)</h2>
+                <h2>Disguise Kit (25g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Charisma</li>
@@ -1113,7 +1419,7 @@
                     <li><strong>Craft:</strong> Costume</li>
                 </ul>
 
-                <h2>Forgery Kit (15 GP)</h2>
+                <h2>Forgery Kit (15g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Dexterity</li>
@@ -1129,11 +1435,11 @@
                     <li><strong>Weight:</strong> -</li>
                     <li><strong>Utilize:</strong> Discern whether someone is cheating (DC 10), or win the game (DC 20)
                     </li>
-                    <li><strong>Variants:</strong> Dice (1 SP), Dragonchess (1 GP), Playing Cards (5 SP), Three-Dragon
-                        Ante (1 GP)</li>
+                    <li><strong>Variants:</strong> Dice (1s), Dragonchess (1g), Playing Cards (5s), Three-Dragon
+                        Ante (1g)</li>
                 </ul>
 
-                <h2>Herbalism Kit (5 GP)</h2>
+                <h2>Herbalism Kit (5g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Intelligence</li>
@@ -1148,12 +1454,12 @@
                     <li><strong>Ability:</strong> Charisma</li>
                     <li><strong>Weight:</strong> Varies</li>
                     <li><strong>Utilize:</strong> Play a known tune (DC 10), or improvise a song (DC 15)</li>
-                    <li><strong>Variants:</strong> Bagpipes (30 GP, 6 lb.), Drum (6 GP, 3 lb.), Dulcimer (25 GP, 10
-                        lb.), Flute (2 GP, 1 lb.), Horn (3 GP, 2 lb.), Lute (35 GP, 2 lb.), Lyre (30 GP, 2 lb.), Pan
-                        Flute (12 GP, 2 lb.), Shawm (2 GP, 1 lb.), Viol (30 GP, 1 lb.)</li>
+                    <li><strong>Variants:</strong> Bagpipes (30g, 6 lb.), Drum (6g, 3 lb.), Dulcimer (25g, 10
+                        lb.), Flute (2g, 1 lb.), Horn (3g, 2 lb.), Lute (35g, 2 lb.), Lyre (30g, 2 lb.), Pan
+                        Flute (12g, 2 lb.), Shawm (2g, 1 lb.), Viol (30g, 1 lb.)</li>
                 </ul>
 
-                <h2>Navigator's Tools (25 GP)</h2>
+                <h2>Navigator's Tools (25g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Wisdom</li>
@@ -1162,7 +1468,7 @@
                     </li>
                 </ul>
 
-                <h2>Poisoner's Kit (50 GP)</h2>
+                <h2>Poisoner's Kit (50g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Intelligence</li>
@@ -1171,14 +1477,14 @@
                     <li><strong>Craft:</strong> Basic Poison</li>
                 </ul>
 
-                <h2>Thieves' Tools (25 GP)</h2>
+                <h2>Thieves' Tools (25g)</h2>
 
                 <ul>
                     <li><strong>Ability:</strong> Dexterity</li>
                     <li><strong>Weight:</strong> 1 lb.</li>
                     <li><strong>Utilize:</strong> Pick a lock (DC 15), or disarm a trap (DC 15)</li>
                 </ul>
-                <h2>Acid (25 GP)</h2>
+                <h2>Acid (25g)</h2>
 
                 <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing a
                     vial of Acid.</p>
@@ -1186,7 +1492,7 @@
                 <p>Target one creature or object you can see within 20 feet of yourself. The target must succeed on a
                     Phys DC Dexterity saving throw or take <strong>2d6 Acid damage</strong>.</p>
 
-                <h2>Alchemist's Fire (50 GP)</h2>
+                <h2>Alchemist's Fire (50g)</h2>
 
                 <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing a
                     flask of Alchemist's Fire.</p>
@@ -1206,8 +1512,8 @@
 
                 <h2>Ammunition</h2>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <thead>
                             <tr>
                                 <th>Type</th>
@@ -1223,41 +1529,41 @@
                                 <td>20</td>
                                 <td>Quiver</td>
                                 <td>1 lb.</td>
-                                <td>1 GP</td>
+                                <td>1g</td>
                             </tr>
                             <tr>
                                 <td>Bolts</td>
                                 <td>20</td>
                                 <td>Case</td>
                                 <td>1½ lb.</td>
-                                <td>1 GP</td>
+                                <td>1g</td>
                             </tr>
                             <tr>
                                 <td>Bullets, Firearm</td>
                                 <td>10</td>
                                 <td>Pouch</td>
                                 <td>2 lb.</td>
-                                <td>3 GP</td>
+                                <td>3g</td>
                             </tr>
                             <tr>
                                 <td>Bullets, Sling</td>
                                 <td>20</td>
                                 <td>Pouch</td>
                                 <td>1½ lb.</td>
-                                <td>4 CP</td>
+                                <td>4c</td>
                             </tr>
                             <tr>
                                 <td>Needles</td>
                                 <td>50</td>
                                 <td>Pouch</td>
                                 <td>1 lb.</td>
-                                <td>1 GP</td>
+                                <td>1g</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
-                <h2>Antitoxin (50 GP)</h2>
+                <h2>Antitoxin (50g)</h2>
 
                 <p>As an <strong>Action</strong>, you can drink a vial of Antitoxin to gain Advantage on saving throws
                     to avoid or end the <strong>Poisoned</strong> condition for <strong>1 hour</strong>.</p>
@@ -1271,8 +1577,8 @@
 
                 <h2>Arcane Focuses</h2>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <thead>
                             <tr>
                                 <th>Focus</th>
@@ -1284,52 +1590,52 @@
                             <tr>
                                 <td>Crystal</td>
                                 <td>1 lb.</td>
-                                <td>10 GP</td>
+                                <td>10g</td>
                             </tr>
                             <tr>
                                 <td>Orb</td>
                                 <td>3 lb.</td>
-                                <td>20 GP</td>
+                                <td>20g</td>
                             </tr>
                             <tr>
                                 <td>Rod</td>
                                 <td>2 lb.</td>
-                                <td>10 GP</td>
+                                <td>10g</td>
                             </tr>
                             <tr>
                                 <td>Staff (also a Quarterstaff)</td>
                                 <td>4 lb.</td>
-                                <td>5 GP</td>
+                                <td>5g</td>
                             </tr>
                             <tr>
                                 <td>Wand</td>
                                 <td>1 lb.</td>
-                                <td>10 GP</td>
+                                <td>10g</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
-                <h2>Backpack (2 GP)</h2>
+                <h2>Backpack (2g)</h2>
 
                 <p>A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag.</p>
 
-                <h2>Ball Bearings (1 GP)</h2>
+                <h2>Ball Bearings (1g)</h2>
 
                 <p>As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level,
                     10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time
                     on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10
                     minutes to recover the Ball Bearings.</p>
 
-                <h2>Barrel (2 GP)</h2>
+                <h2>Barrel (2g)</h2>
 
                 <p>A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.</p>
 
-                <h2>Basket (4 SP)</h2>
+                <h2>Basket (4s)</h2>
 
                 <p>A Basket holds up to <strong>40 pounds</strong> within <strong>2 cubic feet</strong>.</p>
 
-                <h2>Bedroll (1 GP)</h2>
+                <h2>Bedroll (1g)</h2>
 
                 <p>A Bedroll sleeps one Small or Medium creature.</p>
 
@@ -1337,21 +1643,21 @@
                     <em>Dungeon Master's Guide</em>).
                 </p>
 
-                <h2>Bell (1 GP)</h2>
+                <h2>Bell (1g)</h2>
 
                 <p>When rung as a <strong>Utilize</strong> action, a Bell produces a sound that can be heard up to 60
                     feet away.</p>
 
-                <h2>Blanket (5 SP)</h2>
+                <h2>Blanket (5s)</h2>
 
                 <p>While wrapped in a Blanket, you have Advantage on saving throws against extreme cold.</p>
 
-                <h2>Block and Tackle (1 GP)</h2>
+                <h2>Block and Tackle (1g)</h2>
 
                 <p>A Block and Tackle allows you to hoist up to <strong>four times the weight</strong> you can normally
                     lift.</p>
 
-                <h2>Book (25 GP)</h2>
+                <h2>Book (25g)</h2>
 
                 <p>A Book contains fiction or nonfiction.</p>
 
@@ -1359,15 +1665,15 @@
                     Intelligence (<strong>Arcana, History, Nature, or Religion</strong>) checks you make about that
                     topic.</p>
 
-                <h2>Bottle, Glass (2 GP)</h2>
+                <h2>Bottle, Glass (2g)</h2>
 
                 <p>A Glass Bottle holds up to <strong>1½ pints</strong>.</p>
 
-                <h2>Bucket (5 CP)</h2>
+                <h2>Bucket (5c)</h2>
 
                 <p>A Bucket holds up to <strong>half a cubic foot</strong> of contents.</p>
 
-                <h2>Burglar's Pack (16 GP)</h2>
+                <h2>Burglar's Pack (16g)</h2>
 
                 <p>A Burglar's Pack contains:</p>
 
@@ -1385,7 +1691,7 @@
                     <li>Waterskin</li>
                 </ul>
 
-                <h2>Caltrops (1 GP)</h2>
+                <h2>Caltrops (1g)</h2>
 
                 <p>As a <strong>Utilize</strong> action, you can spread Caltrops from their bag to cover a
                     <strong>5-foot-square area</strong> within 5 feet of yourself.
@@ -1401,7 +1707,7 @@
 
                 <p>It takes <strong>10 minutes</strong> to recover the Caltrops.</p>
 
-                <h2>Candle (1 CP)</h2>
+                <h2>Candle (1c)</h2>
 
                 <p>For <strong>1 hour</strong>, a lit Candle sheds:</p>
 
@@ -1410,11 +1716,11 @@
                     <li><strong>Dim Light:</strong> Additional 5 feet</li>
                 </ul>
 
-                <h2>Case, Crossbow Bolt (1 GP)</h2>
+                <h2>Case, Crossbow Bolt (1g)</h2>
 
                 <p>A Crossbow Bolt Case holds up to <strong>20 Bolts</strong>.</p>
 
-                <h2>Case, Map or Scroll (1 GP)</h2>
+                <h2>Case, Map or Scroll (1g)</h2>
 
                 <p>A Map or Scroll Case holds up to:</p>
 
@@ -1423,7 +1729,7 @@
                     <li>5 sheets of parchment</li>
                 </ul>
 
-                <h2>Chain (5 GP)</h2>
+                <h2>Chain (5g)</h2>
 
                 <p>As a <strong>Utilize</strong> action, you can wrap a Chain around an unwilling creature within 5 feet
                     of yourself that has the <strong>Grappled</strong>, <strong>Incapacitated</strong>, or
@@ -1439,11 +1745,11 @@
                     <li><strong>Burst Chain:</strong> DC 25 Strength (Athletics) check</li>
                 </ul>
 
-                <h2>Chest (5 GP)</h2>
+                <h2>Chest (5g)</h2>
 
                 <p>A Chest holds up to <strong>12 cubic feet</strong> of contents.</p>
 
-                <h2>Climber's Kit (25 GP)</h2>
+                <h2>Climber's Kit (25g)</h2>
 
                 <p>A Climber's Kit includes boot tips, gloves, pitons, and a harness.</p>
 
@@ -1456,32 +1762,32 @@
                     <li>You can't move more than 25 feet away without undoing the anchor as an Action.</li>
                 </ul>
 
-                <h2>Clothes, Fine (15 GP)</h2>
+                <h2>Clothes, Fine (15g)</h2>
 
                 <p>Fine Clothes are made of expensive fabrics and adorned with expertly crafted details.</p>
 
                 <p>Some events and locations admit only people wearing these clothes.</p>
 
-                <h2>Clothes, Traveler's (2 GP)</h2>
+                <h2>Clothes, Traveler's (2g)</h2>
 
                 <p>Traveler's Clothes are resilient garments designed for travel in various environments.</p>
 
-                <h2>Component Pouch (25 GP)</h2>
+                <h2>Component Pouch (25g)</h2>
 
                 <p>A Component Pouch is watertight and filled with compartments that hold all the free Material
                     components of your spells.</p>
 
-                <h2>Costume (5 GP)</h2>
+                <h2>Costume (5g)</h2>
 
                 <p>While wearing a Costume, you have Advantage on any ability check you make to impersonate the person
                     or type of person it represents.</p>
 
-                <h2>Crowbar (2 GP)</h2>
+                <h2>Crowbar (2g)</h2>
 
                 <p>Using a Crowbar gives you Advantage on Strength checks where the Crowbar's leverage can be applied.
                 </p>
 
-                <h2>Diplomat's Pack (39 GP)</h2>
+                <h2>Diplomat's Pack (39g)</h2>
 
                 <p>A Diplomat's Pack contains:</p>
 
@@ -1508,8 +1814,8 @@
 
                 <h2>Druidic Focuses</h2>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <thead>
                             <tr>
                                 <th>Focus</th>
@@ -1521,23 +1827,23 @@
                             <tr>
                                 <td>Sprig of mistletoe</td>
                                 <td>-</td>
-                                <td>1 GP</td>
+                                <td>1g</td>
                             </tr>
                             <tr>
                                 <td>Wooden staff (also a Quarterstaff)</td>
                                 <td>4 lb.</td>
-                                <td>5 GP</td>
+                                <td>5g</td>
                             </tr>
                             <tr>
                                 <td>Yew wand</td>
                                 <td>1 lb.</td>
-                                <td>10 GP</td>
+                                <td>10g</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
-                <h2>Dungeoneer's Pack (12 GP)</h2>
+                <h2>Dungeoneer's Pack (12g)</h2>
 
                 <p>A Dungeoneer's Pack contains:</p>
 
@@ -1554,7 +1860,7 @@
                 </ul>
 
 
-                <h2>Entertainer's Pack (40 GP)</h2>
+                <h2>Entertainer's Pack (40g)</h2>
 
                 <p>A Entertainer's Pack contains:</p>
 
@@ -1571,7 +1877,7 @@
                     <li>Waterskin</li>
                 </ul>
 
-                <h2>Explorer's Pack (10 GP)</h2>
+                <h2>Explorer's Pack (10g)</h2>
 
                 <p>An Explorer's Pack contains:</p>
 
@@ -1586,11 +1892,11 @@
                     <li>Waterskin</li>
                 </ul>
 
-                <h2>Flask (2 CP)</h2>
+                <h2>Flask (2c)</h2>
 
                 <p>A Flask holds up to <strong>1 pint</strong>.</p>
 
-                <h2>Grappling Hook (2 GP)</h2>
+                <h2>Grappling Hook (2g)</h2>
 
                 <p>As a <strong>Utilize</strong> action, you can throw the Grappling Hook at a railing, ledge, or
                     another catch within 50 feet of yourself.</p>
@@ -1599,7 +1905,7 @@
 
                 <p>If you tied a Rope to the hook, you can then climb it.</p>
 
-                <h2>Healer's Kit (5 SP)</h2>
+                <h2>Healer's Kit (5s)</h2>
 
                 <p>As 2 actions, expend the and make a DC 10 Wisdom (Medicine) check on a creature within 5 feet. On a
                     success, the target regains <strong>1d4 + your Medicine skill bonus</strong> hit points. If you
@@ -1618,8 +1924,8 @@
 
                 <h2>Holy Symbols</h2>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <tr>
                             <th>Symbol</th>
                             <th>Weight</th>
@@ -1628,22 +1934,22 @@
                         <tr>
                             <td>Amulet (worn or held)</td>
                             <td>1 lb.</td>
-                            <td>5 GP</td>
+                            <td>5g</td>
                         </tr>
                         <tr>
                             <td>Emblem (borne on fabric or a Shield)</td>
                             <td>-</td>
-                            <td>5 GP</td>
+                            <td>5g</td>
                         </tr>
                         <tr>
                             <td>Reliquary (held)</td>
                             <td>2 lb.</td>
-                            <td>5 GP</td>
+                            <td>5g</td>
                         </tr>
                     </table>
                 </div>
 
-                <h2>Holy Water (25 GP)</h2>
+                <h2>Holy Water (25g)</h2>
 
                 <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing a
                     flask of Holy Water.</p>
@@ -1654,7 +1960,7 @@
                         Proficiency Bonus</strong>) or take <strong>2d8 Radiant damage</strong> if it is a Fiend or an
                     Undead.</p>
 
-                <h2>Hunting Trap (5 GP)</h2>
+                <h2>Hunting Trap (5g)</h2>
 
                 <p>As a <strong>Utilize</strong> action, you can set a Hunting Trap.</p>
 
@@ -1673,26 +1979,26 @@
 
                 <p>Each failed check deals <strong>1 Piercing damage</strong> to the trapped creature.</p>
 
-                <h2>Ink (10 GP)</h2>
+                <h2>Ink (10g)</h2>
 
                 <p>Ink comes in a <strong>1-ounce bottle</strong>, providing enough ink to write about <strong>500
                         pages</strong>.</p>
 
-                <h2>Ink Pen (2 CP)</h2>
+                <h2>Ink Pen (2c)</h2>
 
                 <p>Using Ink, an Ink Pen is used to write or draw.</p>
 
-                <h2>Jug (2 CP)</h2>
+                <h2>Jug (2c)</h2>
 
                 <p>A Jug holds up to <strong>1 gallon</strong>.</p>
 
-                <h2>Ladder (1 SP)</h2>
+                <h2>Ladder (1s)</h2>
 
                 <p>A Ladder is <strong>10 feet tall</strong>.</p>
 
                 <p>You must climb to move up or down it.</p>
 
-                <h2>Lamp (5 SP)</h2>
+                <h2>Lamp (5s)</h2>
 
                 <p>A Lamp burns Oil as fuel and casts:</p>
 
@@ -1701,7 +2007,7 @@
                     <li><strong>Dim Light:</strong> Additional 30 feet</li>
                 </ul>
 
-                <h2>Lantern, Bullseye (10 GP)</h2>
+                <h2>Lantern, Bullseye (10g)</h2>
 
                 <p>A Bullseye Lantern burns Oil as fuel and casts:</p>
 
@@ -1710,7 +2016,7 @@
                     <li><strong>Dim Light:</strong> Additional 60 feet</li>
                 </ul>
 
-                <h2>Lantern, Hooded (5 GP)</h2>
+                <h2>Lantern, Hooded (5g)</h2>
 
                 <p>A Hooded Lantern burns Oil as fuel and casts:</p>
 
@@ -1722,14 +2028,14 @@
                 <p>As an Action, you can lower the hood to reduce the light to Dim Light in a 5-foot radius, or raise it
                     again.</p>
 
-                <h2>Lock (10 GP)</h2>
+                <h2>Lock (10g)</h2>
 
                 <p>A Lock comes with a key.</p>
 
                 <p>Without the key, a creature can use Thieves' Tools to pick the lock with a successful <strong>DC 15
                         Dexterity (Sleight of Hand)</strong> check.</p>
 
-                <h2>Magnifying Glass (100 GP)</h2>
+                <h2>Magnifying Glass (100g)</h2>
 
                 <p>A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly
                     detailed item.</p>
@@ -1742,7 +2048,7 @@
                     <li>About 5 minutes</li>
                 </ul>
 
-                <h2>Manacles (2 GP)</h2>
+                <h2>Manacles (2g)</h2>
 
                 <p>As a <strong>Utilize</strong> action, you can use Manacles to bind an unwilling Small or Medium
                     creature within 5 feet of yourself that has the <strong>Grappled</strong>,
@@ -1764,12 +2070,12 @@
                 <p>Each set of Manacles comes with a key. Without the key, a creature can use Thieves' Tools to pick the
                     lock with a successful <strong>DC 15 Dexterity (Sleight of Hand)</strong> check.</p>
 
-                <h2>Map (1 GP)</h2>
+                <h2>Map (1g)</h2>
 
                 <p>If you consult an accurate Map, you gain a <strong>+5 bonus</strong> to Wisdom (Survival) checks made
                     to find your way in the represented location.</p>
 
-                <h2>Mirror (5 GP)</h2>
+                <h2>Mirror (5g)</h2>
 
                 <p>A handheld steel Mirror is useful for:</p>
 
@@ -1779,7 +2085,7 @@
                     <li>Reflecting light as a signal</li>
                 </ul>
 
-                <h2>Net (1 GP)</h2>
+                <h2>Net (1g)</h2>
 
                 <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing a
                     Net.</p>
@@ -1807,7 +2113,7 @@
                 <p>Destroying the Net frees the target and ends the effect.</p>
 
 
-                <h2>Oil (1 SP)</h2>
+                <h2>Oil (1s)</h2>
 
                 <p>You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.</p>
 
@@ -1842,22 +2148,22 @@
                     doesn't need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and
                     rekindle it until it has burned for a total of 6 hours.</p>
 
-                <h2>Paper (2 SP)</h2>
+                <h2>Paper (2s)</h2>
 
                 <p>One sheet of Paper can hold about <strong>250 handwritten words</strong>.</p>
 
-                <h2>Parchment (1 SP)</h2>
+                <h2>Parchment (1s)</h2>
 
                 <p>One sheet of Parchment can hold about <strong>250 handwritten words</strong>.</p>
 
-                <h2>Perfume (5 GP)</h2>
+                <h2>Perfume (5g)</h2>
 
                 <p>Perfume comes in a 4-ounce vial.</p>
 
                 <p>For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks
                     made to influence an <strong>Indifferent Humanoid</strong> within 5 feet of yourself.</p>
 
-                <h2>Poison, Basic (100 GP)</h2>
+                <h2>Poison, Basic (100g)</h2>
 
                 <p>As an Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of
                     ammunition.</p>
@@ -1869,7 +2175,7 @@
                 <p>Once applied, the poison retains potency for <strong>1 minute</strong> or until its damage is dealt,
                     whichever comes first.</p>
 
-                <h2>Pole (5 CP)</h2>
+                <h2>Pole (5c)</h2>
 
                 <p>A Pole is <strong>10 feet long</strong>.</p>
 
@@ -1877,11 +2183,11 @@
                     as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the
                     check.</p>
 
-                <h2>Pot, Iron (2 GP)</h2>
+                <h2>Pot, Iron (2g)</h2>
 
                 <p>An Iron Pot holds up to <strong>1 gallon</strong>.</p>
 
-                <h2>Potion of Healing (50 GP)</h2>
+                <h2>Potion of Healing (50g)</h2>
 
                 <p>This potion is a magic item.</p>
 
@@ -1890,11 +2196,11 @@
                 <p>The creature that drinks the magical red fluid in this vial regains <strong>2d4 + 2 Hit
                         Points</strong>.</p>
 
-                <h2>Pouch (5 SP)</h2>
+                <h2>Pouch (5s)</h2>
 
                 <p>A Pouch holds up to <strong>6 pounds</strong> within <strong>one-fifth of a cubic foot</strong>.</p>
 
-                <h2>Priest's Pack (33 GP)</h2>
+                <h2>Priest's Pack (33g)</h2>
 
                 <p>A Priest's Pack contains the following items:</p>
 
@@ -1908,11 +2214,11 @@
                     <li>Tinderbox</li>
                 </ul>
 
-                <h2>Quiver (1 GP)</h2>
+                <h2>Quiver (1g)</h2>
 
                 <p>A Quiver holds up to <strong>20 Arrows</strong>.</p>
 
-                <h2>Ram, Portable (4 GP)</h2>
+                <h2>Ram, Portable (4g)</h2>
 
                 <p>You can use a Portable Ram to break down doors.</p>
 
@@ -1920,7 +2226,7 @@
 
                 <p>One other character can help you use the ram, giving you Advantage on this check.</p>
 
-                <h2>Rations (5 SP)</h2>
+                <h2>Rations (5s)</h2>
 
                 <p>Rations consist of travel-ready food, including:</p>
 
@@ -1933,13 +2239,13 @@
 
                 <p>See <strong>"Malnutrition"</strong> in the rules glossary for the risks of not eating.</p>
 
-                <h2>Robe (1 GP)</h2>
+                <h2>Robe (1g)</h2>
 
                 <p>A Robe has vocational or ceremonial significance.</p>
 
                 <p>Some events and locations admit only people wearing a Robe bearing certain colors or symbols.</p>
 
-                <h2>Rope (1 GP)</h2>
+                <h2>Rope (1g)</h2>
 
                 <p>As a Utilize action, you can tie a knot with Rope if you succeed on a <strong>DC 10 Dexterity
                         (Sleight of Hand)</strong> check.</p>
@@ -1956,11 +2262,11 @@
                 <p>Escaping the Rope requires the creature to make a successful <strong>DC 15 Dexterity
                         (Acrobatics)</strong> check as an action.</p>
 
-                <h2>Sack (1 CP)</h2>
+                <h2>Sack (1c)</h2>
 
                 <p>A Sack holds up to <strong>30 pounds</strong> within <strong>1 cubic foot</strong>.</p>
 
-                <h2>Scholar's Pack (40 GP)</h2>
+                <h2>Scholar's Pack (40g)</h2>
 
                 <p>A Scholar's Pack contains the following items:</p>
 
@@ -1975,18 +2281,18 @@
                     <li>Tinderbox</li>
                 </ul>
 
-                <h2>Shovel (2 GP)</h2>
+                <h2>Shovel (2g)</h2>
 
                 <p>Working for 1 hour, you can use a Shovel to dig a hole that is <strong>5 feet on each side</strong>
                     in soil or similar material.</p>
 
-                <h2>Signal Whistle (5 CP)</h2>
+                <h2>Signal Whistle (5c)</h2>
 
                 <p>When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to <strong>600
                         feet away</strong>.</p>
 
 
-                <h2>Spell Scroll (Cantrip, 30 GP, Level 1, 50 GP)</h2>
+                <h2>Spell Scroll (Cantrip, 30g, Level 1, 50g)</h2>
 
                 <p>A Spell Scroll (Cantrip) or Spell Scroll (Level 1) is a magic item that bears the words of a cantrip
                     or level 1 spell, respectively, determined by the scroll's creator.</p>
@@ -2006,7 +2312,7 @@
 
                 <p>The scroll disintegrates when the casting is completed.</p>
 
-                <h2>Spikes, Iron (1 GP)</h2>
+                <h2>Spikes, Iron (1g)</h2>
 
                 <p>Iron Spikes come in bundles of ten.</p>
 
@@ -2021,22 +2327,22 @@
                     <li>Tie a Chain to the Spike</li>
                 </ul>
 
-                <h2>Spyglass (1,000 GP)</h2>
+                <h2>Spyglass (1,000g)</h2>
 
                 <p>A creature using a Spyglass has Advantage on Wisdom (Perception) checks on creatures and objects if
                     they are more than 30 feet away and less than 5 miles away.</p>
 
-                <h2>String (1 SP)</h2>
+                <h2>String (1s)</h2>
 
                 <p>String is <strong>10 feet long</strong>.</p>
 
                 <p>You can tie a knot in it as a Utilize action.</p>
 
-                <h2>Tent (2 GP)</h2>
+                <h2>Tent (2g)</h2>
 
                 <p>A Tent sleeps up to <strong>two Small or Medium creatures</strong>.</p>
 
-                <h2>Tinderbox (5 SP)</h2>
+                <h2>Tinderbox (5s)</h2>
 
                 <p>A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in
                     light oil) used to kindle a fire.</p>
@@ -2048,7 +2354,7 @@
                     <li>Lighting any other fire takes <strong>1 minute</strong>.</li>
                 </ul>
 
-                <h2>Torch (1 CP)</h2>
+                <h2>Torch (1c)</h2>
 
                 <p>A Torch burns for <strong>1 hour</strong>, casting:</p>
 
@@ -2062,11 +2368,11 @@
 
                 <p>On a hit, the target takes <strong>1 d4 Fire damage</strong>.</p>
 
-                <h2>Vial (1 GP)</h2>
+                <h2>Vial (1g)</h2>
 
                 <p>A Vial holds up to <strong>4 ounces</strong>.</p>
 
-                <h2>Waterskin (2 SP)</h2>
+                <h2>Waterskin (2s)</h2>
 
                 <p>A Waterskin holds up to <strong>4 pints</strong>.</p>
 
@@ -2116,8 +2422,8 @@
 
                 <h2>Mounts and Other Animals</h2>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <tr>
                             <th>Item</th>
                             <th>Carrying Capacity</th>
@@ -2126,50 +2432,50 @@
                         <tr>
                             <td>Camel</td>
                             <td>450 lb.</td>
-                            <td>50 GP</td>
+                            <td>50g</td>
                         </tr>
                         <tr>
                             <td>Elephant</td>
                             <td>1,320 lb.</td>
-                            <td>200 GP</td>
+                            <td>200g</td>
                         </tr>
                         <tr>
                             <td>Horse, Draft</td>
                             <td>540 lb.</td>
-                            <td>50 GP</td>
+                            <td>50g</td>
                         </tr>
                         <tr>
                             <td>Horse, Riding</td>
                             <td>480 lb.</td>
-                            <td>75 GP</td>
+                            <td>75g</td>
                         </tr>
                         <tr>
                             <td>Mastiff</td>
                             <td>195 lb.</td>
-                            <td>25 GP</td>
+                            <td>25g</td>
                         </tr>
                         <tr>
                             <td>Mule</td>
                             <td>420 lb.</td>
-                            <td>8 GP</td>
+                            <td>8g</td>
                         </tr>
                         <tr>
                             <td>Pony</td>
                             <td>225 lb.</td>
-                            <td>30 GP</td>
+                            <td>30g</td>
                         </tr>
                         <tr>
                             <td>Warhorse</td>
                             <td>540 lb.</td>
-                            <td>400 GP</td>
+                            <td>400g</td>
                         </tr>
                     </table>
                 </div>
 
                 <h2>Tack, Harness, and Drawn Vehicles</h2>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <tr>
                             <th>Item</th>
                             <th>Weight</th>
@@ -2178,52 +2484,52 @@
                         <tr>
                             <td>Carriage</td>
                             <td>600 lb.</td>
-                            <td>100 GP</td>
+                            <td>100g</td>
                         </tr>
                         <tr>
                             <td>Cart</td>
                             <td>200 lb.</td>
-                            <td>15 GP</td>
+                            <td>15g</td>
                         </tr>
                         <tr>
                             <td>Chariot</td>
                             <td>100 lb.</td>
-                            <td>250 GP</td>
+                            <td>250g</td>
                         </tr>
                         <tr>
                             <td>Feed (per day)</td>
                             <td>10 lb.</td>
-                            <td>5 CP</td>
+                            <td>5c</td>
                         </tr>
                         <tr>
                             <td>Saddle, Exotic</td>
                             <td>40 lb.</td>
-                            <td>60 GP</td>
+                            <td>60g</td>
                         </tr>
                         <tr>
                             <td>Saddle, Military</td>
                             <td>30 lb.</td>
-                            <td>20 GP</td>
+                            <td>20g</td>
                         </tr>
                         <tr>
                             <td>Saddle, Riding</td>
                             <td>25 lb.</td>
-                            <td>10 GP</td>
+                            <td>10g</td>
                         </tr>
                         <tr>
                             <td>Sled</td>
                             <td>300 lb.</td>
-                            <td>20 GP</td>
+                            <td>20g</td>
                         </tr>
                         <tr>
                             <td>Stabling (per day)</td>
                             <td>-</td>
-                            <td>5 SP</td>
+                            <td>5s</td>
                         </tr>
                         <tr>
                             <td>Wagon</td>
                             <td>400 lb.</td>
-                            <td>35 GP</td>
+                            <td>35g</td>
                         </tr>
                     </table>
                 </div>
@@ -2271,8 +2577,8 @@
                 <p>Typical passage costs:</p>
 
                 <ul>
-                    <li>Hammock: <strong>5 SP per day</strong></li>
-                    <li>Small private cabin: <strong>2 GP per day</strong></li>
+                    <li>Hammock: <strong>5s per day</strong></li>
+                    <li>Small private cabin: <strong>2g per day</strong></li>
                 </ul>
 
                 <p>Prices can vary from ship to ship.</p>
@@ -2289,7 +2595,7 @@
 
                 <ul>
                     <li><strong>Time:</strong> 1 day</li>
-                    <li><strong>Cost:</strong> 20 GP</li>
+                    <li><strong>Cost:</strong> 20g</li>
                 </ul>
 
                 <p>If repairs are made where supplies and skilled labor are abundant (such as a city shipyard), both the
@@ -2297,8 +2603,8 @@
 
                 <h2>Airborne and Waterborne Vehicles</h2>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <tr>
                             <th>Ship</th>
                             <th>Speed</th>
@@ -2319,7 +2625,7 @@
                             <td>13</td>
                             <td>300</td>
                             <td>-</td>
-                            <td>40,000 GP</td>
+                            <td>40,000g</td>
                         </tr>
                         <tr>
                             <td>Galley</td>
@@ -2330,7 +2636,7 @@
                             <td>15</td>
                             <td>500</td>
                             <td>20</td>
-                            <td>30,000 GP</td>
+                            <td>30,000g</td>
                         </tr>
                         <tr>
                             <td>Keelboat</td>
@@ -2341,7 +2647,7 @@
                             <td>15</td>
                             <td>100</td>
                             <td>10</td>
-                            <td>3,000 GP</td>
+                            <td>3,000g</td>
                         </tr>
                         <tr>
                             <td>Longship</td>
@@ -2352,7 +2658,7 @@
                             <td>15</td>
                             <td>300</td>
                             <td>15</td>
-                            <td>10,000 GP</td>
+                            <td>10,000g</td>
                         </tr>
                         <tr>
                             <td>Rowboat</td>
@@ -2363,7 +2669,7 @@
                             <td>11</td>
                             <td>50</td>
                             <td>-</td>
-                            <td>50 GP</td>
+                            <td>50g</td>
                         </tr>
                         <tr>
                             <td>Sailing Ship</td>
@@ -2374,7 +2680,7 @@
                             <td>15</td>
                             <td>300</td>
                             <td>15</td>
-                            <td>10,000 GP</td>
+                            <td>10,000g</td>
                         </tr>
                         <tr>
                             <td>Warship</td>
@@ -2385,7 +2691,7 @@
                             <td>15</td>
                             <td>500</td>
                             <td>20</td>
-                            <td>25,000 GP</td>
+                            <td>25,000g</td>
                         </tr>
                     </table>
                 </div>
@@ -2419,29 +2725,29 @@
 
                 <p>You're often exposed to natural dangers as a result of sleeping outside.</p>
 
-                <h3>Squalid (1 SP per Day)</h3>
+                <h3>Squalid (1s per Day)</h3>
 
                 <p>You spend the bare minimum for your necessities.</p>
 
                 <p>You might be exposed to unhealthy conditions and opportunistic criminals.</p>
 
-                <h3>Poor (2 SP per Day)</h3>
+                <h3>Poor (2s per Day)</h3>
 
                 <p>You spend frugally for your necessities.</p>
 
-                <h3>Modest (1 GP per Day)</h3>
+                <h3>Modest (1g per Day)</h3>
 
                 <p>You support yourself at an average level.</p>
 
-                <h3>Comfortable (2 GP per Day)</h3>
+                <h3>Comfortable (2g per Day)</h3>
 
                 <p>You spend modestly for your necessities and enjoy a few luxuries.</p>
 
-                <h3>Wealthy (4 GP per Day)</h3>
+                <h3>Wealthy (4g per Day)</h3>
 
                 <p>You're accustomed to the finer things in life and might have servants.</p>
 
-                <h3>Aristocratic (10 GP per Day)</h3>
+                <h3>Aristocratic (10g per Day)</h3>
 
                 <p>You pay for the best and might have a staff that supports your lifestyle.</p>
 
@@ -2453,79 +2759,79 @@
 
                 <p>Daily lodging and meals are already included in lifestyle expenses.</p>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <tr>
                             <th>Item</th>
                             <th>Cost</th>
                         </tr>
                         <tr>
                             <td>Ale (mug)</td>
-                            <td>4 CP</td>
+                            <td>4c</td>
                         </tr>
                         <tr>
                             <td>Bread (loaf)</td>
-                            <td>2 CP</td>
+                            <td>2c</td>
                         </tr>
                         <tr>
                             <td>Cheese (wedge)</td>
-                            <td>1 SP</td>
+                            <td>1s</td>
                         </tr>
                         <tr>
                             <td>Inn Stay, Squalid</td>
-                            <td>7 CP</td>
+                            <td>7c</td>
                         </tr>
                         <tr>
                             <td>Inn Stay, Poor</td>
-                            <td>1 SP</td>
+                            <td>1s</td>
                         </tr>
                         <tr>
                             <td>Inn Stay, Modest</td>
-                            <td>5 SP</td>
+                            <td>5s</td>
                         </tr>
                         <tr>
                             <td>Inn Stay, Comfortable</td>
-                            <td>8 SP</td>
+                            <td>8s</td>
                         </tr>
                         <tr>
                             <td>Inn Stay, Wealthy</td>
-                            <td>2 GP</td>
+                            <td>2g</td>
                         </tr>
                         <tr>
                             <td>Inn Stay, Aristocratic</td>
-                            <td>4 GP</td>
+                            <td>4g</td>
                         </tr>
                         <tr>
                             <td>Meal, Squalid</td>
-                            <td>1 CP</td>
+                            <td>1c</td>
                         </tr>
                         <tr>
                             <td>Meal, Poor</td>
-                            <td>2 CP</td>
+                            <td>2c</td>
                         </tr>
                         <tr>
                             <td>Meal, Modest</td>
-                            <td>1 SP</td>
+                            <td>1s</td>
                         </tr>
                         <tr>
                             <td>Meal, Comfortable</td>
-                            <td>2 SP</td>
+                            <td>2s</td>
                         </tr>
                         <tr>
                             <td>Meal, Wealthy</td>
-                            <td>3 SP</td>
+                            <td>3s</td>
                         </tr>
                         <tr>
                             <td>Meal, Aristocratic</td>
-                            <td>6 SP</td>
+                            <td>6s</td>
                         </tr>
                         <tr>
                             <td>Wine, Common (bottle)</td>
-                            <td>2 SP</td>
+                            <td>2s</td>
                         </tr>
                         <tr>
                             <td>Wine, Fine (bottle)</td>
-                            <td>10 GP</td>
+                            <td>10g</td>
                         </tr>
                     </table>
                 </div>
@@ -2535,27 +2841,27 @@
                 <p>Drivers or crew hired to conduct passengers to their destinations charge the following rates, plus
                     any tolls or additional expenses.</p>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <tr>
                             <th>Service</th>
                             <th>Cost</th>
                         </tr>
                         <tr>
                             <td>Coach ride between towns</td>
-                            <td>3 CP per mile</td>
+                            <td>3c per mile</td>
                         </tr>
                         <tr>
                             <td>Coach ride within a city</td>
-                            <td>1 CP per mile</td>
+                            <td>1c per mile</td>
                         </tr>
                         <tr>
                             <td>Road or gate toll</td>
-                            <td>1 CP</td>
+                            <td>1c</td>
                         </tr>
                         <tr>
                             <td>Ship's passage</td>
-                            <td>1 SP per mile</td>
+                            <td>1s per mile</td>
                         </tr>
                     </table>
                 </div>
@@ -2576,23 +2882,23 @@
                 <p>Untrained hirelings perform work requiring no special proficiencies, such as laborers and porters.
                 </p>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <tr>
                             <th>Service</th>
                             <th>Cost</th>
                         </tr>
                         <tr>
                             <td>Skilled hireling</td>
-                            <td>2 GP per day</td>
+                            <td>2g per day</td>
                         </tr>
                         <tr>
                             <td>Untrained hireling</td>
-                            <td>2 SP per day</td>
+                            <td>2s per day</td>
                         </tr>
                         <tr>
                             <td>Messenger</td>
-                            <td>2 CP per mile</td>
+                            <td>2c per mile</td>
                         </tr>
                     </table>
                 </div>
@@ -2608,8 +2914,8 @@
 
                 <h2>Spellcasting Services</h2>
 
-                <div class="table-scroll">
-                    <table class="styled-table">
+                <div class="ts">
+                    <table class="st">
                         <tr>
                             <th>Spell Level</th>
                             <th>Availability</th>
@@ -2618,37 +2924,37 @@
                         <tr>
                             <td>Cantrip</td>
                             <td>Village, town, or city</td>
-                            <td>30 GP</td>
+                            <td>30g</td>
                         </tr>
                         <tr>
                             <td>1st</td>
                             <td>Village, town, or city</td>
-                            <td>50 GP</td>
+                            <td>50g</td>
                         </tr>
                         <tr>
                             <td>2nd</td>
                             <td>Village, town, or city</td>
-                            <td>200 GP</td>
+                            <td>200g</td>
                         </tr>
                         <tr>
                             <td>3rd</td>
                             <td>Town or city only</td>
-                            <td>300 GP</td>
+                            <td>300g</td>
                         </tr>
                         <tr>
                             <td>4th-5th</td>
                             <td>Town or city only</td>
-                            <td>2,000 GP</td>
+                            <td>2,000g</td>
                         </tr>
                         <tr>
                             <td>6th-8th</td>
                             <td>City only</td>
-                            <td>20,000 GP</td>
+                            <td>20,000g</td>
                         </tr>
                         <tr>
                             <td>9th</td>
                             <td>City only</td>
-                            <td>100,000 GP</td>
+                            <td>100,000g</td>
                         </tr>
                     </table>
                 </div>

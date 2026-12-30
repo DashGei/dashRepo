@@ -386,7 +386,7 @@ a {
     border-radius: 5px;
     box-shadow: 0 3px 8px #030f16;
     text-align: start;
-        break-inside: avoid;
+    break-inside: avoid;
 }
 
 .st {
@@ -405,12 +405,6 @@ a {
 
 }
 
-.ts {
-    overflow-x: auto;
-    break-inside: avoid;
-    max-width: 100%;
-    box-shadow: 0 5px 10px #030f16;
-}
 
 .st tbody tr:nth-child(odd) {
     background-color: #072231;
@@ -423,6 +417,45 @@ a {
 
 .st tr.active-row {
     background-color: #114360;
+}
+
+
+
+
+.tt {
+    border-collapse: collapse;
+    font: Bookerly;
+    width: 100%;
+    max-width: 100%;
+    box-shadow: 0 5px 10px #030f16;
+    background-color: #073031;
+    color: #d1cfd7;
+    text-align: left;
+    font-size: 12px;
+
+
+}
+
+.tt tbody tr:nth-child(odd) {
+    background-image: linear-gradient(to right, #0e4044, #093332);
+}
+
+.tt td {
+    padding: 5px 13px;
+
+}
+
+.tt th {
+    padding: 5px 13px;
+    background-color: #041a1b;
+}
+
+
+.ts {
+    overflow-x: auto;
+    break-inside: avoid;
+    max-width: 100%;
+    box-shadow: 0 5px 10px #030f16;
 }
 
 button {
@@ -438,7 +471,7 @@ head {
 }
 
 .noj {
-    text-align:start;
+    text-align: start;
 }
 
 
@@ -761,13 +794,39 @@ select {
     text-decoration: none;
 }
 
-
-
 .card {
     background-color: #0c3a52ef;
     padding-top: 10px;
     padding: 10px;
-    width: 275px;
+    text-align: start;
+    width: 284px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px #030f16;
+    break-inside: avoid;
+    transition: transform 0.3s ease;
+}
+
+.tiny {
+    background-color: #0c4452ef;
+    padding: 3px;
+    padding-top: 0px;
+    text-align: start;
+    width: 158px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px #030f16;
+    break-inside: avoid;
+    transition: transform 0.3s ease;
+}
+
+.sr {
+    background-color: #0c3a52ef;
+    padding: 10px;
+    width: 447px;
+    height: fit-content;
     display: flex;
     flex-direction: column;
     border-radius: 5px;
@@ -780,7 +839,8 @@ select {
     background-color: #303021ef;
     padding-top: 10px;
     padding: 10px;
-    width: 275px;
+    text-align: start;
+    width: 284px;
     display: flex;
     flex-direction: column;
     border-radius: 5px;
@@ -793,7 +853,8 @@ select {
     background-color: #233e4def;
     padding-top: 10px;
     padding: 10px;
-    width: 275px;
+    text-align: start;
+    width: 284px;
     display: flex;
     flex-direction: column;
     border-radius: 5px;
@@ -806,7 +867,8 @@ select {
     background-color: #34283cef;
     padding-top: 10px;
     padding: 10px;
-    width: 275px;
+    text-align: start;
+    width: 284px;
     display: flex;
     flex-direction: column;
     border-radius: 5px;

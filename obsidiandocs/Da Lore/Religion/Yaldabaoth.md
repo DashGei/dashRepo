@@ -39,7 +39,7 @@ The denominations and sects of Yaldabaothian religion are split among the father
 
 ## Paternus
 
-Followers who beliefs fall under the classification of Paternus consider Yaldabaoth himself and by extension true chaos itself to be the ultimate 
+Followers who beliefs fall under the classification of Paternus consider Yaldabaoth himself and by extension true chaos itself to be virtuous.
 
 ## Lilith
 

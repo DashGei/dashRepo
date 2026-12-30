@@ -2,6 +2,26 @@
 
 ## Classes
 
+- [ ] Busker
+- [ ] Druid
+- [ ] Spellblade
+
+## Content
+
+- [ ] Rituals
+- [ ] Minor Perks
+- [ ] Moderate Perks
+
+## Major Perks
+
+- [ ]  Sorcerous 
+- [ ] Mystic
+- [ ] Martial
+
+
+
+## Classes
+
 
 
 

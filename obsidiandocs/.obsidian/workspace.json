@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Da Lore/Erl/Races/Eterves.md",
+                "file": "Dusk/Creatures/Threat Formula.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Eterves"
+              "title": "Threat Formula"
             }
           }
         ]
@@ -218,32 +221,33 @@
   },
   "active": "e7b648776975eef2",
   "lastOpenFiles": [
-    "Dusk/Layout.md",
-    "Da Lore/Erl/Races/Races.md",
-    "Da Lore/Erl/Races/Gnomes.md",
-    "Da Lore/Erl/Races/Gelague.md",
-    "Dusk/Archetypes/New/2 Rough Cut/The Paladin.md",
-    "PHB/Chapter 1, Introduction to Mordschlag.md",
-    "PHB/Excalidraw/Stat block test.md",
-    "PHB/Excalidraw/mordmap.md",
-    "Dusk/Health system.md",
-    "PHB/Chapter 8, Exploration, Party Progression, and Cohesion.md",
+    "Dusk/Creatures/Template.md",
+    "Dusk/Creatures/Types.md",
+    "Dusk/Creatures/Threat Formula.md",
+    "Dusk/Creatures/general ideas.md",
+    "Dusk/Equipment/Weapons and Armor.md",
+    "Dusk/Equipment/Inventory System.md",
+    "Dusk/Equipment/Equipment.md",
+    "Da Lore/Religion/Yaldabaoth.md",
+    "Da Lore/Religion/Draarig.md",
+    "Da Lore/Erl/Races/Stouts.md",
+    "Da Lore/Erl/Races/Reiecta.md",
+    "Dusk/Equipment/Damage Sets/Level 3 Simple, Level 2 Martial.md",
     "Da Lore/Erl/Races/Dwarves.md",
     "Da Lore/Erl/Races/Drakes.md",
-    "Da Lore/Erl/Races/Stouts.md",
-    "Da Lore/Erl/Races/Wathe.md",
-    "Da Lore/Erl/Races/Reiecta.md",
-    "Da Lore/Erl/Races/Orcs.md",
-    "Da Lore/Erl/Races/Humans.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Faithful.md",
+    "Layout.md",
+    "Untitled.base",
+    "Dusk/Creatures/Mortals/Arani/Arani Assassin.md",
+    "PHB/Character Races.md",
+    "Da Lore/Erl/Races/Races.md",
+    "PHB/Untitled 1.md",
+    "PHB/SRD.md",
+    "PHB/Equipment.md",
     "Da Lore/Erl/Races/Eterves.md",
-    "Da Lore/Erl/Races/Elves.md",
-    "Dusk/Resolution.md",
-    "Block test.md",
-    "Character Races.md",
     "DIGI.md",
-    "DIGIT 110.md",
-    "Equipment.md",
-    "Dusk/Spells.md",
+    "Block test.md",
+    "Da Lore/Erl/Races/Gnomes.md",
     "atlas-vtt/collections/Default/scenes/halltest.atlasmap",
     "atlas-vtt/collections/Default/tokens/token-1796686252959-j54dpd.json",
     "atlas-vtt/assets/thumbnails/Eurus_and_Whelk_Token__2__1796686252952_q6388e-b8bfe0cc.webp",
@@ -262,7 +266,6 @@
     "atlas-vtt/assets/Emile_Frelaux_1796683471371_0tv2uq.webp",
     "atlas-vtt/assets/thumbnails/Hable_Garren_1796683471363_fbdth5-099d439d.webp",
     "atlas-vtt/assets/Hable_Garren_1796683471363_fbdth5.webp",
-    "atlas-vtt/collections/Default/scenes/scene-1796662569930-6r8gnt.json",
-    "atlas-vtt/collections/Default/maps/map-1796662563738-q0zxkj.json"
+    "atlas-vtt/collections/Default/scenes/scene-1796662569930-6r8gnt.json"
   ]
 }

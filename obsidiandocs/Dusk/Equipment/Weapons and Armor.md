@@ -55,8 +55,6 @@
 A creature without Training in armor is Impared. A creature without training in a weapon has Woe on all Strikes.
 
 
-
-
 | Damage roll    | Minor  | Moderate | Major | Average HP lost |
 | -------------- | ------ | -------- | ----- | --------------- |
 | 1 (flat) + 5   | 100.0% | 0.0%     | 0.0%  | 1.00            |
