@@ -1,44 +1,56 @@
+# Spellcasting
 
-### Might (MIG)
+Magic allows you to shape the world through spells, each formed from a **Formula** and a **Delivery**. The formula determines what the spell does, while the delivery determines which creatures, objects, or areas it can affect. By spending Strain, you can increase a spell's damage or enhance its area.
 
-| Skill         | Description                                               | Example Bonus Die Descriptions                                                 |
-| ------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| **Athletics** | Climbing, swimming, jumping, running.                     | "I'm making sure I always have two points of contact while I scale this wall." |
-| **Brawn**     | Withstanding poor food/conditions, feats of raw strength. | "I lower my center of gravity and use my legs to lift the portcullis."         |
+### Casting a Spell
 
-### Agility (AGI)
+Casting a spell takes **2 Actions**, wherein you may spend up to 2 Strain on the damage and up to 3 Strain on delivery.
 
-| Skill          | Description                                        | Example Bonus Die Descriptions                                            |
-| -------------- | -------------------------------------------------- | ------------------------------------------------------------------------- |
-| **Acrobatics** | Balancing, tumbling, rolling, maintaining footing. | "I time my roll to match the ship's rocking so I don't stumble."          |
-| **Stealth**    | Moving silently, hiding, avoiding detection.       | "I step only on the edges of the floorboards where the wood won't creak." |
-| **Sleight**    | Pickpocketing, palming objects, fine manipulation. | "I cough loudly to cover the sound of the lock pick clicking."            |
-| **Reflex**     | Catching falling objects, reacting first.          | "I watch their shoulders to see when they'll move."                       |
+For each Strain you devote to damage, all targets of the spell take **2 dice** of the spell's damage. The size of these dice depend on what class your character is.
 
-### Instinct (INS)
+|Die|d6|d6|d6|d6|d4|d4|
+|---|---|---|---|---|---|---|
+|Class|Conduit|Druid|Faithful|Wizard|Paladin|Spellblade|
 
-| Skill         | Description                                                  | Example Bonus Die Descriptions                                             |
-| ------------- | ------------------------------------------------------------ | -------------------------------------------------------------------------- |
-| **Awareness** | Noticing details, hearing, sensing danger.                   | "I'm going to close my eyes to try and focus on  footsteps."               |
-| **Survival**  | Tracking, foraging, navigating wilderness, handling animals. | "I'm checking the mud and softer surfaces for footprints."                 |
-| **Insight**   | Reading people, detecting lies, sensing motives.             | "I'm watching their eyes to see if they shift away from me when speaking." |
+Spending Strain on the spell's delivery affects the area of the spell. Each delivery has an initial Strain cost, and then an additional cost if you choose to enhance it.
 
+|Delivery|Cost|Increase|
+|---|---|---|
+|Aura|1|+2 per 1m radius|
+|Cone|1|+1 per additional 1m length|
+|Imbue|1||
+|Line|1|+1 per 3m length|
+|Bolt|0|+1 per additional target|
+|Sphere|1|+ 1 per 1m radius|
+|Touch|0|+1 per additional target|
 
-### Presence (PRE)
+Base areas for each delivery:
 
-| Skill            | Description                                    | Example Bonus Die Descriptions                                                                       |
-| ---------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| **Persuasion**   | Convincing, negotiating, inspiring trust.      | "I stated I was with their organization and I'm wearing their crest, that gives me something right?" |
-| **Deception**    | Lying, bluffing, misdirecting.                 | "I open my palms towards them to show I have nothing to hide."                                       |
-| **Intimidation** | Coercing through physical presence or threats. | "I crack my knuckles and rest my hand on my axe hilt while staring them down."                       |
-| **Presentation** | Acting, singing, storytelling, distracting.    | "I raise my voice on the key line and let the silence hang."                                         |
+- **Aura** - A 2m-radius area centered on you. You can choose to be unaffected.
+- **Cone** - A 3-meter cone extending in front of you.
+- **Imbue** - Targets a weapon within 12m. A creature struck with the weapon becomes targeted by the spell, but the damage dice are one size smaller.
+- **Line** - A 1m-wide, 4m-long, 2m-tall area extending from you.
+- **Bolt** - Strike a creature within 12m who is the target.
+- **Sphere** - A 2m-radius sphere centered on a point you can see.
+- **Touch** - Targets yourself or a creature you can touch within 1m.
 
-### Acumen (ACU)
+### Areas and Targets
 
-| Skill             | Description                                                 | Example Bonus Die Descriptions                                                   |
-| ----------------- | ----------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| **Arcana**        | Knowledge of magic, spellcasting, identifying enchantments. | "I look back in my spell book to see if anything seems familiar."                |
-| **Investigation** | Searching, finding clues, piecing together information.     | "I check the desk drawer's underside for hidden compartments before opening it." |
-| **Lore**          | History, religion, nobility, geography, creature knowledge. | "I'll rack my brain for details I might have overheard while in town."           |
-| **Medicine**      | First aid, diagnosing illness, stabilizing wounds.          | "I press the cloth firmly against the wound and elevate the leg."                |
+Some deliveries affect an individual creature or object, while others affect an [area](page4m.html#area). An area delivery affects everything within its area. A spell's area must originate from a point you can see within 12m, unless the Delivery specifies that it originates from you. The spell's formula determines what happens when a creature is affected.
+
+When a spell has an associated Trait, any creature who does not wish to undergo the effects of the spell makes a Save against the caster's Mental Trait. On a success the creature is unaffected by the spell, but still takes the damage.
+
+---
+
+### Duration and Focus
+
+A spell lasts until the start of your next turn. At that point, you may spend 1 Strain to maintain Focus, extending the spell's duration by one additional turn. You can maintain Focus on future turns, or at any point while focusing you can stop Focus instantly. When Focusing, the Spell's damage die is decreased by one step.
+
+Taking Major damage or Moderate Mental damage breaks your Focus, immediately ending any spell whose duration depends on it.
+
+### Quick Casting
+
+Sometimes a spell caster may not want to spend Strain, or may want to take another Action on their turn, quick casting allows a spell caster to do both.
+
+When you choose to Quick Cast, you take **1 Action** to cast a spell against one creature with the Bolt or Touch delivery. The target takes two damage dice from the spell. The spell's effect only lasts until your next turn.
 

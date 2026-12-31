@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dusk/Creatures/Threat Formula.md",
+                "file": "Dusk/stats.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Threat Formula"
+              "title": "stats"
             }
           }
         ]
@@ -221,33 +221,32 @@
   },
   "active": "e7b648776975eef2",
   "lastOpenFiles": [
-    "Dusk/Creatures/Template.md",
+    "Layout.md",
     "Dusk/Creatures/Types.md",
     "Dusk/Creatures/Threat Formula.md",
+    "Dusk/Creatures/Template.md",
     "Dusk/Creatures/general ideas.md",
-    "Dusk/Equipment/Weapons and Armor.md",
-    "Dusk/Equipment/Inventory System.md",
-    "Dusk/Equipment/Equipment.md",
-    "Da Lore/Religion/Yaldabaoth.md",
-    "Da Lore/Religion/Draarig.md",
-    "Da Lore/Erl/Races/Stouts.md",
-    "Da Lore/Erl/Races/Reiecta.md",
     "Dusk/Equipment/Damage Sets/Level 3 Simple, Level 2 Martial.md",
-    "Da Lore/Erl/Races/Dwarves.md",
-    "Da Lore/Erl/Races/Drakes.md",
-    "Dusk/Archetypes/New/2 Rough Cut/The Faithful.md",
-    "Layout.md",
-    "Untitled.base",
-    "Dusk/Creatures/Mortals/Arani/Arani Assassin.md",
-    "PHB/Character Races.md",
-    "Da Lore/Erl/Races/Races.md",
     "PHB/Untitled 1.md",
     "PHB/SRD.md",
     "PHB/Equipment.md",
-    "Da Lore/Erl/Races/Eterves.md",
-    "DIGI.md",
-    "Block test.md",
-    "Da Lore/Erl/Races/Gnomes.md",
+    "PHB/Character Races.md",
+    "Dusk/Equipment/Damage Sets/Level 4 Simple, Level 3 Martial.md",
+    "Dusk/Equipment/Damage Sets/Level 2 Simple, Level 2 Martial.md",
+    "Dusk/Equipment/Inventory System.md",
+    "Dusk/Archetypes/New/2 Rough Cut/The Champion.md",
+    "Dusk/Layout.md",
+    "Dusk/Spatial Elements/Lighting.md",
+    "Dusk/Spatial Elements/Traps.md",
+    "Dusk/Spatial Elements/Terrain Stuff.md",
+    "Dusk/Spatial Elements/Movement.md",
+    "Dusk/Spatial Elements/Stealth.md",
+    "Dusk/Spells.md",
+    "Dusk/Health system.md",
+    "Dusk/Creatures/Mortals/Arani/Arani Assassin.md",
+    "Dusk/Dice.md",
+    "Dusk/Party Systems/Travel 2.0.md",
+    "Dusk/Party Systems/Favor 2.0.md",
     "atlas-vtt/collections/Default/scenes/halltest.atlasmap",
     "atlas-vtt/collections/Default/tokens/token-1796686252959-j54dpd.json",
     "atlas-vtt/assets/thumbnails/Eurus_and_Whelk_Token__2__1796686252952_q6388e-b8bfe0cc.webp",
@@ -266,6 +265,7 @@
     "atlas-vtt/assets/Emile_Frelaux_1796683471371_0tv2uq.webp",
     "atlas-vtt/assets/thumbnails/Hable_Garren_1796683471363_fbdth5-099d439d.webp",
     "atlas-vtt/assets/Hable_Garren_1796683471363_fbdth5.webp",
-    "atlas-vtt/collections/Default/scenes/scene-1796662569930-6r8gnt.json"
+    "atlas-vtt/collections/Default/scenes/scene-1796662569930-6r8gnt.json",
+    "atlas-vtt/collections/Default/maps/map-1796662563738-q0zxkj.json"
   ]
 }

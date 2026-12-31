@@ -16,9 +16,21 @@ Mothman
 
 Hidebehinds
 
+Jackalope
+
+Jubjub bird
+
+Toves
+
+Borogoves
+
+Jabberwocky
+
 Gallywampus
 
 Hodag
+
+Chupacabra
 
 Gumbergoo
 

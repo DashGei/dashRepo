@@ -146,11 +146,13 @@
                 <p>Sometimes a creature ends up falling or recieves a Push from another
                     creature. Falling deals <strong>1d8</strong> Blunt damage for every 2m you fall, and being Pushed
                     into an object or
-                    creature deals <strong>1d8</strong> for every 1m of distance untraveled</p>
+                    creature deals <strong>1d8</strong> for every 1m of distance untraveled.</p>
                 <h4>Difficult and Free Terrain</h4>
                 <p>A creature on DIfficult Terrain spends 2m for every square they travel, and a Creature spends no
                     speed when on Free Terrain.</p>
-
+                <h4 id="area">Areas of effect</h4>
+                <p>When there is an area on the battlefield that applies an effect, creatures are effected when it
+                    appears, and once per turn when a creature enters the area or starts its turn there.</p>
 
                 <h2>Physical and Mental Traits</h2>
                 <p>Many of your features will mention your Physical and Mental Traits, these are simply your most
@@ -165,7 +167,7 @@
                     <div class="content">
                         <h4>Size</h4>
                         <div class="ts">
-                            <table class="st">
+                            <table class="tt">
                                 <thead>
                                     <tr>
                                         <th>Size</th>
@@ -370,7 +372,7 @@
                     </li>
 
                     <li>
-                        <p><strong>Hide [◈◈]</strong> Roll a <strong>Limitless</strong> DT 5 FIN Check to hide</p>
+                        <p><strong>Hide [◈◈]</strong> Roll a <strong>Limitless</strong> DT 5 FIN Check to hide yourself or an object</p>
                     </li>
 
                     <li>
@@ -421,9 +423,11 @@
 
                 <h3>Defense</h3>
 
-                <p>As stated in Chapter II. a Creature's Physical Defense (PD) is the DT for when they take damage</p>
+                <p>As stated in Chapter II. a Creature's Physical Defense (PD) is the DT for when they take damage.</p>
 
                 <p>When an attack deals damage, compare its total against the target's relevant Defense.</p>
+                <note>Sometimes damage source might force the defender to use a different stat instead of PD, for
+                    example it may ask to use the defender's MIG Trait, or it might state a number like DT4.</note>
                 <div class="ts">
                     <table class="st">
                         <thead>
@@ -464,7 +468,7 @@
                                 Physical Damage Types
                             </summary>
                             <div class="ts">
-                                <table class="st">
+                                <table class="tt">
 
                                     <tr>
                                         <td>Blunt</td>
@@ -593,7 +597,7 @@
                     <div class="content">
                         <h4>Mental Damage Types</h4>
                         <div class="ts">
-                            <table class="st">
+                            <table class="tt">
                                 <tbody>
                                     <tr>
                                         <td>Pain</td>
@@ -646,15 +650,15 @@
                             </tr>
                             <tr>
                                 <td><strong>2</strong></td>
-                                <td>Take a Death Mark. Gain 1 Action.</td>
+                                <td>Take a Death Mark. Start with 1 Action.</td>
                             </tr>
                             <tr>
                                 <td><strong>3</strong></td>
-                                <td>Take a Life Mark. Gain 1 Action.</td>
+                                <td>Take a Life Mark. Start with 1 Action.</td>
                             </tr>
                             <tr>
                                 <td><strong>4</strong></td>
-                                <td>Take a Life Mark. Gain 2 Actions.</td>
+                                <td>Take a Life Mark. Start with 2 Actions.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -703,10 +707,10 @@
                     spell's damage. The size of these dice depend on what class your character is.</p>
 
                 <div class="ts">
-                    <table class="st">
+                    <table class="tt">
                         <thead>
                             <tr>
-                                <th>Class</th>
+                                <th>Die</th>
                                 <th>d6</th>
                                 <th>d6</th>
                                 <th>d6</th>
@@ -717,7 +721,7 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Die</td>
+                                <td>Class</td>
                                 <td>Conduit</td>
                                 <td>Druid</td>
                                 <td>Faithful</td>
@@ -780,7 +784,7 @@
                     </table>
                 </div>
                 <div class="tb">
-                    <div class="content">
+                    <div class="content" id="imbue">
                         <p>Base areas for each delivery:</p>
                         <ul>
                             <li><strong>Aura</strong> - A 2m-radius area centered on you. You can choose to be
@@ -799,13 +803,11 @@
 
                 <h3>Areas and Targets</h3>
 
-                <p>Some deliveries affect an individual creature or object, while others affect an area. An area
+                <p>Some deliveries affect an individual creature or object, while others affect an <a
+                        href="page4m.html#area">area</a>. An area
                     delivery affects everything within its area. A spell's area must originate from a point you can see
-                    within 12 meters, unless the Delivery specifies that it originates from you.</p>
-
-                <p>A creature is affected by an area spell when the spell takes effect, once per turn when it enters the
-                    area, or when
-                    it starts its turn there. The spell's formula determines what happens when a creature is affected.
+                    within 12m, unless the Delivery specifies that it originates from you. The spell's formula
+                    determines what happens when a creature is affected.
                 </p>
 
                 <p>When a spell has an associated Trait, any creature who does not wish to undergo the

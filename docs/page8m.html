@@ -78,60 +78,52 @@
                 <h5>Chapter VIII, Equipment</h5>
 
                 <h1>Inventory</h1>
-                <p>A character can fit 16 Minor items, 5 Moderate items, and 3 Major items on their person. This
-                    excludes their hands, and any items who's weight/size impact is Carry.</p>
-                <div class="tb">
-                    <div class="content">
-                        <div class="ts">
-                            <table class="st">
-                                <thead>
-                                    <tr>
-                                        <th>Ma.</th>
-                                        <th>Ma.</th>
-                                        <th>Ma.</th>
-                                        <th>Mo.</th>
-                                        <th>Mo.</th>
-                                        <th>Mo.</th>
-                                        <th>Mo.</th>
-                                        <th>Mo.</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
+                <p>A character can fit 16 Minor items, 5 Moderate items, and 3 Major items on their person. Items too
+                    large to store on your person, but compact enough to be carried are Cary items.</p>
+                <p>You can always put a smaller object in a larger slot</p>
+                <div class="ts">
+                    <table class="st">
+                        <thead>
+                            <tr>
+                                <th>Ma.</th>
+                                <th>Ma.</th>
+                                <th>Ma.</th>
+                                <th>Mo.</th>
+                                <th>Mo.</th>
+                                <th>Mo.</th>
+                                <th>Mo.</th>
+                                <th>Mo.</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
 
-                                    </tr>
-                                    <tr>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
-                                        <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
+                                <td>Mi.</td>
 
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
                 <h2>Coins</h2>
 
-                <p>Characters often find coins on their adventures and can spend those coins in shops, inns, and other
-                    businesses. Coins come in different denominations based on the relative worth of their material. The
-                    Coin Values table lists coins and how much they’re worth relative to the Gold Piece, which is the
-                    game’s main coin. For example, 100 Copper Pieces are worth 1 Gold Piece.</p>
-
-                <p>A coin weighs about a third of an ounce, so fifty coins weigh a pound.</p>
+                <p>25 of any coin takes up a Mi. slot.</p>
 
                 <h3>Coin Values</h3>
 
@@ -140,7 +132,7 @@
                         <thead>
                             <tr>
                                 <th>Coin</th>
-                                <th>Value ing</th>
+                                <th>Value</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -172,22 +164,23 @@
                 <h2 id="weapons">Weapon And Armor Training</h2>
 
                 <p>If you aren't Trained in a weapon you have Woe on all Strikes. Without training in a piece of armor
-                    you are always Impared.</p>
+                    you are always Impaired.</p>
                 <h1>Weapons</h1>
                 <div class="tb">
                     <div class="content">
                         <h4>Properties</h4>
                         <p><strong>Finesse:</strong> When Striking with a Finesse weapon you can use Finesse instead of
                             Instinct or Might.</p>
-                        <p><strong>Heavy:</strong> You have Woe on Strikes if your Might is 2 or less.</p>
+                        <p><strong>Heavy:</strong> You have Woe on Strikes if your Might is less than 3.</p>
 
+                        <p><strong>Hunker:</strong> Firing a Hunker weapon doesn't suffer Woe from being Prone.
+                        </p>
+                        <p><strong>Matchlock:</strong> Requires 4 Actions to load before ready to fire.
+                        </p>
                         <p><strong>Thrown:</strong> If a weapon has the Thrown property, you can make a Ranged Strike
                             with the weapon.</p>
 
                         <p><strong>Two-Handed:</strong> A Two-Handed weapon requires two hands when Striking.</p>
-
-                        <p><strong>Hunker:</strong> Firing a Hunker weapon doesn't suffer Woe from being Prone.
-                        </p>
 
 
                         <p><strong>Versatile:</strong> When held with two hands, Strike damage is increased to the
@@ -206,7 +199,7 @@
                 <p><strong>Damage.</strong> The amount of damage a Strike deals. It also lists a letter for damage type,
                     (Blunt, Pierce, Slash) you choose what damage type is dealt.</p>
                 <p><strong>Weight.</strong> The weapon's weight impact. Holding two weapons of Moderate weight or less
-                    lets you Strike as a Free Action once per
+                    lets you Strike with Woe as a Free Action once per
                     turn.</p>
                 <p><strong>Range.</strong> How many meters away a target can be. If a weapon has two ranges listed, the
                     second number is the long range, where Strikes have Woe. Thrown weapons have their Ranged distance
@@ -234,6 +227,14 @@
                                         <th colspan="6"><em>Simple Melee Weapons</em></th>
                                     </tr>
                                     <tr>
+                                        <td>Buckler</td>
+                                        <td>1d4 (B)</td>
+                                        <td>-</td>
+                                        <td>Mo</td>
+                                        <td>1g</td>
+                                        <td>1</td>
+                                    </tr>
+                                    <tr>
                                         <td>Club</td>
                                         <td>1d6 (B)</td>
                                         <td>Light</td>
@@ -241,14 +242,7 @@
                                         <td>1s</td>
                                         <td>1</td>
                                     </tr>
-                                    <tr>
-                                        <td>Knife</td>
-                                        <td>1d6 (P, S)</td>
-                                        <td>Finesse, Light, Thrown</td>
-                                        <td>Mo.</td>
-                                        <td>2g</td>
-                                        <td>1 (4/16)</td>
-                                    </tr>
+
                                     <tr>
                                         <td>Greatclub</td>
                                         <td>1d12 (B)</td>
@@ -264,6 +258,14 @@
                                         <td>Mo.</td>
                                         <td>5g</td>
                                         <td>1<br>(3/12)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Knife</td>
+                                        <td>2d2 (P, S)</td>
+                                        <td>Finesse, Light, Thrown</td>
+                                        <td>Mi.</td>
+                                        <td>2g</td>
+                                        <td>1 (4/16)</td>
                                     </tr>
                                     <tr>
                                         <td>Light Hammer</td>
@@ -311,14 +313,6 @@
                                         <td>-</td>
                                         <td>-</td>
                                         <td>-</td>
-                                        <td>1</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Buckler</td>
-                                        <td>1d4 (B)</td>
-                                        <td>-</td>
-                                        <td>Mo</td>
-                                        <td>1g</td>
                                         <td>1</td>
                                     </tr>
 
@@ -554,6 +548,9 @@
                             </table>
                         </div>
                     </div>
+                    <ctdt>*Pikes have Woe on strikes within 1m</ctdt>
+
+
                 </details>
 
 
@@ -561,32 +558,28 @@
                     <summary>⪻Support Weapons⪼</summary>
 
                     <p>Employed by more organized militaries around the world. Support weapons are expensive
-                        pieces of equipment which require special training to use. A creature untrained in a
+                        pieces of equipment which require special training to use. A Creature untrained in a
                         Support weapon is unable to use any of the features labeled with the Support weapon tag. A
                         player can use a long rest of downtime to become trained in the weapon.</p>
 
                     <h4>Heavy Crossbow</h4>
 
                     <div class="ts">
-                        <table class="yt">
-                            <thead>
-                                <tr>
-                                    <th>Name</th>
-                                    <th>Cost</th>
-                                    <th>Damage</th>
-                                    <th>Weight</th>
-                                    <th>Properties</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Heavy Crossbow</td>
-                                    <td>75g</td>
-                                    <td>2d6 Physical</td>
-                                    <td>30 lbs</td>
-                                    <td>Ammunition, Heavy, Loading, Range 60/100, Two-Handed</td>
-                                </tr>
-                            </tbody>
+                        <table class="st">
+                            <tr>
+                                <th>Name</th>
+                                <th>Cost</th>
+                                <th>Damage</th>
+                                <th>Weight</th>
+                                <th>Properties</th>
+                            </tr>
+                            <tr>
+                                <td>Heavy Crossbow</td>
+                                <td>75g</td>
+                                <td>2d8 P</td>
+                                <td>Ca.</td>
+                                <td>Ammunition, Heavy, Loading, Range 60/100, Two-Handed</td>
+                            </tr>
                         </table>
                     </div>
 
@@ -594,28 +587,28 @@
 
                     <p>The crossbow comes with a pre-zeroed two-lens sight along with a folding stool.</p>
 
-                    <p>A creature wielding the weapon can take the Utilize action to set up the Heavy Crossbow,
-                        which becomes fixed in place until a creature removes it with the Utilize Object action.
+                    <p>A Creature wielding the weapon can take the Utilize action to set up the Heavy Crossbow,
+                        which becomes fixed in place until a Creature removes it with the Utilize Object action.
                     </p>
 
-                    <p>A creature wielding the Heavy Crossbow while it is set up is prone. While prone in this
-                        way, a creature has advantage on attack rolls using the Heavy Crossbow, ignores the
+                    <p>A Creature wielding the Heavy Crossbow while it is set up is prone. While prone in this
+                        way, a Creature has advantage on attack rolls using the Heavy Crossbow, ignores the
                         disadvantage on attack rolls penalty from the prone condition, and the range of the
                         weapon increases to 500/1500.</p>
 
-                    <p>A creature taking the Help action with a creature using the set up crossbow adds their
+                    <p>A Creature taking the Help action with a Creature using the set up crossbow adds their
                         Wisdom modifier to the attack and damage rolls made with the crossbow.</p>
 
                     <h4>Support Fire Kit {Support Weapon Feature}</h4>
 
                     <p>The crossbow comes with a folding stool and attachable top-mounted feed.</p>
 
-                    <p>A creature wielding the weapon can take the Utilize action to set up the Heavy Crossbow,
-                        which becomes fixed in place until a creature removes it with the Utilize Object action.
-                        While a creature is wielding the set up crossbow, they make attack rolls at Advantage.
+                    <p>A Creature wielding the weapon can take the Utilize action to set up the Heavy Crossbow,
+                        which becomes fixed in place until a Creature removes it with the Utilize Object action.
+                        While a Creature is wielding the set up crossbow, they make attack rolls at Advantage.
                     </p>
 
-                    <p>A creature taking the Help action with a creature using the set up crossbow gives the
+                    <p>A Creature taking the Help action with a Creature using the set up crossbow gives the
                         crossbow wielder an additional attack immediately as a reaction, and an additional
                         attack as a free action on their turn.</p>
 
@@ -636,8 +629,8 @@
                                 <tr>
                                     <td>Blunderbuss</td>
                                     <td>150g</td>
-                                    <td>1d10 Physical</td>
-                                    <td>15 lbs</td>
+                                    <td>1d10 P</td>
+                                    <td>Ma.</td>
                                     <td>Ammunition, Heavy, Two-Handed, Matchlock</td>
                                 </tr>
                             </tbody>
@@ -647,12 +640,12 @@
                     <h4>Handcannon {Support Weapon Feature}</h4>
 
                     <p>You must spend two actions on your turn to fire the blunderbuss. When you do so, each
-                        creature in a 30-foot Cone originating from you must succeed on a Phys DC Dexterity
-                        saving throw, taking 1d10 physical damage on a failure or half as much on a successful
+                        Creature in a 30-foot Cone originating from you must succeed on a Phys DC Dexterity
+                        saving throw, taking 1d10 Pierce damage on a failure or half as much on a successful
                         one.</p>
 
-                    <p>A creature takes 1d10 extra physical damage for each size it is larger than Tiny, so a
-                        Medium creature takes 3d10 from a blunderbuss shot.</p>
+                    <p>A Creature takes 1d10 extra physical damage for each size it is larger than Tiny, so a
+                        Medium Creature takes 3d10 from a blunderbuss shot.</p>
 
 
                 </details>
@@ -661,15 +654,16 @@
                 <div class="tb">
                     <div class="content">
                         <h2>Dual Wielding</h2>
-                        <p>Holding two weapons of Moderate weight or less lets you Strike as a Free Action once per
+                        <p>Holding two weapons of Moderate weight or less lets you Strike with Woe as a Free Action once
+                            per
                             turn.</p>
                     </div>
                 </div>
-                <h3>Improvised Weapons</h3>
+                <h3 id="improvise">Improvised Weapons</h3>
 
                 <p>Ordinary objects, ranged weapons being used as melee weapons, or weapons not meant to be thrown are
                     improvised weaponry. An improvised weapon deals 1d4 of an apropriate damage type and has a range of
-                    4m when thrown.
+                    4/16m when thrown.
                 </p>
 
 
@@ -691,7 +685,6 @@
                 <p><strong>Shove.</strong> The target makes a Phys DT Might or Finesse Save
                     (it chooses which). If it fails you can either Push it 2m or force it Prone. You can only Shove if
                     the target isn't two sizes larger than you and you have a free hand.</p>
-
                 <hr>
 
                 <h1 id="armor">Armor</h1>
@@ -702,7 +695,7 @@
                         <p><strong>Finesse:</strong> If you have 3 or more Finesse, you.
                         </p>
                         <p><strong>Heavy:</strong> Wearing this armor
-                            with less than 3 Might means you are Impared.
+                            with less than 3 Might means you are Impaired.
                         </p>
 
 
@@ -716,13 +709,13 @@
                     PD. The Bonus PD each armor provides also has a degree, this means you add the bonus only to that
                     degree of your PD.</p>
                 <p>For example if your base PD is 6, enemies normally have to roll twice your PD or 12 to inflict
-                    Moderate damage to you, if you wear a brigandine they must roll atleast a 14 to deal Moderate
+                    Moderate damage to you, if you wear a brigandine they must roll at least a 14 to deal Moderate
                     damage.</p>
-
+                <p>All armor has a weight impact of Major unless worn.</p>
                 <h3>Shields</h3>
                 <p>Wielding a shield in you hand allows you to take the Defend Move as 1 Action.</p>
-                <p>All armor has a weight impact of Major unless worn, though wearing a piece of armor</p>
-                <p>
+
+                <hr>
                 <h4>Light Armor</h4>
                 <p class="hide">Light armor provides +1 to your Base PD, </p>
                 <div class="ts">
@@ -808,7 +801,7 @@
                             <tr>
                                 <td>Full Chain</td>
                                 <td>+3 Major PD</td>
-                                <td>Heavy</td>
+                                <td>Heavy, Noisy</td>
                                 <td>100g</td>
                             </tr>
                             <tr>
@@ -820,7 +813,7 @@
                             <tr>
                                 <td>Full Plate</td>
                                 <td>+3 Minor PD</td>
-                                <td>Heavy</td>
+                                <td>Heavy, Noisy</td>
                                 <td>1,100g</td>
                             </tr>
                         </tbody>
@@ -830,49 +823,17 @@
         </div>
     </figure>
 
-    <figure id="clothes">
+    <figure id="pack">
         <div class="text-frame">
             <div class="content">
-                <h4>Packs &amp; Containers</h4>
+                <h3>Packs &amp; Containers</h3>
+                <p>Packs and containers take up one slot, but give you multiple smaller slots to put things in.</p>
                 <div class="ts">
                     <table class="tt">
                         <thead>
                             <tr>
                                 <th>Item</th>
-                                <th>Cost</th>
-                                <th>Weight</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <h4>Adventuring</h4>
-                <div class="ts">
-                    <table class="tt">
-                        <thead>
-                            <tr>
-                                <th>Item</th>
+                                <th>Extra Space</th>
                                 <th>Cost</th>
                                 <th>Weight</th>
                             </tr>
@@ -880,11 +841,55 @@
                         <tbody>
 
                             <tr>
+                                <td>Backpack</td>
+                                <td>3 Mo. 2 Mi.</td>
+                                <td>40s</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Chest</td>
+                                <td>2 Ma. 4 Mo. 10 Mi.</td>
+                                <td>50s</td>
+                                <td>Ca.</td>
+                            </tr>
+                            <tr>
+                                <td>Pouch</td>
+                                <td>5 Mi.</td>
+                                <td>10s</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Sack</td>
+                                <td>1 Mo. 8 Mi.</td>
+                                <td>30s</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Weapon Belts</td>
+                                <td>3 Ma. (weapons only)</td>
+                                <td>50s</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Waterskin</td>
+                                <td>2 Litres</td>
+                                <td>50s</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Flask</td>
+                                <td>300ml</td>
+                                <td>10s</td>
+                                <td>Mi</td>
+                            </tr>
+                            <tr>
+                                <td></td>
                                 <td></td>
                                 <td></td>
                                 <td></td>
                             </tr>
                             <tr>
+                                <td></td>
                                 <td></td>
                                 <td></td>
                                 <td></td>
@@ -892,109 +897,405 @@
                         </tbody>
                     </table>
                 </div>
-                <h4>Consumables</h4>
-                <p>All Consumables have a weight of Minor</p>
-                <p>A Potion can be dr.</p>
-                <p>Oils</p>
-                <div class="ts">
-                    <table class="tt">
-                        <thead>
-                            <tr>
-                                <th>Item</th>
-                                <th>Cost</th>
-                                <th></th>
-                            </tr>
-                        </thead>
-                        <thead>
-                            <tr>
-                                <th colspan="6">Potions</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                            <tr>
-                                <td>Healing</td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                            <tr>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                            <tr>
-                                <td>Vigor</td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                        </tbody>
-                        <thead>
-                            <tr>
-                                <th colspan="6">Injections</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Healing</td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-                            <tr>
-                                <td>Vigor</td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-
-                        </tbody>
-                        <thead>
-                            <tr>
-                                <th colspan="6">Oils</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td></td>
-                                <td></td>
-                                <td></td>
-                            </tr>
-
-                        </tbody>
-                    </table>
-                </div>​
+                <p></p>
                 <div class="grid">
                     <div class="tiny">
                         <div>
-                            <p>Potion of Vigor</p>
+                            <p></p>
+                            <ctdt>2g</ctdt>
+                            <hr>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>1</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>2</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>3</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <h3 id="adventure">Adventuring</h3>
+                <div class="ts">
+                    <table class="tt">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Cost</th>
+                                <th>Details</th>
+                                <th>Weight</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <tr>
+                                <td>Compass</td>
+                                <td>1g</td>
+                                <td></td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Spyglass</td>
+                                <td>10g</td>
+                                <td></td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Bear Trap</td>
+                                <td>3g</td>
+                                <td>DT5 FIN Save or 3d8 Pierce and Grappled for 1 hour</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Grappling Hook</td>
+                                <td>2g</td>
+                                <td>DT 4 FIN Check to catch ledge</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Crowbar</td>
+                                <td>1g</td>
+                                <td>Weal on MIG Checks when applicable</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Ball Bearings</td>
+                                <td>1g</td>
+                                <td>3m radius area, DT 4 FIN Save or Prone</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Bell</td>
+                                <td>1g</td>
+                                <td>15m sound when rung</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Net</td>
+                                <td>60s</td>
+                                <td>DT5 FIN Save or Grappled and Impaired. DT 6 MIG Save to break</td>
+                                <td>Mo.</td>
+                            </tr>
+                            <tr>
+                                <td>Manacles</td>
+                                <td>1g</td>
+                                <td>Use on Grappled or Incapacitated. DT7 FIN or MIG Save to escape</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Rope</td>
+                                <td>1g/4m</td>
+                                <td>Use on Grappled or Incapacitated. DT7 FIN or MIG Save to escape</td>
+                                <td>Ma.</td>
+                            </tr>
+                            <tr>
+                                <td>Tinderbox</td>
+                                <td>5s</td>
+                                <td>-</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Whistle</td>
+                                <td>1s</td>
+                                <td>100m sound</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td>Candle</td>
+                                <td>20s</td>
+                                <td>2m light</td>
+                                <td>Mi.</td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+                <h3 id="consume">Consumables</h3>
+                <p>All Consumables contain roughly 300ml and have a weight of Minor. If a consumable has different
+                    potencies, the standard potency
+                    is 2x the base cost, and the greater is 5x.</p>
+                <p>A Potion can be drank as 2 Actions.</p>
+
+                <p>Oils can be applied to ammunition or a weapon as 2 Actions, or it covers a 2m radius area for 1 round
+                    when <a href="page8m.html#improvise">released</a>. The potency of the substance on a weapon lasts
+                    for 1
+                    hour.</p>
+                <p>Poisons can either be applied to weapons like an oil, or injested. When injested a Creature makes a
+                    Save to avoid the poison. If applied to a weapon it remains potent for an hour and a Creature is
+                    effected when it takes Moderate
+                    damage.</p>
+                <ctdt>If a substance is in two or more categories like holy water, it can be applied as either.</ctdt>
+
+                <h4>Making Injections</h4>
+                <p>If you have a syringe, any Poison or Potion can be made into an injection as a 1 Action Downtime
+                    Move. An injection can be
+                    administered as 1 Action to a Creature within 1m who then also takes 1d4 Pain damage.</p>
+                <p> If the Creature is
+                    unwilling, make a Strike treating the jab as if it was a Dagger, rolling Moderate damage
+                    successfully sticks the enemy and they make no save.</p>
+
+                <div class="grid">
+                    <div class="tiny">
+                        <div>
+                            <p>Potion, vigor</p>
+                            <ctdt>2g</ctdt>
                             <hr>
                             <note>
-                                Drinking this potion restores Stamina based on its potency:
+                                Drinking this potion restores Stamina based on its potency.
                             </note>
                             <table class="tt">
                                 <tr>
                                     <td>Lesser</td>
                                     <td>1</td>
-                                    <td>50s</td>
                                 </tr>
                                 <tr>
                                     <td>Standard</td>
                                     <td>2</td>
-                                    <td>1g</td>
                                 </tr>
                                 <tr>
                                     <td>Greater</td>
                                     <td>3</td>
-                                    <td>2g</td>
                                 </tr>
                             </table>
                         </div>
                     </div>
                     <div class="tiny">
                         <div>
-                            <strong></strong>
+                            <p>Potion, healing</p>
+                            <ctdt>5g</ctdt>
+                            <hr>
+                            <note>
+                                Drinking this potion restores Vitality and Flesh based on its potency.
+                            </note>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>1</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>3</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>5</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Poison, basic</p>
+                            <ctdt>2g, DT 4 MIG, 1 hour</ctdt>
+                            <hr>
+                            <note>
+                                An afflicted Creature is Poisoned and takes potency based Toxic damage on turn start
+                                until they
+                                have no Stamina. Use MIG instead of PD.
+                            </note>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>1d4</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>1d6</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>1d8</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Poison, deadly</p>
+                            <ctdt>5g, DT 4 MIG, 1 min</ctdt>
+                            <hr>
+                            <note>
+                                An afflicted Creature is Poisoned and takes potency based Toxic damage on turn start.
+                                Use MIG instead of PD.
+                            </note>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>1d4</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>1d6</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>1d8</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Poison, Arani</p>
+                            <ctdt>10g, DT 5 MIG, 1 day</ctdt>
+                            <hr>
+                            <note>
+                                An afflicted Creature is Poisoned and takes potency based Stress damage on turn start.
+
+                            </note>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>1d4</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>1d6</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>1d8</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Poison, irritant</p>
+                            <ctdt>5s, DT 5 MIG, 1 round</ctdt>
+                            <hr>
+                            <note>
+                                An afflicted Creature takes potency based Pain damage.
+                            </note>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>1d4</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>1d6</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>1d8</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Oil/Poison, holy water</p>
+                            <ctdt>3g, DT 4 MIG, 1 round</ctdt>
+                            <hr>
+                            <note>
+                                Fiends and Corpses are Impaired and take potency based Radiant damage on turn start.
+                                Use PRE instead of PD.
+                            </note>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>1d6</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>1d8</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>1d10</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Oil, basic</p>
+                            <ctdt>1g, 1 hour</ctdt>
+                            <hr>
+                            <note>
+                                A coated object is Burning for 1 hour, and applies Burning for 1 round to Struck
+                                Creatures. A
+                                Creature coated in the oil can remove coated clothing or smother the oil with
+                                retardants.
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Oil, moonkiss</p>
+                            <ctdt>5g, 3 days</ctdt>
+                            <hr>
+                            <note>
+                                This oil shines 6m of soft moonlight in which Cryptids have their Perception lowered by
+                                1. Its potency is refreshed when under moonlight for an
+                                hour.
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Oil, tove's blood</p>
+                            <ctdt>10g, 1 min</ctdt>
+                            <hr>
+                            <note>
+                                Creates a noxious cloud when broken, a Creature in the area is effected by Poison,
+                                deadly of the same potency.
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Oil, squonk tears</p>
+                            <ctdt>10g, 1 round</ctdt>
+                            <hr>
+                            <note>
+                                Non-glass substances exposed to these tears will dissolve in 1 minute. If broken,
+                                Creatures take potency based Acid damage on turn start.
+                            </note>
+                            <table class="tt">
+                                <tr>
+                                    <td>Lesser</td>
+                                    <td>2d4</td>
+                                </tr>
+                                <tr>
+                                    <td>Standard</td>
+                                    <td>2d6</td>
+                                </tr>
+                                <tr>
+                                    <td>Greater</td>
+                                    <td>2d8</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p>Potion, antitoxin</p>
+                            <ctdt>4g</ctdt>
+                            <hr>
+                            <note>
+                                Instantly removes any poison of equal or lesser potency. If potency is less than the
+                                poison, the Creature can retry the Save once.
+                            </note>
+                        </div>
+                    </div>
+                    <div class="tiny">
+                        <div>
+                            <p></p>
+                            <ctdt></ctdt>
                             <hr>
                             <note>
                                 Feature One
@@ -1003,43 +1304,8 @@
                     </div>
                     <div class="tiny">
                         <div>
-                            <strong></strong>
-                            <hr>
-                            <note>
-                                Feature One
-                            </note>
-                        </div>
-                    </div>
-                    <div class="tiny">
-                        <div>
-                            <strong></strong>
-                            <hr>
-                            <note>
-                                Feature One
-                            </note>
-                        </div>
-                    </div>
-                    <div class="tiny">
-                        <div>
-                            <strong></strong>
-                            <hr>
-                            <note>
-                                Feature One
-                            </note>
-                        </div>
-                    </div>
-                    <div class="tiny">
-                        <div>
-                            <strong></strong>
-                            <hr>
-                            <note>
-                                Feature One
-                            </note>
-                        </div>
-                    </div>
-                    <div class="tiny">
-                        <div>
-                            <strong></strong>
+                            <p></p>
+                            <ctdt></ctdt>
                             <hr>
                             <note>
                                 Feature One
@@ -1047,7 +1313,8 @@
                         </div>
                     </div>
                 </div>
-                <h4>Hygene &amp; Clothing</h4>
+
+                <h3>Hygiene &amp; Clothing</h3>
                 <div class="ts">
                     <table class="tt">
                         <thead>
@@ -1106,9 +1373,9 @@
                                 <td>Mi.</td>
                             </tr>
                             <tr>
-                                <td></td>
-                                <td></td>
-                                <td></td>
+                                <td>Bedroll</td>
+                                <td>50s</td>
+                                <td>Mo.</td>
                             </tr>
                             <tr>
                                 <td></td>
@@ -1128,7 +1395,7 @@
                         </tbody>
                     </table>
                 </div>
-                <h4 id="rec">Recreation</h4>
+                <h3 id="rec">Recreation</h3>
                 <div class="ts">
                     <table class="tt">
                         <thead>
@@ -1211,1174 +1478,16 @@
     <figure id="racelist">
         <div class="text-frame">
             <div class="content">
-                <h2>Tools</h2>
 
-                <p>A tool helps you make specialized ability checks, craft certain items, or both. A tool’s description
-                    includes the tool’s cost and weight, as well as the following entries:</p>
 
-                <ul>
-                    <li><strong>Ability.</strong> This entry lists the ability to use when making an ability check with
-                        the tool.</li>
-                    <li><strong>Utilize.</strong> This entry lists things you can do with the tool when you take the
-                        Utilize action. You can do one of those things each time you take the action. This entry also
-                        provides the DC for the action.</li>
-                    <li><strong>Craft.</strong> This entry lists what, if anything, you can craft with the tool. For
-                        crafting rules, see <em>Crafting Equipment</em> later in the chapter.</li>
-                    <li><strong>Variants.</strong> This entry appears if the tool has variants, which are listed. Each
-                        requires a separate proficiency.</li>
-                </ul>
 
-                <h2>Tool Proficiency</h2>
+                <h2>Formula Spell Scroll</h2>
 
-                <p>If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that
-                    uses the tool. If you have proficiency in a skill that’s used with that check, you have Advantage on
-                    the check too.</p>
-
-                <p>Your features might give you proficiency with a tool. A monster has proficiency with any tool in its
-                    stat block.</p>
-
-                <h2>Artisan's Tools</h2>
-
-                <p>Artisan's Tools are each focused on crafting items and pursuing a trade. Each of these tools requires
-                    a separate proficiency.</p>
-
-                <h2>Alchemist's Supplies (50g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Intelligence</li>
-                    <li><strong>Weight:</strong> 8 lb.</li>
-                    <li><strong>Utilize:</strong> Identify a substance (DC 15), or start a fire (DC 15)</li>
-                    <li><strong>Craft:</strong> Acid, Alchemist's Fire, Component Pouch, Oil, Paper, Perfume</li>
-                </ul>
-
-                <h2>Brewer's Supplies (20g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Intelligence</li>
-                    <li><strong>Weight:</strong> 9 lb.</li>
-                    <li><strong>Utilize:</strong> Detect poisoned drink (DC 15), or identify alcohol (DC 10)</li>
-                    <li><strong>Craft:</strong> Antitoxin</li>
-                </ul>
-
-                <h2>Calligrapher's Supplies (10g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Dexterity</li>
-                    <li><strong>Weight:</strong> 5 lb.</li>
-                    <li><strong>Utilize:</strong> Write text with impressive flourishes that guard against forgery (DC
-                        15)</li>
-                    <li><strong>Craft:</strong> Ink, Spell Scroll</li>
-                </ul>
-
-                <h2>Carpenter's Tools (8g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Strength</li>
-                    <li><strong>Weight:</strong> 6 lb.</li>
-                    <li><strong>Utilize:</strong> Seal or pry open a door or container (DC 20)</li>
-                    <li><strong>Craft:</strong> Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable
-                        Ram, Torch</li>
-                </ul>
-
-                <h2>Cartographer's Tools (15g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Wisdom</li>
-                    <li><strong>Weight:</strong> 6 lb.</li>
-                    <li><strong>Utilize:</strong> Draft a map of a small area (DC 15)</li>
-                    <li><strong>Craft:</strong> Map</li>
-                </ul>
-
-                <h2>Cobbler's Tools (5g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Dexterity</li>
-                    <li><strong>Weight:</strong> 5 lb.</li>
-                    <li><strong>Utilize:</strong> Modify footwear to give Advantage on the wearer's next Dexterity
-                        (Acrobatics) check (DC 10)</li>
-                    <li><strong>Craft:</strong> Climber's Kit</li>
-                </ul>
-
-                <h2>Cook's Utensils (1g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Wisdom</li>
-                    <li><strong>Weight:</strong> 8 lb.</li>
-                    <li><strong>Utilize:</strong> Improve food's flavor (DC 10), or detect spoiled or poisoned food (DC
-                        15)</li>
-                    <li><strong>Craft:</strong> Rations</li>
-                </ul>
-
-                <h2>Glassblower's Tools (30g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Intelligence</li>
-                    <li><strong>Weight:</strong> 5 lb.</li>
-                    <li><strong>Utilize:</strong> Discern what a glass object held in the past 24 hours (DC 15)</li>
-                    <li><strong>Craft:</strong> Glass Bottle, Magnifying Glass, Spyglass, Vial</li>
-                </ul>
-
-                <h2>Jeweler's Tools (25g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Intelligence</li>
-                    <li><strong>Weight:</strong> 2 lb.</li>
-                    <li><strong>Utilize:</strong> Discern a gem's value (DC 15)</li>
-                    <li><strong>Craft:</strong> Arcane Focus, Holy Symbol</li>
-                </ul>
-
-                <h2>Leatherworker's Tools (5g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Dexterity</li>
-                    <li><strong>Weight:</strong> 5 lb.</li>
-                    <li><strong>Utilize:</strong> Add a design to a leather item (DC 10)</li>
-                    <li><strong>Craft:</strong> Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack,
-                        Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin</li>
-                </ul>
-
-                <h2>Mason's Tools (10g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Strength</li>
-                    <li><strong>Weight:</strong> 8 lb.</li>
-                    <li><strong>Utilize:</strong> Chisel a symbol or hole in stone (DC 10)</li>
-                    <li><strong>Craft:</strong> Block and Tackle</li>
-                </ul>
-
-                <h2>Painter's Supplies (10g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Wisdom</li>
-                    <li><strong>Weight:</strong> 5 lb.</li>
-                    <li><strong>Utilize:</strong> Paint a recognizable image of something you've seen (DC 10)</li>
-                    <li><strong>Craft:</strong> Druidic Focus, Holy Symbol</li>
-                </ul>
-
-                <h2>Potter's Tools (10g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Intelligence</li>
-                    <li><strong>Weight:</strong> 3 lb.</li>
-                    <li><strong>Utilize:</strong> Discern what a ceramic object held in the past 24 hours (DC 15)</li>
-                    <li><strong>Craft:</strong> Jug, Lamp</li>
-                </ul>
-
-                <h2>Smith's Tools (20g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Strength</li>
-                    <li><strong>Weight:</strong> 8 lb.</li>
-                    <li><strong>Utilize:</strong> Pry open a door or container (DC 20)</li>
-                    <li><strong>Craft:</strong> Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip),
-                        Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar,
-                        Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets</li>
-                </ul>
-
-                <h2>Tinker's Tools (50g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Dexterity</li>
-                    <li><strong>Weight:</strong> 10 lb.</li>
-                    <li><strong>Utilize:</strong> Assemble a Tiny item composed of scrap, which falls apart in 1 minute
-                        (DC 20)</li>
-                    <li><strong>Craft:</strong> Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting
-                        Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox</li>
-                </ul>
-
-                <h2>Weaver's Tools (1g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Dexterity</li>
-                    <li><strong>Weight:</strong> 5 lb.</li>
-                    <li><strong>Utilize:</strong> Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)</li>
-                    <li><strong>Craft:</strong> Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope,
-                        Sack, String, Tent, Traveler's Clothes</li>
-                </ul>
-
-                <h2>Woodcarver's Tools (1g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Dexterity</li>
-                    <li><strong>Weight:</strong> 5 lb.</li>
-                    <li><strong>Utilize:</strong> Carve a pattern in wood (DC 10)</li>
-                    <li><strong>Craft:</strong> Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket,
-                        and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles</li>
-                </ul>
-
-                <h2>Other Tools</h2>
-
-                <p>These tools support adventure and other pursuits.</p>
-
-                <h2>Disguise Kit (25g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Charisma</li>
-                    <li><strong>Weight:</strong> 3 lb.</li>
-                    <li><strong>Utilize:</strong> Apply makeup and clothes (DC 10)</li>
-                    <li><strong>Craft:</strong> Costume</li>
-                </ul>
-
-                <h2>Forgery Kit (15g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Dexterity</li>
-                    <li><strong>Weight:</strong> 5 lb.</li>
-                    <li><strong>Utilize:</strong> Mimic 10 or fewer words of someone else's handwriting (DC 15), or
-                        duplicate a wax seal (DC 20)</li>
-                </ul>
-
-                <h2>Gaming Set (Varies)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Wisdom</li>
-                    <li><strong>Weight:</strong> -</li>
-                    <li><strong>Utilize:</strong> Discern whether someone is cheating (DC 10), or win the game (DC 20)
-                    </li>
-                    <li><strong>Variants:</strong> Dice (1s), Dragonchess (1g), Playing Cards (5s), Three-Dragon
-                        Ante (1g)</li>
-                </ul>
-
-                <h2>Herbalism Kit (5g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Intelligence</li>
-                    <li><strong>Weight:</strong> 3 lb.</li>
-                    <li><strong>Utilize:</strong> Identify a plant (DC 10)</li>
-                    <li><strong>Craft:</strong> Antitoxin, Candle, Healer's Kit, Potion of Healing</li>
-                </ul>
-
-                <h2>Musical Instrument (Varies)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Charisma</li>
-                    <li><strong>Weight:</strong> Varies</li>
-                    <li><strong>Utilize:</strong> Play a known tune (DC 10), or improvise a song (DC 15)</li>
-                    <li><strong>Variants:</strong> Bagpipes (30g, 6 lb.), Drum (6g, 3 lb.), Dulcimer (25g, 10
-                        lb.), Flute (2g, 1 lb.), Horn (3g, 2 lb.), Lute (35g, 2 lb.), Lyre (30g, 2 lb.), Pan
-                        Flute (12g, 2 lb.), Shawm (2g, 1 lb.), Viol (30g, 1 lb.)</li>
-                </ul>
-
-                <h2>Navigator's Tools (25g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Wisdom</li>
-                    <li><strong>Weight:</strong> 2 lb.</li>
-                    <li><strong>Utilize:</strong> Plot a course (DC 10), or determine position by stargazing (DC 15)
-                    </li>
-                </ul>
-
-                <h2>Poisoner's Kit (50g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Intelligence</li>
-                    <li><strong>Weight:</strong> 2 lb.</li>
-                    <li><strong>Utilize:</strong> Detect a poisoned object (DC 10)</li>
-                    <li><strong>Craft:</strong> Basic Poison</li>
-                </ul>
-
-                <h2>Thieves' Tools (25g)</h2>
-
-                <ul>
-                    <li><strong>Ability:</strong> Dexterity</li>
-                    <li><strong>Weight:</strong> 1 lb.</li>
-                    <li><strong>Utilize:</strong> Pick a lock (DC 15), or disarm a trap (DC 15)</li>
-                </ul>
-                <h2>Acid (25g)</h2>
-
-                <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing a
-                    vial of Acid.</p>
-
-                <p>Target one creature or object you can see within 20 feet of yourself. The target must succeed on a
-                    Phys DC Dexterity saving throw or take <strong>2d6 Acid damage</strong>.</p>
-
-                <h2>Alchemist's Fire (50g)</h2>
-
-                <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing a
-                    flask of Alchemist's Fire.</p>
-
-                <p>Target one creature or object you can see within 20 feet of yourself. The target must succeed on a
-                    Phys DC Dexterity saving throw or take <strong>1d4 Fire damage</strong> and start burning (see the
-                    rules glossary).</p>
-
-                <h2>Ammunition (Varies)</h2>
-
-                <p>Ammunition is required by a weapon that has the <strong>Ammunition</strong> property. A weapon's
-                    description specifies the type of ammunition used by the weapon.</p>
-
-                <p>The <strong>Ammunition</strong> table lists the different types and the amount you get when you buy
-                    them. The table also lists the item that is typically used to store each type; storage must be
-                    bought separately.</p>
-
-                <h2>Ammunition</h2>
-
-                <div class="ts">
-                    <table class="st">
-                        <thead>
-                            <tr>
-                                <th>Type</th>
-                                <th>Amount</th>
-                                <th>Storage</th>
-                                <th>Weight</th>
-                                <th>Cost</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Arrows</td>
-                                <td>20</td>
-                                <td>Quiver</td>
-                                <td>1 lb.</td>
-                                <td>1g</td>
-                            </tr>
-                            <tr>
-                                <td>Bolts</td>
-                                <td>20</td>
-                                <td>Case</td>
-                                <td>1½ lb.</td>
-                                <td>1g</td>
-                            </tr>
-                            <tr>
-                                <td>Bullets, Firearm</td>
-                                <td>10</td>
-                                <td>Pouch</td>
-                                <td>2 lb.</td>
-                                <td>3g</td>
-                            </tr>
-                            <tr>
-                                <td>Bullets, Sling</td>
-                                <td>20</td>
-                                <td>Pouch</td>
-                                <td>1½ lb.</td>
-                                <td>4c</td>
-                            </tr>
-                            <tr>
-                                <td>Needles</td>
-                                <td>50</td>
-                                <td>Pouch</td>
-                                <td>1 lb.</td>
-                                <td>1g</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <h2>Antitoxin (50g)</h2>
-
-                <p>As an <strong>Action</strong>, you can drink a vial of Antitoxin to gain Advantage on saving throws
-                    to avoid or end the <strong>Poisoned</strong> condition for <strong>1 hour</strong>.</p>
-
-                <h2>Arcane Focus (Varies)</h2>
-
-                <p>An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to
-                    channel arcane magic.</p>
-
-                <p>A Sorcerer, Warlock, or Wizard can use such an item as a <strong>Spellcasting Focus</strong>.</p>
-
-                <h2>Arcane Focuses</h2>
-
-                <div class="ts">
-                    <table class="st">
-                        <thead>
-                            <tr>
-                                <th>Focus</th>
-                                <th>Weight</th>
-                                <th>Cost</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Crystal</td>
-                                <td>1 lb.</td>
-                                <td>10g</td>
-                            </tr>
-                            <tr>
-                                <td>Orb</td>
-                                <td>3 lb.</td>
-                                <td>20g</td>
-                            </tr>
-                            <tr>
-                                <td>Rod</td>
-                                <td>2 lb.</td>
-                                <td>10g</td>
-                            </tr>
-                            <tr>
-                                <td>Staff (also a Quarterstaff)</td>
-                                <td>4 lb.</td>
-                                <td>5g</td>
-                            </tr>
-                            <tr>
-                                <td>Wand</td>
-                                <td>1 lb.</td>
-                                <td>10g</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <h2>Backpack (2g)</h2>
-
-                <p>A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag.</p>
-
-                <h2>Ball Bearings (1g)</h2>
-
-                <p>As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level,
-                    10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time
-                    on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10
-                    minutes to recover the Ball Bearings.</p>
-
-                <h2>Barrel (2g)</h2>
-
-                <p>A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.</p>
-
-                <h2>Basket (4s)</h2>
-
-                <p>A Basket holds up to <strong>40 pounds</strong> within <strong>2 cubic feet</strong>.</p>
-
-                <h2>Bedroll (1g)</h2>
-
-                <p>A Bedroll sleeps one Small or Medium creature.</p>
-
-                <p>While in a Bedroll, you automatically succeed on saving throws against extreme cold (see the
-                    <em>Dungeon Master's Guide</em>).
-                </p>
-
-                <h2>Bell (1g)</h2>
-
-                <p>When rung as a <strong>Utilize</strong> action, a Bell produces a sound that can be heard up to 60
-                    feet away.</p>
-
-                <h2>Blanket (5s)</h2>
-
-                <p>While wrapped in a Blanket, you have Advantage on saving throws against extreme cold.</p>
-
-                <h2>Block and Tackle (1g)</h2>
-
-                <p>A Block and Tackle allows you to hoist up to <strong>four times the weight</strong> you can normally
-                    lift.</p>
-
-                <h2>Book (25g)</h2>
-
-                <p>A Book contains fiction or nonfiction.</p>
-
-                <p>If you consult an accurate nonfiction Book about its topic, you gain a <strong>+5 bonus</strong> to
-                    Intelligence (<strong>Arcana, History, Nature, or Religion</strong>) checks you make about that
-                    topic.</p>
-
-                <h2>Bottle, Glass (2g)</h2>
-
-                <p>A Glass Bottle holds up to <strong>1½ pints</strong>.</p>
-
-                <h2>Bucket (5c)</h2>
-
-                <p>A Bucket holds up to <strong>half a cubic foot</strong> of contents.</p>
-
-                <h2>Burglar's Pack (16g)</h2>
-
-                <p>A Burglar's Pack contains:</p>
-
-                <ul>
-                    <li>Backpack</li>
-                    <li>Ball Bearings</li>
-                    <li>Bell</li>
-                    <li>10 Candles</li>
-                    <li>Crowbar</li>
-                    <li>Hooded Lantern</li>
-                    <li>7 flasks of Oil</li>
-                    <li>5 days of Rations</li>
-                    <li>Rope</li>
-                    <li>Tinderbox</li>
-                    <li>Waterskin</li>
-                </ul>
-
-                <h2>Caltrops (1g)</h2>
-
-                <p>As a <strong>Utilize</strong> action, you can spread Caltrops from their bag to cover a
-                    <strong>5-foot-square area</strong> within 5 feet of yourself.
-                </p>
-
-                <p>A creature that enters this area for the first time on a turn must succeed on a <strong>DC 15
-                        Dexterity saving throw</strong> or:</p>
-
-                <ul>
-                    <li>Take <strong>1 Piercing damage</strong></li>
-                    <li>Have its Speed reduced to 0 until the start of its next turn</li>
-                </ul>
-
-                <p>It takes <strong>10 minutes</strong> to recover the Caltrops.</p>
-
-                <h2>Candle (1c)</h2>
-
-                <p>For <strong>1 hour</strong>, a lit Candle sheds:</p>
-
-                <ul>
-                    <li><strong>Bright Light:</strong> 5-foot radius</li>
-                    <li><strong>Dim Light:</strong> Additional 5 feet</li>
-                </ul>
-
-                <h2>Case, Crossbow Bolt (1g)</h2>
-
-                <p>A Crossbow Bolt Case holds up to <strong>20 Bolts</strong>.</p>
-
-                <h2>Case, Map or Scroll (1g)</h2>
-
-                <p>A Map or Scroll Case holds up to:</p>
-
-                <ul>
-                    <li>10 sheets of paper, or</li>
-                    <li>5 sheets of parchment</li>
-                </ul>
-
-                <h2>Chain (5g)</h2>
-
-                <p>As a <strong>Utilize</strong> action, you can wrap a Chain around an unwilling creature within 5 feet
-                    of yourself that has the <strong>Grappled</strong>, <strong>Incapacitated</strong>, or
-                    <strong>Restrained</strong> condition if you succeed on a <strong>DC 13 Strength
-                        (Athletics)</strong> check.
-                </p>
-
-                <p>If the creature's legs are bound, the creature has the <strong>Restrained</strong> condition until it
-                    escapes.</p>
-
-                <ul>
-                    <li><strong>Escape:</strong> DC 18 Dexterity (Acrobatics) check</li>
-                    <li><strong>Burst Chain:</strong> DC 25 Strength (Athletics) check</li>
-                </ul>
-
-                <h2>Chest (5g)</h2>
-
-                <p>A Chest holds up to <strong>12 cubic feet</strong> of contents.</p>
-
-                <h2>Climber's Kit (25g)</h2>
-
-                <p>A Climber's Kit includes boot tips, gloves, pitons, and a harness.</p>
-
-                <p>As a <strong>Utilize</strong> action, you can use the Climber's Kit to anchor yourself.</p>
-
-                <p>While anchored:</p>
-
-                <ul>
-                    <li>You can't fall more than 25 feet from the anchor point.</li>
-                    <li>You can't move more than 25 feet away without undoing the anchor as an Action.</li>
-                </ul>
-
-                <h2>Clothes, Fine (15g)</h2>
-
-                <p>Fine Clothes are made of expensive fabrics and adorned with expertly crafted details.</p>
-
-                <p>Some events and locations admit only people wearing these clothes.</p>
-
-                <h2>Clothes, Traveler's (2g)</h2>
-
-                <p>Traveler's Clothes are resilient garments designed for travel in various environments.</p>
-
-                <h2>Component Pouch (25g)</h2>
-
-                <p>A Component Pouch is watertight and filled with compartments that hold all the free Material
-                    components of your spells.</p>
-
-                <h2>Costume (5g)</h2>
-
-                <p>While wearing a Costume, you have Advantage on any ability check you make to impersonate the person
-                    or type of person it represents.</p>
-
-                <h2>Crowbar (2g)</h2>
-
-                <p>Using a Crowbar gives you Advantage on Strength checks where the Crowbar's leverage can be applied.
-                </p>
-
-                <h2>Diplomat's Pack (39g)</h2>
-
-                <p>A Diplomat's Pack contains:</p>
-
-                <ul>
-                    <li>Chest</li>
-                    <li>Fine Clothes</li>
-                    <li>Ink</li>
-                    <li>5 Ink Pens</li>
-                    <li>Lamp</li>
-                    <li>2 Map or Scroll Cases</li>
-                    <li>4 flasks of Oil</li>
-                    <li>5 sheets of Paper</li>
-                    <li>5 sheets of Parchment</li>
-                    <li>Perfume</li>
-                    <li>Tinderbox</li>
-                </ul>
-
-                <h2>Druidic Focus (Varies)</h2>
-
-                <p>A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon,
-                    or painted to channel primal magic.</p>
-
-                <p>A Druid or Ranger can use such an object as a <strong>Spellcasting Focus</strong>.</p>
-
-                <h2>Druidic Focuses</h2>
-
-                <div class="ts">
-                    <table class="st">
-                        <thead>
-                            <tr>
-                                <th>Focus</th>
-                                <th>Weight</th>
-                                <th>Cost</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Sprig of mistletoe</td>
-                                <td>-</td>
-                                <td>1g</td>
-                            </tr>
-                            <tr>
-                                <td>Wooden staff (also a Quarterstaff)</td>
-                                <td>4 lb.</td>
-                                <td>5g</td>
-                            </tr>
-                            <tr>
-                                <td>Yew wand</td>
-                                <td>1 lb.</td>
-                                <td>10g</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <h2>Dungeoneer's Pack (12g)</h2>
-
-                <p>A Dungeoneer's Pack contains:</p>
-
-                <ul>
-                    <li>Backpack</li>
-                    <li>Caltrops</li>
-                    <li>Crowbar</li>
-                    <li>2 flasks of Oil</li>
-                    <li>10 days of Rations</li>
-                    <li>Rope</li>
-                    <li>Tinderbox</li>
-                    <li>10 Torches</li>
-                    <li>Waterskin</li>
-                </ul>
-
-
-                <h2>Entertainer's Pack (40g)</h2>
-
-                <p>A Entertainer's Pack contains:</p>
-
-                <ul>
-                    <li>Backpack</li>
-                    <li>Bedroll</li>
-                    <li>Bell</li>
-                    <li>Bullseye Lantern</li>
-                    <li>3 Costumes</li>
-                    <li>Mirror</li>
-                    <li>8 flasks of Oil</li>
-                    <li>9 days of Rations</li>
-                    <li>Tinderbox</li>
-                    <li>Waterskin</li>
-                </ul>
-
-                <h2>Explorer's Pack (10g)</h2>
-
-                <p>An Explorer's Pack contains:</p>
-
-                <ul>
-                    <li>Backpack</li>
-                    <li>Bedroll</li>
-                    <li>2 flasks of Oil</li>
-                    <li>10 days of Rations</li>
-                    <li>Rope</li>
-                    <li>Tinderbox</li>
-                    <li>10 Torches</li>
-                    <li>Waterskin</li>
-                </ul>
-
-                <h2>Flask (2c)</h2>
-
-                <p>A Flask holds up to <strong>1 pint</strong>.</p>
-
-                <h2>Grappling Hook (2g)</h2>
-
-                <p>As a <strong>Utilize</strong> action, you can throw the Grappling Hook at a railing, ledge, or
-                    another catch within 50 feet of yourself.</p>
-
-                <p>The hook catches if you succeed on a <strong>DC 13 Dexterity (Acrobatics)</strong> check.</p>
-
-                <p>If you tied a Rope to the hook, you can then climb it.</p>
-
-                <h2>Healer's Kit (5s)</h2>
-
-                <p>As 2 actions, expend the and make a DC 10 Wisdom (Medicine) check on a creature within 5 feet. On a
-                    success, the target regains <strong>1d4 + your Medicine skill bonus</strong> hit points. If you
-                    begin your turn adjacent to that creature, haven't taken damage or moved more than 5 feet since your
-                    last turn, and have used your actions only to tend it, you can expend another use and 2 actions to
-                    continue care: the check automatically succeeds, healing the same amount.</p>
-
-                <h2>Holy Symbol (Varies)</h2>
-
-                <p>A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel
-                    divine magic.</p>
-
-                <p>A Cleric or Paladin can use a Holy Symbol as a <strong>Spellcasting Focus</strong>.</p>
-
-                <p>The table indicates whether a Holy Symbol must be held, worn, or borne on fabric or a Shield.</p>
-
-                <h2>Holy Symbols</h2>
-
-                <div class="ts">
-                    <table class="st">
-                        <tr>
-                            <th>Symbol</th>
-                            <th>Weight</th>
-                            <th>Cost</th>
-                        </tr>
-                        <tr>
-                            <td>Amulet (worn or held)</td>
-                            <td>1 lb.</td>
-                            <td>5g</td>
-                        </tr>
-                        <tr>
-                            <td>Emblem (borne on fabric or a Shield)</td>
-                            <td>-</td>
-                            <td>5g</td>
-                        </tr>
-                        <tr>
-                            <td>Reliquary (held)</td>
-                            <td>2 lb.</td>
-                            <td>5g</td>
-                        </tr>
-                    </table>
-                </div>
-
-                <h2>Holy Water (25g)</h2>
-
-                <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing a
-                    flask of Holy Water.</p>
-
-                <p>Target one creature you can see within 20 feet of yourself.</p>
-
-                <p>The target must succeed on a Dexterity saving throw (<strong>DC = 8 + your Dexterity modifier + your
-                        Proficiency Bonus</strong>) or take <strong>2d8 Radiant damage</strong> if it is a Fiend or an
-                    Undead.</p>
-
-                <h2>Hunting Trap (5g)</h2>
-
-                <p>As a <strong>Utilize</strong> action, you can set a Hunting Trap.</p>
-
-                <p>A creature that steps on the pressure plate must succeed on a <strong>DC 13 Dexterity saving
-                        throw</strong> or:</p>
-
-                <ul>
-                    <li>Take <strong>1d4 Piercing damage</strong></li>
-                    <li>Have its Speed reduced to 0 until the start of its next turn</li>
-                </ul>
-
-                <p>Until freed, its movement is limited by the chain (typically 3 feet).</p>
-
-                <p>A creature can use an action to make a <strong>DC 13 Strength (Athletics)</strong> check to free
-                    itself or another creature within reach.</p>
-
-                <p>Each failed check deals <strong>1 Piercing damage</strong> to the trapped creature.</p>
-
-                <h2>Ink (10g)</h2>
-
-                <p>Ink comes in a <strong>1-ounce bottle</strong>, providing enough ink to write about <strong>500
-                        pages</strong>.</p>
-
-                <h2>Ink Pen (2c)</h2>
-
-                <p>Using Ink, an Ink Pen is used to write or draw.</p>
-
-                <h2>Jug (2c)</h2>
-
-                <p>A Jug holds up to <strong>1 gallon</strong>.</p>
-
-                <h2>Ladder (1s)</h2>
-
-                <p>A Ladder is <strong>10 feet tall</strong>.</p>
-
-                <p>You must climb to move up or down it.</p>
-
-                <h2>Lamp (5s)</h2>
-
-                <p>A Lamp burns Oil as fuel and casts:</p>
-
-                <ul>
-                    <li><strong>Bright Light:</strong> 15-foot radius</li>
-                    <li><strong>Dim Light:</strong> Additional 30 feet</li>
-                </ul>
-
-                <h2>Lantern, Bullseye (10g)</h2>
-
-                <p>A Bullseye Lantern burns Oil as fuel and casts:</p>
-
-                <ul>
-                    <li><strong>Bright Light:</strong> 60-foot cone</li>
-                    <li><strong>Dim Light:</strong> Additional 60 feet</li>
-                </ul>
-
-                <h2>Lantern, Hooded (5g)</h2>
-
-                <p>A Hooded Lantern burns Oil as fuel and casts:</p>
-
-                <ul>
-                    <li><strong>Bright Light:</strong> 30-foot radius</li>
-                    <li><strong>Dim Light:</strong> Additional 30 feet</li>
-                </ul>
-
-                <p>As an Action, you can lower the hood to reduce the light to Dim Light in a 5-foot radius, or raise it
-                    again.</p>
-
-                <h2>Lock (10g)</h2>
-
-                <p>A Lock comes with a key.</p>
-
-                <p>Without the key, a creature can use Thieves' Tools to pick the lock with a successful <strong>DC 15
-                        Dexterity (Sleight of Hand)</strong> check.</p>
-
-                <h2>Magnifying Glass (100g)</h2>
-
-                <p>A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly
-                    detailed item.</p>
-
-                <p>Lighting a fire with a Magnifying Glass requires:</p>
-
-                <ul>
-                    <li>Light as bright as sunlight</li>
-                    <li>Tinder to ignite</li>
-                    <li>About 5 minutes</li>
-                </ul>
-
-                <h2>Manacles (2g)</h2>
-
-                <p>As a <strong>Utilize</strong> action, you can use Manacles to bind an unwilling Small or Medium
-                    creature within 5 feet of yourself that has the <strong>Grappled</strong>,
-                    <strong>Incapacitated</strong>, or <strong>Restrained</strong> condition if you succeed on a
-                    <strong>DC 13 Dexterity (Sleight of Hand)</strong> check.
-                </p>
-
-                <p>While bound:</p>
-
-                <ul>
-                    <li>The creature has Disadvantage on attack rolls.</li>
-                    <li>The creature is Restrained if the Manacles are attached to a fixed chain or hook.</li>
-                </ul>
-
-                <p>Escaping requires a <strong>DC 20 Dexterity (Sleight of Hand)</strong> check.</p>
-
-                <p>Bursting the Manacles requires a <strong>DC 25 Strength (Athletics)</strong> check.</p>
-
-                <p>Each set of Manacles comes with a key. Without the key, a creature can use Thieves' Tools to pick the
-                    lock with a successful <strong>DC 15 Dexterity (Sleight of Hand)</strong> check.</p>
-
-                <h2>Map (1g)</h2>
-
-                <p>If you consult an accurate Map, you gain a <strong>+5 bonus</strong> to Wisdom (Survival) checks made
-                    to find your way in the represented location.</p>
-
-                <h2>Mirror (5g)</h2>
-
-                <p>A handheld steel Mirror is useful for:</p>
-
-                <ul>
-                    <li>Personal cosmetics</li>
-                    <li>Peeking around corners</li>
-                    <li>Reflecting light as a signal</li>
-                </ul>
-
-                <h2>Net (1g)</h2>
-
-                <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing a
-                    Net.</p>
-
-                <p>Target a creature you can see within 15 feet of yourself.</p>
-
-                <p>The target must succeed on a Dexterity saving throw (<strong>DC = 8 + your Dexterity modifier + your
-                        Proficiency Bonus</strong>) or gain the <strong>Restrained</strong> condition until it escapes.
-                </p>
-
-                <p>The target automatically succeeds if it is <strong>Huge or larger</strong>.</p>
-
-                <p>To escape, the target or a creature within 5 feet of it must take an action and succeed on a
-                    <strong>DC 10 Strength (Athletics)</strong> check.
-                </p>
-
-                <p>The Net can also be destroyed:</p>
-
-                <ul>
-                    <li><strong>AC:</strong> 10</li>
-                    <li><strong>HP:</strong> 5</li>
-                    <li><strong>Immunities:</strong> Bludgeoning, Poison, and Psychic damage</li>
-                </ul>
-
-                <p>Destroying the Net frees the target and ends the effect.</p>
-
-
-                <h2>Oil (1s)</h2>
-
-                <p>You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.</p>
-
-                <h3>Dousing a Creature or an Object</h3>
-
-                <p>When you take the <strong>Attack</strong> action, you can replace one of your attacks with throwing
-                    an Oil flask.</p>
-
-                <p>Target one creature or object within 20 feet of yourself. The target must succeed on a <strong>Phys
-                        DC Dexterity</strong> saving throw or be covered in oil.</p>
-
-                <p>If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra
-                    <strong>5 Fire damage</strong> from burning oil.
-                </p>
-
-                <h3>Dousing a Space</h3>
-
-                <p>You can take the <strong>Utilize</strong> action to pour an Oil flask on level ground to cover a
-                    5-foot-square area within 5 feet of yourself.</p>
-
-                <p>If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (12 seconds) and
-                    deals <strong>5 Fire damage</strong> to any creature that enters the area or ends its turn there.
-                </p>
-
-                <p>A creature can take this damage only once per turn.</p>
-
-                <h3>Fuel</h3>
-
-                <p>Oil serves as fuel for Lamps and Lanterns.</p>
-
-                <p>Once lit, a flask of Oil burns for <strong>6 hours</strong> in a Lamp or Lantern. That duration
-                    doesn't need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and
-                    rekindle it until it has burned for a total of 6 hours.</p>
-
-                <h2>Paper (2s)</h2>
-
-                <p>One sheet of Paper can hold about <strong>250 handwritten words</strong>.</p>
-
-                <h2>Parchment (1s)</h2>
-
-                <p>One sheet of Parchment can hold about <strong>250 handwritten words</strong>.</p>
-
-                <h2>Perfume (5g)</h2>
-
-                <p>Perfume comes in a 4-ounce vial.</p>
-
-                <p>For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks
-                    made to influence an <strong>Indifferent Humanoid</strong> within 5 feet of yourself.</p>
-
-                <h2>Poison, Basic (100g)</h2>
-
-                <p>As an Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of
-                    ammunition.</p>
-
-                <p>A creature that takes Physical damage from the poisoned weapon or ammunition takes an extra
-                    <strong>1d4 Poison damage</strong>.
-                </p>
-
-                <p>Once applied, the poison retains potency for <strong>1 minute</strong> or until its damage is dealt,
-                    whichever comes first.</p>
-
-                <h2>Pole (5c)</h2>
-
-                <p>A Pole is <strong>10 feet long</strong>.</p>
-
-                <p>You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check
-                    as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the
-                    check.</p>
-
-                <h2>Pot, Iron (2g)</h2>
-
-                <p>An Iron Pot holds up to <strong>1 gallon</strong>.</p>
-
-                <h2>Potion of Healing (50g)</h2>
-
-                <p>This potion is a magic item.</p>
-
-                <p>As an Action, you can drink it or administer it to another creature within 5 feet of yourself.</p>
-
-                <p>The creature that drinks the magical red fluid in this vial regains <strong>2d4 + 2 Hit
-                        Points</strong>.</p>
-
-                <h2>Pouch (5s)</h2>
-
-                <p>A Pouch holds up to <strong>6 pounds</strong> within <strong>one-fifth of a cubic foot</strong>.</p>
-
-                <h2>Priest's Pack (33g)</h2>
-
-                <p>A Priest's Pack contains the following items:</p>
-
-                <ul>
-                    <li>Backpack</li>
-                    <li>Blanket</li>
-                    <li>Holy Water</li>
-                    <li>Lamp</li>
-                    <li>7 days of Rations</li>
-                    <li>Robe</li>
-                    <li>Tinderbox</li>
-                </ul>
-
-                <h2>Quiver (1g)</h2>
-
-                <p>A Quiver holds up to <strong>20 Arrows</strong>.</p>
-
-                <h2>Ram, Portable (4g)</h2>
-
-                <p>You can use a Portable Ram to break down doors.</p>
-
-                <p>When doing so, you gain a <strong>+4 bonus</strong> to the Athletics (Strength) check.</p>
-
-                <p>One other character can help you use the ram, giving you Advantage on this check.</p>
-
-                <h2>Rations (5s)</h2>
-
-                <p>Rations consist of travel-ready food, including:</p>
-
-                <ul>
-                    <li>Jerky</li>
-                    <li>Dried fruit</li>
-                    <li>Hardtack</li>
-                    <li>Nuts</li>
-                </ul>
-
-                <p>See <strong>"Malnutrition"</strong> in the rules glossary for the risks of not eating.</p>
-
-                <h2>Robe (1g)</h2>
-
-                <p>A Robe has vocational or ceremonial significance.</p>
-
-                <p>Some events and locations admit only people wearing a Robe bearing certain colors or symbols.</p>
-
-                <h2>Rope (1g)</h2>
-
-                <p>As a Utilize action, you can tie a knot with Rope if you succeed on a <strong>DC 10 Dexterity
-                        (Sleight of Hand)</strong> check.</p>
-
-                <p>The Rope can be burst with a successful <strong>DC 20 Strength (Athletics)</strong> check.</p>
-
-                <p>You can bind an unwilling creature with the Rope only if the creature has the
-                    <strong>Grappled</strong>, <strong>Incapacitated</strong>, or <strong>Restrained</strong> condition.
-                </p>
-
-                <p>If the creature's legs are bound, the creature has the <strong>Restrained</strong> condition until it
-                    escapes.</p>
-
-                <p>Escaping the Rope requires the creature to make a successful <strong>DC 15 Dexterity
-                        (Acrobatics)</strong> check as an action.</p>
-
-                <h2>Sack (1c)</h2>
-
-                <p>A Sack holds up to <strong>30 pounds</strong> within <strong>1 cubic foot</strong>.</p>
-
-                <h2>Scholar's Pack (40g)</h2>
-
-                <p>A Scholar's Pack contains the following items:</p>
-
-                <ul>
-                    <li>Backpack</li>
-                    <li>Book</li>
-                    <li>Ink</li>
-                    <li>Ink Pen</li>
-                    <li>Lamp</li>
-                    <li>10 flasks of Oil</li>
-                    <li>10 sheets of Parchment</li>
-                    <li>Tinderbox</li>
-                </ul>
-
-                <h2>Shovel (2g)</h2>
-
-                <p>Working for 1 hour, you can use a Shovel to dig a hole that is <strong>5 feet on each side</strong>
-                    in soil or similar material.</p>
-
-                <h2>Signal Whistle (5c)</h2>
-
-                <p>When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to <strong>600
-                        feet away</strong>.</p>
-
-
-                <h2>Spell Scroll (Cantrip, 30g, Level 1, 50g)</h2>
-
-                <p>A Spell Scroll (Cantrip) or Spell Scroll (Level 1) is a magic item that bears the words of a cantrip
-                    or level 1 spell, respectively, determined by the scroll's creator.</p>
-
-                <p>If the spell is on your class's spell list, you can read the scroll and cast the spell using its
-                    normal casting time and without providing any Material components.</p>
-
-                <p>If the spell requires a saving throw or an attack roll:</p>
-
-                <ul>
-                    <li><strong>Spell Save DC:</strong> 13
-                        <ul>
-                            <li><strong>Spell Attack Bonus:</strong> +5</li>
-                        </ul>
-                    </li>
-                </ul>
+                <p>A spell scroll contains a predetermined formula and delivery, and costs 10g for each Strain that
+                    would be needed to cast it.</p>
 
                 <p>The scroll disintegrates when the casting is completed.</p>
 
-                <h2>Spikes, Iron (1g)</h2>
-
-                <p>Iron Spikes come in bundles of ten.</p>
-
-                <p>As a Utilize action, you can use a blunt object, such as a Light Hammer, to hammer a spike into wood,
-                    earth, or a similar material.</p>
-
-                <p>You can do so to:</p>
-
-                <ul>
-                    <li>Jam a door shut</li>
-                    <li>Tie a Rope to the Spike</li>
-                    <li>Tie a Chain to the Spike</li>
-                </ul>
-
-                <h2>Spyglass (1,000g)</h2>
-
-                <p>A creature using a Spyglass has Advantage on Wisdom (Perception) checks on creatures and objects if
-                    they are more than 30 feet away and less than 5 miles away.</p>
-
-                <h2>String (1s)</h2>
-
-                <p>String is <strong>10 feet long</strong>.</p>
-
-                <p>You can tie a knot in it as a Utilize action.</p>
-
-                <h2>Tent (2g)</h2>
-
-                <p>A Tent sleeps up to <strong>two Small or Medium creatures</strong>.</p>
-
-                <h2>Tinderbox (5s)</h2>
-
-                <p>A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in
-                    light oil) used to kindle a fire.</p>
-
-                <ul>
-                    <li>Lighting a Candle, Lamp, Lantern, Torch, or anything else with exposed fuel takes an
-                        <strong>Action</strong>.
-                    </li>
-                    <li>Lighting any other fire takes <strong>1 minute</strong>.</li>
-                </ul>
-
-                <h2>Torch (1c)</h2>
-
-                <p>A Torch burns for <strong>1 hour</strong>, casting:</p>
-
-                <ul>
-                    <li><strong>Bright Light:</strong> 20-foot radius</li>
-                    <li><strong>Dim Light:</strong> Additional 20 feet</li>
-                </ul>
-
-                <p>When you take the Attack action, you can attack with the Torch, using it as a <strong>Simple Melee
-                        weapon</strong>.</p>
-
-                <p>On a hit, the target takes <strong>1 d4 Fire damage</strong>.</p>
-
-                <h2>Vial (1g)</h2>
-
-                <p>A Vial holds up to <strong>4 ounces</strong>.</p>
-
-                <h2>Waterskin (2s)</h2>
-
-                <p>A Waterskin holds up to <strong>4 pints</strong>.</p>
-
-                <p>If you don't drink sufficient water, you risk dehydration (see the rules glossary).</p>
-
-                <hr>
 
                 <h2>Mounts and Vehicles</h2>
 
